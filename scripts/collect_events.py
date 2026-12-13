@@ -63,7 +63,7 @@ def normalize_event(x, source, page_url):
     url = urljoin(page_url, x.get("url") or page_url)
     key = "|".join([title.lower(), str(start), url])
     return {"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
-        "description": clean(x.get("description"))[:900], "start": str(start), "end": x.get("endDate"), "time_known": bool(re.search(r"T(?!00:00)(?:[01]\\d|2[0-3]):[0-5]\\d", str(start))),
+        "description": clean(x.get("description"))[:900], "start": str(start), "end": x.get("endDate"), "time_known": bool(re.search(r"T(?!00:00)(?:[01]\d|2[0-3]):[0-5]\d", str(start))),
         "venue": venue, "city": city, "region": source.get("region", "East Bay"),
         "lat": geo.get("latitude") if isinstance(geo, dict) else None,
         "lon": geo.get("longitude") if isinstance(geo, dict) else None,
@@ -161,7 +161,7 @@ def parse_event_cards(soup, source, page_url):
                 break
         if not event_date or len(card_text) < 25: continue
         # Only use a time found close to this event title; distant card times may belong to another event.
-        time_match = re.search(r"\\b(\\d{1,2})(?::(\\d{2}))?\\s*(AM|PM)\\b", nearby, re.I)
+        time_match = re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\b", nearby, re.I)
         start_value = event_date
         if time_match:
             try:
