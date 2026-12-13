@@ -11,9 +11,9 @@ A static, mobile-friendly family event finder for the Bay Area. The app supports
 
 ## Automatic collection
 
-The collector runs every six hours (UTC) and can also be run manually from **Actions → Collect family events → Run workflow**. It checks 92 configured sources with a modest six-worker concurrency limit. It extracts explicit Event JSON-LD, dated RSS/Atom event fields, and linked HTML event cards with an explicit calendar date. It does not use RSS publication dates as event dates or invent dates from undated text.
+The collector runs every six hours (UTC) and can also be run manually from **Actions → Collect family events → Run workflow**. It checks 92 enabled sources (93 source records, including one disabled duplicate) with a modest six-worker concurrency limit. It supports JSON-LD, BiblioCommons RSS, LibCal event pages, CivicPlus RSS, iCalendar, GCA/BATA/SEVA event-detail pages, and dated HTML event cards. It does not use RSS publication dates as event dates or invent dates from undated text.
 
-Source coverage includes libraries, museums, parks, city calendars, Indian cultural associations, Hindu/Jain temples and Sikh gurdwaras. Each run writes per-source status (`ok`, `zero_events`, `blocked`, `http_error`, or `parse_error`), event counts, HTTP status, parser, timing and error details into `data/events.json`. The app displays a collection-health panel so empty/blocked sources are visible. A successful workflow means the feed was collected and committed; check the health panel to judge source coverage. Some newly added sources are candidates and still need validation.
+Source coverage includes libraries, museums, parks, city calendars, Indian cultural associations, Hindu/Jain temples and Sikh gurdwaras. Each run writes per-source status (`ok`, `zero_events`, `dynamic_content`, `blocked`, `http_error`, or `parse_error`), event counts, HTTP status, parser, timing and error details into `data/events.json`. `dynamic_content` means a page is JavaScript-rendered or needs a public RSS/iCalendar feed; it is not treated as a genuinely empty calendar. The app displays a collection-health panel so empty, blocked and adapter-limited sources are visible. A successful workflow means the feed was collected and committed; check the health panel to judge source coverage. Some newly added sources are candidates and still need validation.
 
 ## Add a source
 
@@ -23,7 +23,7 @@ The in-app “Add a source” panel saves personal shortcuts in this browser onl
 
 ## Current limitations
 
-- Some websites block automated requests, require JavaScript, or publish calendars in embedded widgets. Those sources remain visible as blocked/zero-event candidates until a supported public feed or adapter is available.
+- Some websites block automated requests, require JavaScript, or publish calendars in embedded widgets. Those sources remain visible as blocked or `dynamic_content` until a supported public feed or adapter is available. BATA and Berkeley's Communico calendar currently need an accessible public feed or browser-rendered event data; the collector does not fabricate events for them.
 - The 50 newly added sources are not all confirmed collectors yet; `validation` metadata distinguishes official pages located from candidate URLs.
 - The map shows only events with explicit latitude/longitude in source data; it does not guess venue coordinates.
 - Itinerary ordering is local to this browser. Route distances, drive-time estimates, shared sync, recurring-event expansion, and cancellation monitoring are planned enhancements.
