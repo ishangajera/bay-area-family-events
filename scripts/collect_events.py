@@ -63,7 +63,7 @@ def normalize_event(x, source, page_url):
     url = urljoin(page_url, x.get("url") or page_url)
     key = "|".join([title.lower(), str(start), url])
     return {"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
-        "description": clean(x.get("description"))[:900], "start": str(start), "end": x.get("endDate"),
+        "description": clean(x.get("description"))[:900], "start": str(start), "end": x.get("endDate"), "time_known": bool(re.search(r"T(?!00:00)(?:[01]\\d|2[0-3]):[0-5]\\d", str(start))),
         "venue": venue, "city": city, "region": source.get("region", "East Bay"),
         "lat": geo.get("latitude") if isinstance(geo, dict) else None,
         "lon": geo.get("longitude") if isinstance(geo, dict) else None,
@@ -145,7 +145,7 @@ def parse_event_cards(soup, source, page_url):
         if parsed.netloc and parsed.netloc.lower() != base_host: continue
         path = parsed.path.lower().rstrip("/")
         if not path or path in ("/", "/events", "/calendar", "/donate", "/contact", "/about"): continue
-        node, card_text, event_date = a, "", extract_date(title)
+        node, card_text, event_date, nearby = a, "", extract_date(title), title
         for _ in range(4):
             if event_date: break
             if not node or not getattr(node, "parent", None): break
@@ -160,6 +160,18 @@ def parse_event_cards(soup, source, page_url):
                 event_date = candidate
                 break
         if not event_date or len(card_text) < 25: continue
+        # Only use a time found close to this event title; distant card times may belong to another event.
+        time_match = re.search(r"\\b(\\d{1,2})(?::(\\d{2}))?\\s*(AM|PM)\\b", nearby, re.I)
+        start_value = event_date
+        if time_match:
+            try:
+                event_day = date_parser.parse(event_date).date()
+                hour, minute = int(time_match.group(1)), int(time_match.group(2) or 0)
+                if time_match.group(3).upper() == "PM" and hour != 12: hour += 12
+                if time_match.group(3).upper() == "AM" and hour == 12: hour = 0
+                start_value = datetime.combine(event_day, datetime.min.time()).replace(
+                    hour=hour, minute=minute, tzinfo=ZoneInfo("America/Los_Angeles")).isoformat()
+            except (ValueError, TypeError): pass
         if re.search(r"\b(?:copyright|privacy policy|terms of use|all rights reserved)\b", card_text, re.I): continue
         if href in seen: continue
         seen.add(href)
@@ -167,7 +179,7 @@ def parse_event_cards(soup, source, page_url):
         clean_title = clean_title or title
         key = clean_title.lower() + "|" + event_date + "|" + href
         out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": clean_title,
-            "description": card_text[:900], "start": event_date, "end": None, "venue": "",
+            "description": card_text[:900], "start": start_value, "end": None, "time_known": bool(time_match), "venue": "",
             "city": source.get("locality", ""), "region": source.get("region", "East Bay"),
             "lat": None, "lon": None, "category": "Other", "min_age": None, "max_age": None,
             "price": "", "community": source.get("community", ""), "source_name": source["name"],
