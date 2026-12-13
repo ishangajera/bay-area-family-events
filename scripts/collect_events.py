@@ -532,6 +532,12 @@ def collect(source):
         status["found"] = len(events)
         status["parser"] = parser_used if events else "none"
         status["status"] = "ok" if events else "zero_events"
+        if not events and source.get("adapter") == "libnet":
+            status["status"] = "dynamic_content"
+            status["error"] = "Communico/LibNet calendar shell did not expose event records; a public RSS/iCalendar feed may need to be enabled."
+        if not events and source.get("adapter") == "bata_events" and status.get("html_bytes", 99999) < 5000 and status.get("html_links", 1) == 0:
+            status["status"] = "dynamic_content"
+            status["error"] = "BATA page returned a small JavaScript shell with no event links; no public feed/API was exposed to the collector."
         status["duration_seconds"] = round(time.time() - started, 2)
         return events, status
     except requests.RequestException as exc:
@@ -560,17 +566,18 @@ def main():
     events = sorted(unique.values(), key=lambda e: e["start"])
     total = len(statuses)
     zero = sum(s["status"] == "zero_events" for s in statuses)
+    dynamic = sum(s["status"] == "dynamic_content" for s in statuses)
     errors = sum(s["status"] in ("blocked", "http_error", "parse_error") for s in statuses)
     healthy = sum(s["status"] == "ok" for s in statuses)
-    zero_ratio = zero / total if total else 1
+    zero_ratio = (zero + dynamic) / total if total else 1
     health = "healthy" if total and healthy / total >= .65 and errors / total < .15 else ("degraded" if total and healthy else "critical")
     output = {"generated_at": datetime.now(timezone.utc).isoformat(), "events": events,
         "source_status": statuses, "health": {"status": health, "sources_total": total,
-        "sources_with_events": healthy, "sources_zero_events": zero, "sources_with_errors": errors,
+        "sources_with_events": healthy, "sources_zero_events": zero, "sources_with_errors": errors, "sources_dynamic": dynamic,
         "zero_event_ratio": round(zero_ratio, 3), "events_total": len(events)},
         "notes": "Only dated, linked event records are published. Zero-event sources require adapter review; confirm details with organizers."}
     (ROOT / "data/events.json").write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n")
-    summary = f"Collection health: {health}; {len(events)} events; {healthy}/{total} sources returned events; {zero} returned zero; {errors} errored."
+    summary = f"Collection health: {health}; {len(events)} events; {healthy}/{total} sources returned events; {zero} returned zero; {dynamic} need a JS/feed adapter; {errors} errored."
     print(summary)
     if health == "degraded": print(f"::warning::{summary}")
     if health == "critical":
