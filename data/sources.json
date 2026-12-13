@@ -9,30 +9,6 @@
       "validation": "pending"
     },
     {
-      "name": "Oakland Public Library Events",
-      "url": "https://oaklandlibrary.org/events/",
-      "region": "East Bay",
-      "adapter": "jsonld",
-      "enabled": true,
-      "validation": "pending"
-    },
-    {
-      "name": "Berkeley Public Library Events",
-      "url": "https://www.berkeleypubliclibrary.org/events",
-      "region": "East Bay",
-      "adapter": "jsonld",
-      "enabled": true,
-      "validation": "pending"
-    },
-    {
-      "name": "Alameda County Library Events",
-      "url": "https://www.aclibrary.org/events",
-      "region": "East Bay",
-      "adapter": "jsonld",
-      "enabled": true,
-      "validation": "pending"
-    },
-    {
       "name": "Contra Costa County Library Events",
       "url": "https://ccclib.org/events/",
       "region": "East Bay",
@@ -175,6 +151,83 @@
       "adapter": "jsonld",
       "enabled": true,
       "validation": "pending"
+    },
+    {
+      "name": "Alameda County Library – All Events",
+      "url": "https://aclibrary.bibliocommons.com/v2/events",
+      "region": "East Bay",
+      "adapter": "bibliocommons",
+      "enabled": true,
+      "validation": "pending",
+      "priority": [
+        "kids",
+        "preschoolers",
+        "families",
+        "arts crafts",
+        "movies",
+        "free"
+      ]
+    },
+    {
+      "name": "Union City Library – Events",
+      "url": "https://aclibrary.org/locations/UCY/",
+      "region": "East Bay",
+      "adapter": "bibliocommons_location",
+      "enabled": true,
+      "validation": "pending",
+      "priority": [
+        "kids",
+        "preschoolers",
+        "families",
+        "arts crafts",
+        "movies",
+        "free"
+      ]
+    },
+    {
+      "name": "Oakland Public Library – All Events",
+      "url": "https://oaklandlibrary.bibliocommons.com/v2/events",
+      "region": "East Bay",
+      "adapter": "bibliocommons",
+      "enabled": true,
+      "validation": "pending",
+      "priority": [
+        "kids",
+        "families",
+        "crafts",
+        "movies",
+        "free"
+      ]
+    },
+    {
+      "name": "Berkeley Public Library – All Events",
+      "url": "https://berkeleypubliclibrary.libnet.info/events?r=thismonth&v=grid",
+      "region": "East Bay",
+      "adapter": "libnet",
+      "enabled": true,
+      "validation": "pending",
+      "priority": [
+        "kids",
+        "families",
+        "arts crafts",
+        "movies",
+        "free"
+      ]
+    },
+    {
+      "name": "San Leandro Public Library – Events",
+      "url": "https://www.sanleandro.org/162/Public-Library",
+      "region": "East Bay",
+      "adapter": "sanleandro",
+      "enabled": true,
+      "validation": "pending",
+      "priority": [
+        "kids",
+        "families",
+        "crafts",
+        "movies",
+        "free"
+      ]
     }
   ]
 }
