@@ -144,7 +144,7 @@ def parse_event_cards(soup, source, page_url):
         lower_title = title.lower()
         if len(title) < 5 or len(title) > 180: continue
         if re.search(r"view all dates|find more events in", lower_title): continue
-        title = re.sub(r"(?i)\\s*featured event\\.?\\s*", " ", title).strip()
+        title = re.sub(r"(?i)\s*featured event\\.?\s*", " ", title).strip()
         lower_title = title.lower()
         if lower_title in generic_titles or lower_title.startswith(generic_prefixes): continue
         if re.search(r"@|www\.", title, re.I): continue
