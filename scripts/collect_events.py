@@ -239,6 +239,7 @@ def main():
     (ROOT / "data/events.json").write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n")
     summary = f"Collection health: {health}; {len(events)} events; {healthy}/{total} sources returned events; {zero} returned zero; {errors} errored."
     print(summary)
-    if health == "critical": raise SystemExit(1)
+    if health == "degraded": print(f"::warning::{summary}")
+    if health == "critical":\n        print(f"::error::{summary}")\n        raise SystemExit(1)
 
 if __name__ == "__main__": main()
