@@ -6,7 +6,8 @@
       "region": "East Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Family events"
     },
     {
       "name": "Contra Costa County Library Events",
@@ -14,7 +15,8 @@
       "region": "East Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "Hayward Public Library Calendar",
@@ -22,7 +24,8 @@
       "region": "East Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "San José Public Library Events",
@@ -30,7 +33,8 @@
       "region": "South Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "Santa Clara County Library Events",
@@ -38,7 +42,8 @@
       "region": "South Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "Santa Clara City Library Kids Events",
@@ -46,7 +51,8 @@
       "region": "South Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "Children's Discovery Museum of San Jose Calendar",
@@ -54,7 +60,8 @@
       "region": "South Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Museum & science"
     },
     {
       "name": "Palo Alto City Library Events",
@@ -62,7 +69,8 @@
       "region": "South Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "Sunnyvale Public Library Events",
@@ -70,7 +78,8 @@
       "region": "South Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "San Mateo County Libraries Events",
@@ -86,7 +95,8 @@
       "region": "Peninsula",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "Bay Area Discovery Museum Events",
@@ -94,7 +104,8 @@
       "region": "North Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Museum & science"
     },
     {
       "name": "CuriOdyssey Events",
@@ -102,7 +113,8 @@
       "region": "Peninsula",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Museum & science"
     },
     {
       "name": "Marin County Free Library Events",
@@ -110,7 +122,8 @@
       "region": "North Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "Sonoma County Library Events",
@@ -118,7 +131,8 @@
       "region": "North Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "San Francisco Public Library Events",
@@ -126,7 +140,8 @@
       "region": "San Francisco",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Library"
     },
     {
       "name": "Exploratorium Events",
@@ -134,7 +149,8 @@
       "region": "San Francisco",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Museum & science"
     },
     {
       "name": "California Academy of Sciences Events",
@@ -142,7 +158,8 @@
       "region": "San Francisco",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Museum & science"
     },
     {
       "name": "Oakland Zoo Events",
@@ -150,7 +167,8 @@
       "region": "East Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending"
+      "validation": "pending",
+      "community": "Attraction"
     },
     {
       "name": "Alameda County Library – All Events",
@@ -166,7 +184,8 @@
         "arts crafts",
         "movies",
         "free"
-      ]
+      ],
+      "community": "Library"
     },
     {
       "name": "Union City Library – Events",
@@ -182,7 +201,8 @@
         "arts crafts",
         "movies",
         "free"
-      ]
+      ],
+      "community": "Library"
     },
     {
       "name": "Oakland Public Library – All Events",
@@ -197,7 +217,8 @@
         "crafts",
         "movies",
         "free"
-      ]
+      ],
+      "community": "Library"
     },
     {
       "name": "Berkeley Public Library – All Events",
@@ -212,7 +233,8 @@
         "arts crafts",
         "movies",
         "free"
-      ]
+      ],
+      "community": "Library"
     },
     {
       "name": "San Leandro Public Library – Events",
@@ -227,7 +249,8 @@
         "crafts",
         "movies",
         "free"
-      ]
+      ],
+      "community": "Library"
     },
     {
       "name": "Gujarati Cultural Association of Bay Area (GCA)",
