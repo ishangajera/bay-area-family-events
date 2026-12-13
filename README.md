@@ -11,9 +11,9 @@ A static, mobile-friendly family event finder for the Bay Area. The app supports
 
 ## Automatic collection
 
-The collector runs every six hours (UTC) and can also be run manually from **Actions → Collect family events → Run workflow**. It intentionally publishes only explicit Event JSON-LD records or clearly dated feed entries. It does not guess dates, locations, ages, or event details from ordinary article text.
+The collector runs every six hours (UTC) and can also be run manually from **Actions → Collect family events → Run workflow**. It checks 92 configured sources with a modest six-worker concurrency limit. It extracts explicit Event JSON-LD, dated RSS/Atom event fields, and linked HTML event cards with an explicit calendar date. It does not use RSS publication dates as event dates or invent dates from undated text.
 
-Initial source candidates are listed in `data/sources.json`. They are marked `validation: pending`: the collector may not find events on sites that use JavaScript calendars, embedded third-party widgets, or non-standard markup. A zero-event run is preferable to publishing fabricated or stale listings. Check the workflow logs and source_status in `data/events.json` when tuning adapters.
+Source coverage includes libraries, museums, parks, city calendars, Indian cultural associations, Hindu/Jain temples and Sikh gurdwaras. Each run writes per-source status (`ok`, `zero_events`, `blocked`, `http_error`, or `parse_error`), event counts, HTTP status, parser, timing and error details into `data/events.json`. The app displays a collection-health panel so empty/blocked sources are visible. A successful workflow means the feed was collected and committed; check the health panel to judge source coverage. Some newly added sources are candidates and still need validation.
 
 ## Add a source
 
@@ -23,7 +23,8 @@ The in-app “Add a source” panel saves personal shortcuts in this browser onl
 
 ## Current limitations
 
-- Initial source adapters are conservative and require validation against each site's live markup.
+- Some websites block automated requests, require JavaScript, or publish calendars in embedded widgets. Those sources remain visible as blocked/zero-event candidates until a supported public feed or adapter is available.
+- The 50 newly added sources are not all confirmed collectors yet; `validation` metadata distinguishes official pages located from candidate URLs.
 - The map shows only events with explicit latitude/longitude in source data; it does not guess venue coordinates.
 - Itinerary ordering is local to this browser. Route distances, drive-time estimates, shared sync, recurring-event expansion, and cancellation monitoring are planned enhancements.
 - Event data can change; confirm with the organizer before traveling.
