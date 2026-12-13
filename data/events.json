@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:34:57.728338+00:00",
+  "generated_at": "2026-12-13T00:38:34.163865+00:00",
   "events": [
     {
       "id": "af65ea00e74f74",
@@ -655,21 +655,6 @@
       "error": null
     },
     {
-      "name": "Oakland Public Library Events",
-      "found": 0,
-      "error": null
-    },
-    {
-      "name": "Berkeley Public Library Events",
-      "found": 0,
-      "error": null
-    },
-    {
-      "name": "Alameda County Library Events",
-      "found": 0,
-      "error": null
-    },
-    {
       "name": "Contra Costa County Library Events",
       "found": 0,
       "error": null
@@ -758,6 +743,31 @@
       "name": "Oakland Zoo Events",
       "found": 0,
       "error": null
+    },
+    {
+      "name": "Alameda County Library – All Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Union City Library – Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Oakland Public Library – All Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Berkeley Public Library – All Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "San Leandro Public Library – Events",
+      "found": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/162/Public-Library"
     }
   ],
   "notes": "Only structured event records are included. Confirm details with organizers."
