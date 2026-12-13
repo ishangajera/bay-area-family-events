@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:23:32.959163+00:00",
+  "generated_at": "2026-12-13T05:23:41.871392+00:00",
   "events": [
     {
       "id": "60ccf9be86aec1",
@@ -50,11 +50,11 @@
       "start": "2026-12-11T13:30:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "1900 Sixth St, Berkeley, CA 94710",
       "city": "Berkeley",
       "region": "East Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.869004,
+      "lon": -122.298514,
       "category": "Other",
       "min_age": null,
       "max_age": null,
@@ -62,7 +62,9 @@
       "community": "City events",
       "source_name": "Berkeley Community Events",
       "source_url": "https://berkeleyca.gov/community-recreation/events",
-      "registration_url": "https://berkeleyca.gov/community-recreation/events"
+      "registration_url": "https://berkeleyca.gov/community-recreation/events",
+      "address": "1900 Sixth St, Berkeley, CA 94710",
+      "geocode_precision": "street address"
     },
     {
       "id": "b6f7e93097af76",
@@ -147,27 +149,6 @@
       "source_name": "Lawrence Hall of Science",
       "source_url": "https://lawrencehallofscience.org/events/winter-weeks-2026/",
       "registration_url": "https://lawrencehallofscience.org/events/winter-weeks-2026/"
-    },
-    {
-      "id": "97a8dfcfcc1762",
-      "title": "Habitat Restoration: French Broom Removal",
-      "description": "Volunteer Project Habitat Restoration: French Broom Removal Saturday, Dec 12, 2026 9:30 a.m. Sierra Azul Preserve",
-      "start": "2026-12-12T00:00:00",
-      "end": null,
-      "time_known": false,
-      "venue": "",
-      "city": "Peninsula",
-      "region": "Peninsula",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Parks & outdoors",
-      "source_name": "Midpeninsula Regional Open Space",
-      "source_url": "https://www.openspace.org/events/volunteer-projects/habitat-restoration-french-broom-removal-164",
-      "registration_url": "https://www.openspace.org/events/volunteer-projects/habitat-restoration-french-broom-removal-164"
     },
     {
       "id": "a656ffe187e2c1",
@@ -376,27 +357,6 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDY5Ng=="
     },
     {
-      "id": "a0baf5de2a8259",
-      "title": "Baby Rave x IlluminOdyssey",
-      "description": "<p>Big beats, little feet, and a whole lot of glow! That Baby Rave lights up IlluminOdyssey 10 with live DJs, games, crafts, and a dance floor made for little ravers.…</p>\\n",
-      "start": "2026-12-12T09:30:00-08:00",
-      "end": "2026-12-12T11:30:00-08:00",
-      "time_known": true,
-      "venue": "",
-      "city": "",
-      "region": "Peninsula",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free with the price of admission",
-      "community": "Museum & science",
-      "source_name": "CuriOdyssey Events",
-      "source_url": "https://curiodyssey.org/event/baby-rave-x-illuminodyssey/",
-      "registration_url": "https://curiodyssey.org/event/baby-rave-x-illuminodyssey/"
-    },
-    {
       "id": "3cded8a1f33142",
       "title": "Wonders of Cherry Springs",
       "description": "Guided Activity Wonders of Cherry Springs Saturday, Dec 12, 2026 9:35 am Image Hike Sierra Azul Preserve 2.25",
@@ -445,7 +405,7 @@
       "start": "2026-12-12T10:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "4 pm Palega Recreation Center 500 Felton Street San Francisco CA 94117",
       "city": "San Francisco",
       "region": "San Francisco",
       "lat": null,
@@ -457,7 +417,8 @@
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
       "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10852&month=12&year=2026&day=12&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10852&month=12&year=2026&day=12&calType=0"
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10852&month=12&year=2026&day=12&calType=0",
+      "address": "4 pm Palega Recreation Center 500 Felton Street San Francisco CA 94117"
     },
     {
       "id": "29a2d7a8d4afd3",
@@ -592,7 +553,7 @@
       "start": "2026-12-12T18:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "3550 Hillcrest Road El Sobrante, CA 94803",
       "city": "Bay Area",
       "region": "Bay Area",
       "lat": null,
@@ -604,7 +565,8 @@
       "community": "Sikh community",
       "source_name": "Akhand Kirtani Jatha – Bay Area Programs",
       "source_url": "https://www.akj.org/programdetail.php?q=NDI0Nw==",
-      "registration_url": "https://www.akj.org/programdetail.php?q=NDI0Nw=="
+      "registration_url": "https://www.akj.org/programdetail.php?q=NDI0Nw==",
+      "address": "3550 Hillcrest Road El Sobrante, CA 94803"
     },
     {
       "id": "74890eeb42bece",
@@ -634,7 +596,7 @@
       "start": "2026-12-12T18:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "3550 Hillcrest Road El Sobrante, CA 94803",
       "city": "Bay Area",
       "region": "Bay Area",
       "lat": null,
@@ -646,7 +608,8 @@
       "community": "Sikh community",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDI0Nw==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDI0Nw=="
+      "registration_url": "https://akj.org/programdetail.php?q=NDI0Nw==",
+      "address": "3550 Hillcrest Road El Sobrante, CA 94803"
     },
     {
       "id": "2c90674193527e",
@@ -1086,7 +1049,7 @@
       "start": "2026-12-13T12:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "2 pm Sunset Dunes Great Highway, California, USA",
       "city": "San Francisco",
       "region": "San Francisco",
       "lat": null,
@@ -1098,7 +1061,8 @@
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
       "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10414&month=12&year=2026&day=12&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10414&month=12&year=2026&day=12&calType=0"
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10414&month=12&year=2026&day=12&calType=0",
+      "address": "2 pm Sunset Dunes Great Highway, California, USA"
     },
     {
       "id": "02772e03ec3544",
@@ -1390,7 +1354,7 @@
       "start": "2026-12-13T13:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "3 pm Sunset Dunes and Upper Great Highway 1611 Upper Great Highway San Francisco CA 94122",
       "city": "San Francisco",
       "region": "San Francisco",
       "lat": null,
@@ -1402,7 +1366,8 @@
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
       "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10420&month=12&year=2026&day=12&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10420&month=12&year=2026&day=12&calType=0"
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10420&month=12&year=2026&day=12&calType=0",
+      "address": "3 pm Sunset Dunes and Upper Great Highway 1611 Upper Great Highway San Francisco CA 94122"
     },
     {
       "id": "faab474d1ee5d1",
@@ -2474,8 +2439,8 @@
       "venue": "Eastmont Branch, 7200 Bancroft Avenue, Suite 211",
       "city": "Oakland",
       "region": "East Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.7674145,
+      "lon": -122.1783868,
       "category": "Library",
       "min_age": null,
       "max_age": null,
@@ -2483,7 +2448,9 @@
       "community": "Library",
       "source_name": "Oakland Public Library – All Events",
       "source_url": "https://oaklandlibrary.bibliocommons.com/events/6a833dfbbf1aec09082b2c09",
-      "registration_url": "https://oaklandlibrary.bibliocommons.com/events/6a833dfbbf1aec09082b2c09"
+      "registration_url": "https://oaklandlibrary.bibliocommons.com/events/6a833dfbbf1aec09082b2c09",
+      "address": "7200 Bancroft Avenue, Oakland, CA",
+      "geocode_precision": "street address"
     },
     {
       "id": "258a68d4344e62",
@@ -2831,14 +2798,14 @@
     {
       "id": "a94c9a1b3fe877",
       "title": "Shashthi - Archana",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Shashthi - Archana | Sri Sharadamba Temple (SEVA) Shashthi - Archana Select a date below at 06:00 PM | SEVA Temple, Milpitas Shashthi (or Shasti) refers to the sixth lunar day of the Hindu fortnight, primarily dedicated to Goddess Shashthi—a protect",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Shashthi - Archana Select a date below at 06:00 PM | SEVA Temple, Milpitas Shashthi (or Shasti) refers to the sixth lunar day of the Hindu fortnight, primarily dedicated to Goddess Shashthi—a protector of children—or Lord Kartikeya/Murugan, whose Sk",
       "start": "2026-12-14T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
       "city": "Milpitas",
       "region": "South Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.406724,
+      "lon": -121.902821,
       "category": "Community",
       "min_age": null,
       "max_age": null,
@@ -2846,19 +2813,21 @@
       "community": "Hindu temple",
       "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
       "source_url": "https://www.sharadaseva.org/events/shashthi",
-      "registration_url": "https://www.sharadaseva.org/events/shashthi"
+      "registration_url": "https://www.sharadaseva.org/events/shashthi",
+      "address": "1633 S Main St, Milpitas, CA 95035",
+      "geocode_precision": "street address"
     },
     {
       "id": "618c4dc6e7aabc",
       "title": "Monday Rudrabhishekam",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Monday Rudrabhishekam Select a date below at 7:00 PM Select Seva Date Mon, Dec 14, 2026 Mon, Dec 21, 2026 Mon, Dec 28, 2026 Or sponsor every Monday Rudrabhishekam for the rest of the year — your name will be included in the sankalpa for each occurre",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Monday Rudrabhishekam | Sri Sharadamba Temple (SEVA) Monday Rudrabhishekam Select a date below at 7:00 PM Select Seva Date Mon, Dec 14, 2026 Mon, Dec 21, 2026 Mon, Dec 28, 2026 Or sponsor every Monday Rudrabhishekam for the rest of the year — your n",
       "start": "2026-12-14T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
       "city": "Milpitas",
       "region": "South Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.406724,
+      "lon": -121.902821,
       "category": "Community",
       "min_age": null,
       "max_age": null,
@@ -2866,7 +2835,9 @@
       "community": "Hindu temple",
       "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
       "source_url": "https://www.sharadaseva.org/events/monday-rudrabhishekam-",
-      "registration_url": "https://www.sharadaseva.org/events/monday-rudrabhishekam-"
+      "registration_url": "https://www.sharadaseva.org/events/monday-rudrabhishekam-",
+      "address": "1633 S Main St, Milpitas, CA 95035",
+      "geocode_precision": "street address"
     },
     {
       "id": "15fa71c292f201",
@@ -2956,11 +2927,11 @@
       "description": "<strong>Event date:</strong> December 15, 2026 <br><strong>Event Time: </strong>05:30 PM - 07:00 PM<br><strong>Location:</strong> <br>San Leandro Public Library - Main<br>300 Estudillo Ave. <br>San Leandro, CA 94577<br><strong>Description:</strong><br>Bring a book, bring a mug, and get ready to swap, sip, craft, and enjoy some holiday vibes!",
       "start": "2026-12-15T00:00:00",
       "end": null,
-      "venue": "",
+      "venue": "300 Estudillo Ave. San Leandro, CA 94577",
       "city": "",
       "region": "East Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.7260363,
+      "lon": -122.1540549,
       "category": "Library",
       "min_age": null,
       "max_age": null,
@@ -2968,7 +2939,9 @@
       "community": "Library",
       "source_name": "San Leandro Public Library – Events",
       "source_url": "https://www.sanleandro.org/Calendar.aspx?EID=8197",
-      "registration_url": "https://www.sanleandro.org/Calendar.aspx?EID=8197"
+      "registration_url": "https://www.sanleandro.org/Calendar.aspx?EID=8197",
+      "address": "300 Estudillo Ave. San Leandro, CA 94577",
+      "geocode_precision": "street address"
     },
     {
       "id": "a8f7a944818a24",
@@ -3289,11 +3262,11 @@
       "start": "2026-12-15T17:30:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "1231 Addison St. Berkeley, CA 94702",
       "city": "Berkeley",
       "region": "East Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.8689055,
+      "lon": -122.2880014,
       "category": "Other",
       "min_age": null,
       "max_age": null,
@@ -3301,7 +3274,9 @@
       "community": "City events",
       "source_name": "Berkeley Community Events",
       "source_url": "https://berkeleyca.gov/your-government/city-council/city-council-agendas/city-council-2026-12-15-0",
-      "registration_url": "https://berkeleyca.gov/your-government/city-council/city-council-agendas/city-council-2026-12-15-0"
+      "registration_url": "https://berkeleyca.gov/your-government/city-council/city-council-agendas/city-council-2026-12-15-0",
+      "address": "1231 Addison St. Berkeley, CA 94702",
+      "geocode_precision": "street address"
     },
     {
       "id": "5c1c7dab2d266d",
@@ -3331,11 +3306,11 @@
       "start": "2026-12-15T18:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "1231 Addison St. Berkeley, CA 94702",
       "city": "Berkeley",
       "region": "East Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.8689055,
+      "lon": -122.2880014,
       "category": "Other",
       "min_age": null,
       "max_age": null,
@@ -3343,7 +3318,9 @@
       "community": "City events",
       "source_name": "Berkeley Community Events",
       "source_url": "https://berkeleyca.gov/your-government/city-council/city-council-agendas/city-council-2026-12-15",
-      "registration_url": "https://berkeleyca.gov/your-government/city-council/city-council-agendas/city-council-2026-12-15"
+      "registration_url": "https://berkeleyca.gov/your-government/city-council/city-council-agendas/city-council-2026-12-15",
+      "address": "1231 Addison St. Berkeley, CA 94702",
+      "geocode_precision": "street address"
     },
     {
       "id": "d2775c7184a981",
@@ -4145,11 +4122,11 @@
       "description": "<strong>Event date:</strong> December 19, 2026 <br><strong>Event Time: </strong>10:30 AM - 11:30 AM<br><strong>Location:</strong> <br>300 Estudillo Ave. <br>San Leandro, CA 94577<br><strong>Description:</strong><br>Enjoy a story, songs and a variety of play activities for the whole family.",
       "start": "2026-12-19T00:00:00",
       "end": null,
-      "venue": "",
+      "venue": "300 Estudillo Ave. San Leandro, CA 94577",
       "city": "",
       "region": "East Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.7260363,
+      "lon": -122.1540549,
       "category": "Library",
       "min_age": null,
       "max_age": null,
@@ -4157,7 +4134,9 @@
       "community": "Library",
       "source_name": "San Leandro Public Library – Events",
       "source_url": "https://www.sanleandro.org/Calendar.aspx?EID=8258",
-      "registration_url": "https://www.sanleandro.org/Calendar.aspx?EID=8258"
+      "registration_url": "https://www.sanleandro.org/Calendar.aspx?EID=8258",
+      "address": "300 Estudillo Ave. San Leandro, CA 94577",
+      "geocode_precision": "street address"
     },
     {
       "id": "09f9df62307bfe",
@@ -4391,13 +4370,34 @@
       "registration_url": null
     },
     {
+      "id": "fcfeec02132f5a",
+      "title": "Escape the Holiday Madness!",
+      "description": "Guided Activity Escape the Holiday Madness! Saturday, Dec 19, 2026 10:00 am Image Hike Picchetti Ranch Preserve 4.5",
+      "start": "2026-12-19T10:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Peninsula",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Parks & outdoors",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/escape-holiday-madness-3",
+      "registration_url": "https://www.openspace.org/events/guided-activities/escape-holiday-madness-3"
+    },
+    {
       "id": "8394feef858dfd",
       "title": "Mobile Rec at Sunset Dunes Skate Park",
       "description": "Mobile Rec at Sunset Dunes Skate Park December 19, 2026, 10:00 AM - 4:00 PM @ Sunset Dunes Mobile Rec at Sunset Dunes Skate Park 2026-12-19T10:00:00 Come out to Sunset Dunes and Sloat Boulevard on Saturday, December 19 from 10 am to 4 pm for Mobile Rec at the Sunset Dunes Skate Park Sunset Dunes Great Highway, between Lincoln and Sloat San Francisco CA 94122 Come out to Sunset Dunes and Sloat Boulevard on Saturday, December 19 from 10 am to 4 pm for Mobile Rec at the Sunset Dunes Skate Park More Details",
       "start": "2026-12-19T10:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "00 Come out to Sunset Dunes and Sloat Boulevard, California, USA",
       "city": "San Francisco",
       "region": "San Francisco",
       "lat": null,
@@ -4409,7 +4409,8 @@
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
       "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10853&month=12&year=2026&day=12&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10853&month=12&year=2026&day=12&calType=0"
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10853&month=12&year=2026&day=12&calType=0",
+      "address": "00 Come out to Sunset Dunes and Sloat Boulevard, California, USA"
     },
     {
       "id": "622ecaf5259e2a",
@@ -4712,8 +4713,8 @@
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
       "city": "Milpitas",
       "region": "South Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.406724,
+      "lon": -121.902821,
       "category": "Community",
       "min_age": null,
       "max_age": null,
@@ -4721,19 +4722,21 @@
       "community": "Hindu temple",
       "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
       "source_url": "https://www.sharadaseva.org/events/vaikuntha-ekadashi",
-      "registration_url": "https://www.sharadaseva.org/events/vaikuntha-ekadashi"
+      "registration_url": "https://www.sharadaseva.org/events/vaikuntha-ekadashi",
+      "address": "1633 S Main St, Milpitas, CA 95035",
+      "geocode_precision": "street address"
     },
     {
       "id": "f3a33836b35f6f",
       "title": "Pushpa Seva",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Dec 19, 2026 Sat, Dec 26, 2026 Sat, Jan 2, 2027 Sat, Jan 9, 2027 Sat, Jan 16, 2027 Sat, Jan 23, 2027",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva | Sri Sharadamba Temple (SEVA) Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Dec 19, 2026 Sat, Dec 26, 2026 Sat, Jan 2, 2027 Sat, Jan ",
       "start": "2026-12-19T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
       "city": "Milpitas",
       "region": "South Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.406724,
+      "lon": -121.902821,
       "category": "Community",
       "min_age": null,
       "max_age": null,
@@ -4741,7 +4744,9 @@
       "community": "Hindu temple",
       "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
       "source_url": "https://www.sharadaseva.org/events/pushpa",
-      "registration_url": "https://www.sharadaseva.org/events/pushpa"
+      "registration_url": "https://www.sharadaseva.org/events/pushpa",
+      "address": "1633 S Main St, Milpitas, CA 95035",
+      "geocode_precision": "street address"
     },
     {
       "id": "a8fa73ef27801e",
@@ -4918,11 +4923,11 @@
       "start": "2026-12-20T13:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "1155 Santa Clara Ave, Alameda, CA",
       "city": "Alameda",
       "region": "East Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.7735927,
+      "lon": -122.2647871,
       "category": "Other",
       "min_age": null,
       "max_age": null,
@@ -4930,7 +4935,9 @@
       "community": "City events",
       "source_name": "Alameda Recreation & Parks Events",
       "source_url": "https://www.alamedaca.gov/Departments/Recreation-Parks/ARPD-Events#body-top",
-      "registration_url": "https://www.alamedaca.gov/Departments/Recreation-Parks/ARPD-Events#body-top"
+      "registration_url": "https://www.alamedaca.gov/Departments/Recreation-Parks/ARPD-Events#body-top",
+      "address": "1155 Santa Clara Ave, Alameda, CA",
+      "geocode_precision": "street address"
     },
     {
       "id": "4c144901237e27",
@@ -5145,14 +5152,14 @@
     {
       "id": "9b85c0bd166875",
       "title": "Pradosham - Rudraabhishekam",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Dec 21, 2026 Please select a date above Choose the date you want this seva to be performed. Pradosham - Rudraabhishekam | Sri Sharadamba Temple (SEVA)",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam | Sri Sharadamba Temple (SEVA) Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Dec 21, 2026 Please select a date above Choose the date you want this seva to be performed.",
       "start": "2026-12-21T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
       "city": "Milpitas",
       "region": "South Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.406724,
+      "lon": -121.902821,
       "category": "Community",
       "min_age": null,
       "max_age": null,
@@ -5160,7 +5167,9 @@
       "community": "Hindu temple",
       "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
       "source_url": "https://www.sharadaseva.org/events/pradosham",
-      "registration_url": "https://www.sharadaseva.org/events/pradosham"
+      "registration_url": "https://www.sharadaseva.org/events/pradosham",
+      "address": "1633 S Main St, Milpitas, CA 95035",
+      "geocode_precision": "street address"
     },
     {
       "id": "b764957f6bd40a",
@@ -5400,8 +5409,8 @@
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
       "city": "Milpitas",
       "region": "South Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.406724,
+      "lon": -121.902821,
       "category": "Community",
       "min_age": null,
       "max_age": null,
@@ -5409,7 +5418,9 @@
       "community": "Hindu temple",
       "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
       "source_url": "https://www.sharadaseva.org/events/satyanarayana-puja",
-      "registration_url": "https://www.sharadaseva.org/events/satyanarayana-puja"
+      "registration_url": "https://www.sharadaseva.org/events/satyanarayana-puja",
+      "address": "1633 S Main St, Milpitas, CA 95035",
+      "geocode_precision": "street address"
     },
     {
       "id": "7c962f80978024",
@@ -5672,8 +5683,8 @@
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
       "city": "Milpitas",
       "region": "South Bay",
-      "lat": null,
-      "lon": null,
+      "lat": 37.406724,
+      "lon": -121.902821,
       "category": "Community",
       "min_age": null,
       "max_age": null,
@@ -5681,7 +5692,9 @@
       "community": "Hindu temple",
       "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
       "source_url": "https://www.sharadaseva.org/events/sankatahara-chaturthi",
-      "registration_url": "https://www.sharadaseva.org/events/sankatahara-chaturthi"
+      "registration_url": "https://www.sharadaseva.org/events/sankatahara-chaturthi",
+      "address": "1633 S Main St, Milpitas, CA 95035",
+      "geocode_precision": "street address"
     },
     {
       "id": "fb62b3589bf0c5",
@@ -5983,7 +5996,7 @@
       "start": "2026-12-31T04:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "1821 Coit St. Manteca, CA 94337",
       "city": "Bay Area",
       "region": "Bay Area",
       "lat": null,
@@ -5995,7 +6008,8 @@
       "community": "Sikh community",
       "source_name": "Akhand Kirtani Jatha – Bay Area Programs",
       "source_url": "https://www.akj.org/programdetail.php?q=NDcwNA==",
-      "registration_url": "https://www.akj.org/programdetail.php?q=NDcwNA=="
+      "registration_url": "https://www.akj.org/programdetail.php?q=NDcwNA==",
+      "address": "1821 Coit St. Manteca, CA 94337"
     },
     {
       "id": "4f628ebc8192f1",
@@ -6004,7 +6018,7 @@
       "start": "2026-12-31T04:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "1821 Coit St. Manteca, CA 94337",
       "city": "Bay Area",
       "region": "Bay Area",
       "lat": null,
@@ -6016,7 +6030,8 @@
       "community": "Sikh community",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDcwNA==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcwNA=="
+      "registration_url": "https://akj.org/programdetail.php?q=NDcwNA==",
+      "address": "1821 Coit St. Manteca, CA 94337"
     },
     {
       "id": "0d2e936c39b237",
@@ -6840,8 +6855,8 @@
       "venue": "1110 Stevenson Blvd. Fremont, CA 94538",
       "city": "Gujarati",
       "region": "Bay Area",
-      "lat": null,
-      "lon": null,
+      "lat": 37.5567223,
+      "lon": -121.9599614,
       "category": "Community",
       "min_age": null,
       "max_age": null,
@@ -6849,7 +6864,9 @@
       "community": "Indian community",
       "source_name": "Gujarati Cultural Association of Bay Area (GCA)",
       "source_url": "https://www.gcabayarea.org/events/01m96nt5ebcw0vm3gx0jbbh6ma",
-      "registration_url": "https://www.gcabayarea.org/events/01m96nt5ebcw0vm3gx0jbbh6ma"
+      "registration_url": "https://www.gcabayarea.org/events/01m96nt5ebcw0vm3gx0jbbh6ma",
+      "address": "1110 Stevenson Blvd. Fremont, CA 94538",
+      "geocode_precision": "street address"
     },
     {
       "id": "1c40eee220802b",
@@ -7062,6 +7079,27 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDUyNQ=="
     },
     {
+      "id": "7cf04dbb0d08d0",
+      "title": "Member Morning",
+      "description": "<p>Join us for exclusive member-only hours! Skip the crowds and enjoy a complimentary breakfast of bagels, muffins, juice, and coffee. RSVP is required to attend—this helps us ensure a great experience…</p>\\n",
+      "start": "2027-01-23T08:30:00-08:00",
+      "end": "2027-01-23T09:30:00-08:00",
+      "time_known": true,
+      "venue": "CuriOdyssey",
+      "city": "San Mateo",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "0",
+      "community": "Museum & science",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/member-morning-01-2027/",
+      "registration_url": "https://curiodyssey.org/event/member-morning-01-2027/"
+    },
+    {
       "id": "c91e37d497dfad",
       "title": "Annual Akhand Keertan Smaagam",
       "description": "Annual Akhand Keertan Smaagam Guru Teg Bahadur Nagar, Mumbai Guru Teg Bahadur Nagar, Mumbai Mumbai (MH) 2027-01-27, Wednesday To 2027-01-31, Sunday 7:00 PM to 4:00 AM",
@@ -7257,7 +7295,7 @@
       "start": "2027-02-13T04:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "",
+      "venue": "3636 Gurdwara Ave, California, USA",
       "city": "Bay Area",
       "region": "Bay Area",
       "lat": null,
@@ -7269,7 +7307,8 @@
       "community": "Sikh community",
       "source_name": "Akhand Kirtani Jatha – Bay Area Programs",
       "source_url": "https://www.akj.org/programdetail.php?q=NDQ3Nw==",
-      "registration_url": "https://www.akj.org/programdetail.php?q=NDQ3Nw=="
+      "registration_url": "https://www.akj.org/programdetail.php?q=NDQ3Nw==",
+      "address": "3636 Gurdwara Ave, California, USA"
     },
     {
       "id": "173ceaaa260062",
@@ -7618,7 +7657,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7631,7 +7670,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.6,
       "error": null
     },
     {
@@ -7643,7 +7682,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.43,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7656,7 +7695,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.67,
+      "duration_seconds": 1.28,
       "error": null
     },
     {
@@ -7668,7 +7707,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.74,
       "error": null
     },
     {
@@ -7680,7 +7719,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.27,
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -7692,7 +7731,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.43,
+      "duration_seconds": 2.69,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7705,7 +7744,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.54,
+      "duration_seconds": 0.68,
       "error": null
     },
     {
@@ -7717,7 +7756,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "libcal_html",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.45,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7730,7 +7769,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.38,
       "error": null
     },
     {
@@ -7742,7 +7781,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.73,
+      "duration_seconds": 0.67,
       "error": "404 Client Error: Not Found for url: https://www.ssfca.gov/departments/library/events"
     },
     {
@@ -7754,7 +7793,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7767,7 +7806,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 3.84,
+      "duration_seconds": 3.46,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7780,7 +7819,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.63,
+      "duration_seconds": 3.67,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7793,7 +7832,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7806,7 +7845,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.86,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7819,7 +7858,7 @@
       "status": "http_error",
       "http_status": 405,
       "parser": null,
-      "duration_seconds": 0.07,
+      "duration_seconds": 0.16,
       "error": "405 Client Error: Not Allowed for url: https://www.exploratorium.edu/visit/calendar"
     },
     {
@@ -7831,7 +7870,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.63,
+      "duration_seconds": 0.5,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7844,7 +7883,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.38,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7857,7 +7896,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.61,
+      "duration_seconds": 0.76,
       "error": null
     },
     {
@@ -7869,7 +7908,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.74,
+      "duration_seconds": 0.67,
       "error": null
     },
     {
@@ -7881,7 +7920,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.7,
+      "duration_seconds": 0.69,
       "error": null
     },
     {
@@ -7893,7 +7932,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.43,
       "error": "Communico/LibNet calendar shell did not expose event records; a public RSS/iCalendar feed may need to be enabled.",
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7906,7 +7945,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "civicplus_rss",
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.43,
       "error": null
     },
     {
@@ -7918,7 +7957,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 2.36,
+      "duration_seconds": 0.84,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 1,
@@ -7946,7 +7985,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.2,
+      "duration_seconds": 1.05,
       "error": "BATA page returned a small JavaScript shell with no event links; no public feed/API was exposed to the collector.",
       "content_type": "text/html; charset=utf-8",
       "html_bytes": 4043,
@@ -7965,7 +8004,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.04,
+      "duration_seconds": 0.08,
       "error": "403 Client Error: Forbidden for url: https://www.baps.org/Global-Network/North-America/SanJose/Upcoming-Events.aspx"
     },
     {
@@ -7977,7 +8016,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.49,
+      "duration_seconds": 0.42,
       "error": null,
       "content_type": "text/html;charset=iso-8859-1"
     },
@@ -7990,7 +8029,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.22,
+      "duration_seconds": 4.84,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8003,7 +8042,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.71,
+      "duration_seconds": 0.56,
       "error": null,
       "content_type": "text/html"
     },
@@ -8016,7 +8055,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.2,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8029,7 +8068,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.2,
+      "duration_seconds": 2.43,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8042,7 +8081,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html;charset=utf-8"
     },
@@ -8055,7 +8094,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.18,
+      "duration_seconds": 0.36,
       "error": null,
       "content_type": "text/html"
     },
@@ -8068,7 +8107,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 2.98,
+      "duration_seconds": 0.58,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8081,7 +8120,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.79,
       "error": null
     },
     {
@@ -8093,7 +8132,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.47,
+      "duration_seconds": 0.43,
       "error": null,
       "content_type": "text/html"
     },
@@ -8106,7 +8145,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.08,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html;charset=ISO-8859-1"
     },
@@ -8119,7 +8158,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.13,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8132,7 +8171,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.41,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8145,7 +8184,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.12,
+      "duration_seconds": 1.0,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8158,7 +8197,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.42,
+      "duration_seconds": 1.39,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8171,7 +8210,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.47,
+      "duration_seconds": 1.68,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8184,7 +8223,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.49,
+      "duration_seconds": 1.74,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8197,7 +8236,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.45,
+      "duration_seconds": 1.54,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8210,7 +8249,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.47,
+      "duration_seconds": 1.96,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8223,7 +8262,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.23,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8236,7 +8275,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.45,
+      "duration_seconds": 1.35,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8249,7 +8288,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.25,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8262,7 +8301,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.42,
+      "duration_seconds": 1.75,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8275,7 +8314,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.1,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8288,7 +8327,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.34,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8301,7 +8340,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.92,
+      "duration_seconds": 0.96,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8327,7 +8366,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8340,7 +8379,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.48,
+      "duration_seconds": 1.06,
       "error": "404 Client Error: Not Found for url: https://creativity.org/events/"
     },
     {
@@ -8352,7 +8391,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.06,
+      "duration_seconds": 0.09,
       "error": "403 Client Error: Forbidden for url: https://museumca.org/events/"
     },
     {
@@ -8364,7 +8403,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.06,
+      "duration_seconds": 0.11,
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -8376,7 +8415,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 1.09,
+      "duration_seconds": 1.82,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8389,7 +8428,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.18,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8402,7 +8441,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.36,
+      "duration_seconds": 0.39,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8415,7 +8454,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.1,
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -8427,7 +8466,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.22,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8440,7 +8479,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.09,
+      "duration_seconds": 0.06,
       "error": "403 Client Error: Forbidden for url: https://www.parks.marincounty.gov/events"
     },
     {
@@ -8452,7 +8491,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.08,
+      "duration_seconds": 0.35,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8465,7 +8504,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.03,
+      "duration_seconds": 1.59,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8478,7 +8517,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.21,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8491,7 +8530,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 2.14,
+      "duration_seconds": 0.24,
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -8503,7 +8542,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.94,
+      "duration_seconds": 0.82,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8516,7 +8555,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.27,
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -8528,7 +8567,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.51,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8541,7 +8580,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.12,
+      "duration_seconds": 1.7,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8554,7 +8593,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.09,
+      "duration_seconds": 0.04,
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -8566,7 +8605,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.7,
+      "duration_seconds": 0.99,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8579,7 +8618,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.06,
+      "duration_seconds": 0.17,
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -8591,7 +8630,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.18,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8604,7 +8643,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 4.95,
+      "duration_seconds": 4.72,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8617,7 +8656,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.2,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8630,9 +8669,9 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.57,
+      "duration_seconds": 1.3,
       "error": null,
-      "content_type": "text/html; charset=utf-8"
+      "content_type": "text/html;charset=utf-8"
     },
     {
       "name": "Bay Area Tamil Manram",
@@ -8643,7 +8682,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.11,
+      "duration_seconds": 1.53,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8656,7 +8695,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.43,
+      "duration_seconds": 12.11,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8669,7 +8708,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.75,
+      "duration_seconds": 2.77,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8682,7 +8721,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.58,
+      "duration_seconds": 0.75,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8695,7 +8734,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.09,
+      "duration_seconds": 0.03,
       "error": null,
       "content_type": "text/html"
     },
@@ -8708,7 +8747,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.72,
+      "duration_seconds": 0.87,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8721,7 +8760,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.36,
+      "duration_seconds": 0.31,
       "error": null,
       "content_type": "text/html"
     },
@@ -8734,7 +8773,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 3.91,
+      "duration_seconds": 4.03,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8747,7 +8786,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.3,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8760,7 +8799,7 @@
       "status": "http_error",
       "http_status": null,
       "parser": null,
-      "duration_seconds": 0.07,
+      "duration_seconds": 0.13,
       "error": "HTTPSConnectionPool(host='www.chinmayamission.org', port=443): Max retries exceeded with url: /centers/sanjose (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     {
@@ -8772,7 +8811,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.46,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8785,7 +8824,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 3.33,
+      "duration_seconds": 4.8,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 10,

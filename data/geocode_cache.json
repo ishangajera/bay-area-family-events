@@ -1,0 +1,44 @@
+{
+  "1900 sixth st, berkeley, ca 94710": {
+    "lat": 37.869004,
+    "lon": -122.298514,
+    "display_name": "1900;1904, Sixth Street, West Berkeley, Berkeley, Alameda County, California, 94710, United States"
+  },
+  "4 pm palega recreation center 500 felton street san francisco ca 94117": null,
+  "3550 hillcrest road el sobrante, ca 94803": null,
+  "2 pm sunset dunes great highway, california, usa": null,
+  "3 pm sunset dunes and upper great highway 1611 upper great highway san francisco ca 94122": null,
+  "7200 bancroft avenue, oakland, ca": {
+    "lat": 37.7674145,
+    "lon": -122.1783868,
+    "display_name": "Burger King, 7200, Bancroft Avenue, Eastmont, Oakland, Alameda County, California, 94605, United States"
+  },
+  "1633 s main st, milpitas, ca 95035": {
+    "lat": 37.406724,
+    "lon": -121.902821,
+    "display_name": "1633, South Main Street, Milpitas, Santa Clara County, California, 95035, United States"
+  },
+  "300 estudillo ave. san leandro, ca 94577": {
+    "lat": 37.7260363,
+    "lon": -122.1540549,
+    "display_name": "San Leandro Community Library, 300, Estudillo Avenue, San Leandro, Alameda County, California, 94577, United States"
+  },
+  "1231 addison st. berkeley, ca 94702": {
+    "lat": 37.8689055,
+    "lon": -122.2880014,
+    "display_name": "Berkeley Unified School District Board Room, 1231, Addison Street, Central Berkeley, Berkeley, Alameda County, California, 94702, United States"
+  },
+  "00 come out to sunset dunes and sloat boulevard, california, usa": null,
+  "1155 santa clara ave, alameda, ca": {
+    "lat": 37.7735927,
+    "lon": -122.2647871,
+    "display_name": "Mastick Senior Center, 1155, Santa Clara Avenue, Alameda, Alameda County, California, 94501, United States"
+  },
+  "1821 coit st. manteca, ca 94337": null,
+  "1110 stevenson blvd. fremont, ca 94538": {
+    "lat": 37.5567223,
+    "lon": -121.9599614,
+    "display_name": "Fremont Tennis Center, 1110, Stevenson Boulevard, Fremont, Alameda County, California, 94536, United States"
+  },
+  "3636 gurdwara ave, california, usa": null
+}
