@@ -12,7 +12,7 @@ HEADERS={"User-Agent":"BayAreaFamilyEventsBot/1.0 (+https://github.com/ishangaje
 def clean(v):
     if isinstance(v,list): return ", ".join(clean(x) for x in v if x)
     if isinstance(v,dict): return clean(v.get("name") or v.get("streetAddress") or "")
-    return re.sub(r"\\s+"," ",html.unescape(str(v or ""))).strip()
+    return re.sub(r"\s+"," ",html.unescape(str(v or ""))).strip()
 def records(obj):
     if isinstance(obj,list):
         for x in obj: yield from records(x)
@@ -56,7 +56,7 @@ def collect(source):
                     title=clean(item.find("title").get_text() if item.find("title") else "")
                     date=clean(item.find("startDate").get_text() if item.find("startDate") else (item.find("pubDate").get_text() if item.find("pubDate") else ""))
                     link=item.find("link"); href=(link.get("href") if link and link.get("href") else link.get_text() if link else source["url"])
-                    if title and date and re.search(r"20\\d\\d",date):
+                    if title and date and re.search(r"20\d\d",date):
                         key=title+"|"+date
                         events.append({"id":hashlib.sha1(key.encode()).hexdigest()[:14],"title":title,"description":"","start":date,"end":None,"venue":"","city":"","region":source.get("region","East Bay"),"lat":None,"lon":None,"category":"Other","min_age":None,"max_age":None,"price":"","source_name":source["name"],"source_url":urljoin(source["url"],href),"registration_url":None})
         return events, None
@@ -69,6 +69,6 @@ def main():
     unique={e["id"]:e for e in all_events}
     events=sorted(unique.values(),key=lambda e:e["start"])
     output={"generated_at":datetime.now(timezone.utc).isoformat(),"events":events,"source_status":status,"notes":"Only structured event records are included. Confirm details with organizers."}
-    (ROOT/"data/events.json").write_text(json.dumps(output,indent=2,ensure_ascii=False)+"\\n")
+    (ROOT/"data/events.json").write_text(json.dumps(output,indent=2,ensure_ascii=False)+"\n")
     print(json.dumps(status,indent=2)); print(f"Published {len(events)} unique event records.")
 if __name__=="__main__": main()
