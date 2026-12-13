@@ -284,6 +284,59 @@ def parse_ical_date(value, params=""):
         return datetime.strptime(value, "%Y%m%d").replace(tzinfo=ZoneInfo("America/Los_Angeles"))
     except (ValueError, TypeError): return None
 
+def parse_libcal_html(soup, source, page_url):
+    """Extract dated child/family events from the public LibCal upcoming-events page."""
+    out, seen = [], set()
+    child_terms = ("children", "child", "kids", "family", "families", "storytime", "story time",
+                   "toddler", "preschool", "baby", "babies", "craft", "lego", "stem", "robot", "puppet")
+    for heading in soup.find_all(["h2", "h3", "h4"]):
+        title = clean(heading.get_text(" ", strip=True))
+        if len(title) < 4 or title.lower() in ("check out these upcoming library events", "upcoming events", "events"):
+            continue
+        node, card_text, event_date = heading, "", None
+        for _ in range(5):
+            if not node or not getattr(node, "parent", None): break
+            node = node.parent
+            card_text = clean(node.get_text(" ", strip=True))
+            if len(card_text) > 1800: break
+            if title.lower() not in card_text.lower(): continue
+            if not any(term in card_text.lower() for term in child_terms): continue
+            event_date = extract_date(card_text)
+            if event_date: break
+        if not event_date: continue
+        try:
+            day = date_parser.parse(event_date).date()
+            if day < datetime.now().date() - timedelta(days=2): continue
+        except (ValueError, TypeError): continue
+        tm = re.search(r"(\d{1,2})(?::(\d{2}))?\s*(AM|PM)", card_text, re.I)
+        start_dt = datetime.combine(day, datetime.min.time())
+        if tm:
+            hour, minute = int(tm.group(1)), int(tm.group(2) or 0)
+            if tm.group(3).upper() == "PM" and hour != 12: hour += 12
+            if tm.group(3).upper() == "AM" and hour == 12: hour = 0
+            start_dt = start_dt.replace(hour=hour, minute=minute)
+        start_dt = start_dt.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
+        href = ""
+        for a in heading.find_all("a", href=True) + (node.find_all("a", href=True) if node else []):
+            if "/event/" in a.get("href", "").lower():
+                href = urljoin(page_url, a["href"]); break
+        if not href:
+            parent_link = heading.find_parent("a", href=True)
+            if parent_link: href = urljoin(page_url, parent_link["href"])
+        if not href: href = page_url
+        if href in seen: continue
+        seen.add(href)
+        room = re.search(r"(?:Room|Location)\s*:\s*([^|]{3,100})", card_text, re.I)
+        venue = room.group(1).strip() if room else source.get("locality", "")
+        key = "|".join((title.lower(), start_dt.isoformat(), href))
+        out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
+            "description": card_text[:900], "start": start_dt.isoformat(), "end": None,
+            "venue": venue, "city": source.get("locality", ""), "region": source.get("region", "South Bay"),
+            "lat": None, "lon": None, "category": "Library", "min_age": None, "max_age": None,
+            "price": "Free", "community": source.get("community", "Library"),
+            "source_name": source["name"], "source_url": href, "registration_url": href})
+    return out
+
 def parse_ical_feed(text, source, page_url):
     out = []
     child_terms = ("kid", "child", "family", "families", "storytime", "story time", "toddler",
@@ -425,6 +478,14 @@ def collect(source):
             response.raise_for_status()
             events = parse_civicplus_rss(response.text, source, feed_url)
             parser_used = "civicplus_rss"
+        elif source.get("adapter") == "libcal_html":
+            response = SESSION.get(source["url"], timeout=30)
+            status["http_status"] = response.status_code
+            response.raise_for_status()
+            soup = BeautifulSoup(response.text, "html.parser")
+            status["content_type"] = response.headers.get("content-type", "")
+            events = parse_libcal_html(soup, source, response.url)
+            parser_used = "libcal_html"
         else:
             response = SESSION.get(source["url"], timeout=30)
             status["http_status"] = response.status_code
