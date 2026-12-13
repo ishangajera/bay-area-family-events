@@ -2,11 +2,11 @@
   "sources": [
     {
       "name": "510 Families",
-      "url": "https://www.510families.com/",
+      "url": "https://www.510families.com/calendar/",
       "region": "East Bay",
-      "adapter": "jsonld",
+      "adapter": "510families_calendar",
       "enabled": true,
-      "validation": "pending",
+      "validation": "calendar_page_adapter",
       "community": "Family events"
     },
     {
@@ -1472,6 +1472,42 @@
       "validation": "dedicated_detail_parser_configured",
       "notes": "Official Sri Sharadamba Temple / Sringeri Education and Vedic Academy events page.",
       "venue_default": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035"
+    },
+    {
+      "name": "Outdoor Supply Hardware Events",
+      "url": "https://outdoorsupplyhardware.com/calendar",
+      "adapter": "retail_event_cards",
+      "region": "Bay Area",
+      "community": "Kids workshops & family events",
+      "enabled": true,
+      "validation": "official_events_calendar"
+    },
+    {
+      "name": "Michaels Classes & Events",
+      "url": "https://www.michaels.com/events",
+      "adapter": "retail_event_cards",
+      "region": "Bay Area",
+      "community": "Kids crafts & classes",
+      "enabled": true,
+      "validation": "official_events_page"
+    },
+    {
+      "name": "The Home Depot Kids Workshops",
+      "url": "https://www.homedepot.com/c/kids-workshop",
+      "adapter": "retail_event_cards",
+      "region": "Bay Area",
+      "community": "Kids workshops",
+      "enabled": true,
+      "validation": "official_kids_workshops"
+    },
+    {
+      "name": "Lowe's Kids Club Workshops",
+      "url": "https://www.lowes.com/diy-projects-and-ideas/workshops",
+      "adapter": "retail_event_cards",
+      "region": "Bay Area",
+      "community": "Kids workshops",
+      "enabled": true,
+      "validation": "official_kids_workshops"
     }
   ]
 }
