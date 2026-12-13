@@ -31,6 +31,150 @@
       "adapter": "jsonld",
       "enabled": true,
       "validation": "pending"
+    },
+    {
+      "name": "Contra Costa County Library Events",
+      "url": "https://ccclib.org/events/",
+      "region": "East Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Hayward Public Library Calendar",
+      "url": "https://hayward.librarycalendar.com/",
+      "region": "East Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "San José Public Library Events",
+      "url": "https://www.sjpl.org/events/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Santa Clara County Library Events",
+      "url": "https://sccl.bibliocommons.com/v2/events",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Santa Clara City Library Kids Events",
+      "url": "https://www.sclibrary.org/calendar/events/kids-events",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Children's Discovery Museum of San Jose Calendar",
+      "url": "https://www.cdm.org/calendar/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Palo Alto City Library Events",
+      "url": "https://library.cityofpaloalto.org/events/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Sunnyvale Public Library Events",
+      "url": "https://sunnyvale.libcal.com/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "San Mateo County Libraries Events",
+      "url": "https://smcl.org/events/",
+      "region": "Peninsula",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "South San Francisco Public Library Events",
+      "url": "https://www.ssf.net/departments/library/events",
+      "region": "Peninsula",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Bay Area Discovery Museum Events",
+      "url": "https://bayareadiscoverymuseum.org/events/",
+      "region": "North Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "CuriOdyssey Events",
+      "url": "https://curiodyssey.org/events/",
+      "region": "Peninsula",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Marin County Free Library Events",
+      "url": "https://marinlibrary.org/events/",
+      "region": "North Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Sonoma County Library Events",
+      "url": "https://sonomalibrary.org/events",
+      "region": "North Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "San Francisco Public Library Events",
+      "url": "https://sfpl.org/events",
+      "region": "San Francisco",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Exploratorium Events",
+      "url": "https://www.exploratorium.edu/visit/calendar",
+      "region": "San Francisco",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "California Academy of Sciences Events",
+      "url": "https://www.calacademy.org/events",
+      "region": "San Francisco",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
+    },
+    {
+      "name": "Oakland Zoo Events",
+      "url": "https://www.oaklandzoo.org/events",
+      "region": "East Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending"
     }
   ]
 }
