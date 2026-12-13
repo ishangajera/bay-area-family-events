@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "data/sources.json"
+      - "data/sources.json"\n      - "scripts/collect_events.py"
       - ".github/workflows/collect.yml"
 permissions:
   contents: write
