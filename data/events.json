@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:51:27.792154+00:00",
+  "generated_at": "2026-12-13T01:52:07.962786+00:00",
   "events": [
     {
       "id": "60ccf9be86aec1",
@@ -42,26 +42,6 @@
       "registration_url": "https://berkeleyca.gov/community-recreation/events"
     },
     {
-      "id": "e222f58db5db1c",
-      "title": "Sree Akhand Paatth Saaheb",
-      "description": "Sree Akhand Paatth Saaheb ਚਾਰ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਅਤੇ ਚਮਕੌਰ ਦੀ ਗੜ੍ਹੀ ਦੇ ਸਮੂਹ ਸ਼ਹੀਦ ਸਿੰਘਾਂ ਦੀ ਪਾਵਨ ਯਾਦ ਵਿੱਚ Residence of Bhai Jatinder Singh Jee NY/NJ/CT (NY) 2026-12-11, Friday To 2026-12-13, Sunday 4:00 AM to 11:00 AM",
-      "start": "2026-12-11T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcwMw==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcwMw=="
-    },
-    {
       "id": "b6f7e93097af76",
       "title": "North Pole Nights",
       "description": "",
@@ -100,26 +80,6 @@
       "source_name": "Children's Discovery Museum of San Jose Calendar",
       "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-13/",
       "registration_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-13/"
-    },
-    {
-      "id": "83f514d2487745",
-      "title": "Raensabaayee Keertan",
-      "description": "Raensabaayee Keertan Dedicated to Guru Tegh Bahadur Sahib's Shaheedee Gurdwara Sahib of El Sobrante 3550 Hillcrest Road El Sobrante, CA 94803 Bay Area (CA) 2026-12-12, Saturday 6:00 PM to 4:00 AM",
-      "start": "2026-12-12T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha – Bay Area Programs",
-      "source_url": "https://www.akj.org/programdetail.php?q=NDI0Nw==",
-      "registration_url": "https://www.akj.org/programdetail.php?q=NDI0Nw=="
     },
     {
       "id": "8c238d4489a90e",
@@ -340,46 +300,6 @@
       "source_name": "Fremont Hindu Temple",
       "source_url": "javascript:void('0');",
       "registration_url": "javascript:void('0');"
-    },
-    {
-      "id": "30a5a94cfe5dc0",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2026-12-12, Saturday 3:00 AM to 9:00 AM",
-      "start": "2026-12-12T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDUzMQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDUzMQ=="
-    },
-    {
-      "id": "94db57599eb616",
-      "title": "Annual Akhand Keertan Smaagam",
-      "description": "Annual Akhand Keertan Smaagam Guru Teg Bahadar Sahib ji de Shaheedee Purab nu Samarpit Patna Sahib Sri Harimandar Ji, Patna Sahib, Bihar PatnaSahib (Bihar) 2026-12-12, Saturday To 2026-12-16, Wednesday 9:00 AM to 4:00 AM",
-      "start": "2026-12-12T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDY5Ng==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDY5Ng=="
     },
     {
       "id": "f5dfa340a6d221",
@@ -1660,26 +1580,6 @@
       "source_name": "Shiva Murugan Temple",
       "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2546/-/sukla-sashti,-karthigai-somavaram-week-5-celebrations.html",
       "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2546/-/sukla-sashti,-karthigai-somavaram-week-5-celebrations.html"
-    },
-    {
-      "id": "c96ba792c34b08",
-      "title": "Annual Akhand Keertan Smaagam",
-      "description": "Annual Akhand Keertan Smaagam Sri Guru Singh Sabha Coventry Sri Guru Singh Sabha Coventry 47-49 Cross Rd, Coventry CV6 5GR Coventry (West Midlands) 2026-12-14, Monday To 2026-12-20, Sunday 4:00 AM to 4:00 AM",
-      "start": "2026-12-14T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDYxOQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDYxOQ=="
     },
     {
       "id": "292ff4c64196d6",
@@ -3862,46 +3762,6 @@
       "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2551/-/margazhi-sangamam-cultural-festival-all-deities-abhishekam-aarathi.html"
     },
     {
-      "id": "031523cc04a7ce",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2026-12-19, Saturday 3:00 AM to 9:00 AM",
-      "start": "2026-12-19T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDUzMA==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDUzMA=="
-    },
-    {
-      "id": "a699f87e5c68b3",
-      "title": "Akhand Keertan",
-      "description": "Akhand Keertan In Loving Memory of Chaar Sahibzaade and Samoh Shaheed Singh Singhnia Guru Gobind Singh Sikh Center - Plainview Gurdwara 1065 Old Country Rd, Plainview, NY 11803 NY/NJ/CT (NY) 2026-12-19, Saturday 6:00 PM to 11:00 PM",
-      "start": "2026-12-19T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcxOA==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcxOA=="
-    },
-    {
       "id": "795ecb7982e147",
       "title": "Subscribe for Monthly Seva Recurring contribution starting at $11/month",
       "description": "Temple Events DEC 12 06:00 PM Rathostavam & Annadanam Register DEC 14 06:00 PM Shashthi - Archana Register DEC 14 7:00 PM Monday Rudrabhishekam Register DEC 19 06:00 PM Geeta Jayanti DEC 19 06:00 PM Rathostavam & Annadanam Register DEC 19 09:00 AM Vaikuntha Ekadashi Register DEC 21 06:30 PM Pradosham - Rudraabhishekam Register Show All Subscribe for Monthly Seva Recurring contribution starting at $11/month DONATE STOCK Gift shares directly to SEVA Wallpaper Downloads Loading...",
@@ -4180,26 +4040,6 @@
       "source_name": "Shiva Murugan Temple",
       "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2552/-/margazhi-sangamam-cultural-festival-vaikunda-ekadasi.html",
       "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2552/-/margazhi-sangamam-cultural-festival-vaikunda-ekadasi.html"
-    },
-    {
-      "id": "41f69c54b63ae2",
-      "title": "Annual Akhand Keertan Smaagam",
-      "description": "Annual Akhand Keertan Smaagam In Loving Memory of Maataa Gujar Kaur Jee, Chaar Saahebzaade and other Shaheed Soormey Various Gurudwara Saahebs Across the GTA Toronto (ON) 2026-12-20, Sunday To 2026-12-27, Sunday 3:00 AM to 4:00 AM",
-      "start": "2026-12-20T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDY0Nw==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDY0Nw=="
     },
     {
       "id": "f06331a57420cb",
@@ -4582,26 +4422,6 @@
       "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10793&month=12&year=2026&day=12&calType=0"
     },
     {
-      "id": "9dd8bba4dc120d",
-      "title": "Annual Akhand Keertan Smaagam",
-      "description": "Annual Akhand Keertan Smaagam Gurdwara Joitysaroop Sahib, SH12A, Jyoti Saroop, Fatehgarh Sahib, Punjab 140407 FatehgarhSahib (PB) 2026-12-23, Wednesday To 2026-12-28, Monday 5:30 AM to 5:30 AM",
-      "start": "2026-12-23T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDY5MQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDY5MQ=="
-    },
-    {
       "id": "797e8307fd0e06",
       "title": "WinterFest: Frosty Science",
       "description": "<p>Step Into a Season of Science and Wonder! December 16th, 2026-January 3rd, 2027 Closed December 24th-25th & January 1st Celebrate the magic of winter at Chabot Space & Science Center […]</p>\\n",
@@ -4760,26 +4580,6 @@
       "source_name": "San Francisco Recreation & Parks",
       "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10796&month=12&year=2026&day=12&calType=0",
       "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10796&month=12&year=2026&day=12&calType=0"
-    },
-    {
-      "id": "cd119668ae01a4",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2026-12-26, Saturday 3:00 AM to 9:00 AM",
-      "start": "2026-12-26T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDUyOQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDUyOQ=="
     },
     {
       "id": "1aadd7700c9cee",
@@ -5102,26 +4902,6 @@
       "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10800&month=12&year=2026&day=12&calType=0"
     },
     {
-      "id": "2f962a5ac1d56f",
-      "title": "Sree Akhand Paatth Saaheb",
-      "description": "Sree Akhand Paatth Saaheb Toronto Sikh Education Center 13230 Centerville Creek Road, Caledon Toronto (ON) 2026-12-30, Wednesday To 2027-01-01, Friday 5:00 AM to 10:00 AM",
-      "start": "2026-12-30T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDU4Mg==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDU4Mg=="
-    },
-    {
       "id": "e21daecd4ec7a1",
       "title": "WinterFest: Frosty Science",
       "description": "<p>Step Into a Season of Science and Wonder! December 16th, 2026-January 3rd, 2027 Closed December 24th-25th & January 1st Celebrate the magic of winter at Chabot Space & Science Center […]</p>\\n",
@@ -5182,26 +4962,6 @@
       "registration_url": "https://www.cdm.org/event/noon-years-eve/"
     },
     {
-      "id": "428030b5634b3b",
-      "title": "Akhand Keertan Smaagam",
-      "description": "Akhand Keertan Smaagam Manteca 1821 Coit St. Manteca, CA 94337 Bay Area (California) 2026-12-31, Thursday To 2027-01-03, Sunday 4:00 AM to 4:00 AM",
-      "start": "2026-12-31T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha – Bay Area Programs",
-      "source_url": "https://www.akj.org/programdetail.php?q=NDcwNA==",
-      "registration_url": "https://www.akj.org/programdetail.php?q=NDcwNA=="
-    },
-    {
       "id": "0d2e936c39b237",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 31, 2026, 5:00 AM Cycle Track Open All Day 2026-12-31T05:00:00 Event Location San Francisco CA 94612 More Details",
@@ -5220,26 +4980,6 @@
       "source_name": "San Francisco Recreation & Parks",
       "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=12&calType=0",
       "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=12&calType=0"
-    },
-    {
-      "id": "5f7346d065f171",
-      "title": "Akhand Keertan",
-      "description": "Akhand Keertan Residence Bhai Damanjit Singh Jee 221 Pascack Rd Woodcliff Lane, NJ 07677 NY/NJ/CT (NJ) 2026-12-31, Thursday To 2027-01-01, Friday 7:00 PM to 12:30 AM",
-      "start": "2026-12-31T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcwMg==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcwMg=="
     },
     {
       "id": "33f377258bf700",
@@ -5342,26 +5082,6 @@
       "registration_url": null
     },
     {
-      "id": "70c75bb02ab557",
-      "title": "Sree Akhand Paatth Saaheb",
-      "description": "Sree Akhand Paatth Saaheb Parkash GurPurab Guru Gobind Singh Ji Residence of Bhai Jatinder Singh Jee 4016 Jean Ave., Bethpage, NY NY/NJ/CT (NY) 2027-01-01, Friday To 2027-01-03, Sunday 4:00 AM to 11:00 AM",
-      "start": "2027-01-01T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDY4OQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDY4OQ=="
-    },
-    {
       "id": "56c2077a96fb68",
       "title": "Closed New Year’s Day",
       "description": "",
@@ -5400,46 +5120,6 @@
       "source_name": "Gilroy Gardens",
       "source_url": "https://www.gilroygardens.org/mc-events/regular-park-hours-9/?mc_id=638",
       "registration_url": null
-    },
-    {
-      "id": "e1869960c26ebd",
-      "title": "Annual Akhand Keertan Smaagam",
-      "description": "Annual Akhand Keertan Smaagam Gurudwara Sri Guru Singh Sabha, Model Town Opp: Post Office, Ludhiana Gurudwara Sri Guru Singh Sabha, Model Town Opp: Post Office, Ludhiana Ludhiana (PB) 2027-01-02, Saturday To 2027-01-06, Wednesday 2:00 AM to 5:00 AM",
-      "start": "2027-01-02T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDY5Mw==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDY5Mw=="
-    },
-    {
-      "id": "4807cc374ba4ea",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-01-02, Saturday 3:00 AM to 9:00 AM",
-      "start": "2027-01-02T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDUyOA==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDUyOA=="
     },
     {
       "id": "1f48a0e887f6f6",
@@ -5742,46 +5422,6 @@
       "registration_url": "https://www.cdm.org/event/el-dia-de-los-tres-reyes-magos/"
     },
     {
-      "id": "74320f827401a4",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-01-09, Saturday 3:00 AM to 9:00 AM",
-      "start": "2027-01-09T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDUyNw==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDUyNw=="
-    },
-    {
-      "id": "484962c9ba3e27",
-      "title": "Raensabaayee Keertan",
-      "description": "Raensabaayee Keertan Gurdwara Sahib Sikh Cultural Society NY/NJ/CT (NY) 2027-01-09, Saturday 7:00 PM to 3:00 AM",
-      "start": "2027-01-09T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDY5Mg==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDY5Mg=="
-    },
-    {
       "id": "d144cd71925c7f",
       "title": "Union City Library Tiny Art Event",
       "description": "<p>Announcing Union City Library's 3rd annual Tiny Art Event!</p> <p><strong>How it works:</strong></p> <ul><li> Pick up a tiny canvas from the reference desk anytime the library is open in January. </li><li>Draw, paint, or collage your artwork onto the canvas. </li><li>Return your finished canvas to the library by January 30, 2027 to be included in the art show. </li></ul> <p>Artwork will be displayed throughout the library during February!</p> <p>All ages are invited to participate. No registration is required; however, supplies are limited. One canvas per member please.</p> <p></p>",
@@ -5920,46 +5560,6 @@
       "source_name": "Union City Library – Events",
       "source_url": "https://aclibrary.bibliocommons.com/events/6ad3f5369d27a0004551a92d",
       "registration_url": "https://aclibrary.bibliocommons.com/events/6ad3f5369d27a0004551a92d"
-    },
-    {
-      "id": "3e9151fd2743cb",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-01-16, Saturday 3:00 AM to 9:00 AM",
-      "start": "2027-01-16T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDUyNg==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDUyNg=="
-    },
-    {
-      "id": "1c40eee220802b",
-      "title": "Raensabaayee Keertan",
-      "description": "Raensabaayee Keertan Parkash Gurpurab Guru Gobind Singh Jee Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 2, 3, 4) 7080 Dixie Rd, Mississauga, ON L6S 1B7 Toronto (ON) 2027-01-16, Saturday To 2027-01-17, Sunday 7:00 PM to 3:00 AM",
-      "start": "2027-01-16T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcwOQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcwOQ=="
     },
     {
       "id": "7954269bffebe8",
@@ -6162,46 +5762,6 @@
       "registration_url": null
     },
     {
-      "id": "4ef800b1b8c9fa",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-01-23, Saturday 3:00 AM to 9:00 AM",
-      "start": "2027-01-23T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDUyNQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDUyNQ=="
-    },
-    {
-      "id": "c91e37d497dfad",
-      "title": "Annual Akhand Keertan Smaagam",
-      "description": "Annual Akhand Keertan Smaagam Guru Teg Bahadur Nagar, Mumbai Guru Teg Bahadur Nagar, Mumbai Mumbai (MH) 2027-01-27, Wednesday To 2027-01-31, Sunday 7:00 PM to 4:00 AM",
-      "start": "2027-01-27T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcxNg==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcxNg=="
-    },
-    {
       "id": "9508aa5c0248ba",
       "title": "Lunar New Year",
       "description": "Lunar New Year Lunar New Year Saturday, January 30 Created in partnership with the Museum’s Chinese and Vietnamese Cultural Advisors, this celebration ushers in a new year with lively performances and hands-on activities. Discover",
@@ -6220,26 +5780,6 @@
       "source_name": "Children's Discovery Museum of San Jose Calendar",
       "source_url": "https://www.cdm.org/event/lunar-new-year/",
       "registration_url": "https://www.cdm.org/event/lunar-new-year/"
-    },
-    {
-      "id": "4189c402f66391",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-01-30, Saturday 3:00 AM to 9:00 AM",
-      "start": "2027-01-30T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDUyNA==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDUyNA=="
     },
     {
       "id": "2d913c56383b09",
@@ -6322,26 +5862,6 @@
       "registration_url": "https://www.hayward-ca.gov/discover/calendar?page=2"
     },
     {
-      "id": "21f7daea96fc4a",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-02-06, Saturday 3:00 AM to 9:00 AM",
-      "start": "2027-02-06T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDUyMw==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDUyMw=="
-    },
-    {
       "id": "2ea60371a332c5",
       "title": "Member Last LooksRM x SFMOMA",
       "description": "",
@@ -6360,46 +5880,6 @@
       "source_name": "SFMOMA",
       "source_url": "https://www.sfmoma.org/event/member-last-looksrm-x-sfmoma/",
       "registration_url": null
-    },
-    {
-      "id": "6212662ddaab24",
-      "title": "Akhand Keertan Smaagam",
-      "description": "Akhand Keertan Smaagam ਬਸੰਤ ਪੰਚਮੀ Sikh Gurdwara San Jose 3636 Gurdwara Ave Bay Area (CA) 2027-02-13, Saturday To 2027-02-21, Sunday 4:00 AM to 4:00 AM",
-      "start": "2027-02-13T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha – Bay Area Programs",
-      "source_url": "https://www.akj.org/programdetail.php?q=NDQ3Nw==",
-      "registration_url": "https://www.akj.org/programdetail.php?q=NDQ3Nw=="
-    },
-    {
-      "id": "173ceaaa260062",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (Ontario) 2027-02-20, Saturday 3:00 AM to 9:00 AM",
-      "start": "2027-02-20T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcwOA==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcwOA=="
     },
     {
       "id": "4fe53afa88d5a4",
@@ -6440,26 +5920,6 @@
       "source_name": "Children's Discovery Museum of San Jose Calendar",
       "source_url": "https://www.cdm.org/celebrate/",
       "registration_url": "https://www.cdm.org/celebrate/"
-    },
-    {
-      "id": "14e5c761685b02",
-      "title": "Annual Akhand Keertan Smaagam",
-      "description": "Annual Akhand Keertan Smaagam Various Gurwara Sahib in Moga Moga (PB) 2027-03-23, Tuesday To 2027-03-28, Sunday 7:00 PM to 4:00 AM",
-      "start": "2027-03-23T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcxMw==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcxMw=="
     },
     {
       "id": "7b8238e3267375",
@@ -6620,126 +6080,6 @@
       "source_name": "Centerville Library",
       "source_url": "https://aclibrary.org/centerville50/",
       "registration_url": "https://aclibrary.org/centerville50/"
-    },
-    {
-      "id": "f889a95bbd2866",
-      "title": "Raensabaayee Keertan",
-      "description": "Raensabaayee Keertan Khalsa Saajna Divas & Vaisakhi Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 2, 3, 4) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-04-17, Saturday To 2027-04-18, Sunday 7:00 PM to 3:00 AM",
-      "start": "2027-04-17T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcxMA==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcxMA=="
-    },
-    {
-      "id": "b6c44853292dbc",
-      "title": "Raensabaayee Keertan",
-      "description": "Raensabaayee Keertan Commemorating Gurpurab Guru Amar Das Saheb Jee Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 2, 3, 4) 7080 Dixie Rd, Mississauga ON L5S 1B7 Toronto (ON) 2027-05-22, Saturday To 2027-05-23, Sunday 7:00 PM to 3:00 AM",
-      "start": "2027-05-22T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcxMQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcxMQ=="
-    },
-    {
-      "id": "df1ece99dc60f1",
-      "title": "Annual Akhand Keertan Smaagam",
-      "description": "Annual Akhand Keertan Smaagam Various Gurdwaras Detroit (MI) 2027-06-02, Wednesday To 2027-06-06, Sunday 4:00 AM to 4:00 AM",
-      "start": "2027-06-02T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDYzMQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDYzMQ=="
-    },
-    {
-      "id": "26aa06eda94ba0",
-      "title": "Akhand Keertan Smaagam",
-      "description": "Akhand Keertan Smaagam Salt Lake City Utah (Sandy) 2027-06-11, Friday To 2027-06-13, Sunday 6:00 AM to 4:00 AM",
-      "start": "2027-06-11T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcwNQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcwNQ=="
-    },
-    {
-      "id": "2426bf37934322",
-      "title": "Akhand Keertan Smaagam",
-      "description": "Akhand Keertan Smaagam Annual New York Akhand Keertan Samagam Various Gurdwaray in New York NY/NJ/CT (NY) 2027-07-30, Friday To 2027-08-08, Sunday 3:00 AM to 5:00 AM",
-      "start": "2027-07-30T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDY1NQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDY1NQ=="
-    },
-    {
-      "id": "b6af3c8e3cf3b4",
-      "title": "Raensabaayee Keertan",
-      "description": "Raensabaayee Keertan Parkash Purab Guru Nanak Dev Saheb Jee Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 2, 3, 4) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-11-06, Saturday To 2027-11-07, Sunday 7:00 PM to 3:00 AM",
-      "start": "2027-11-06T00:00:00",
-      "end": null,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcxMg==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcxMg=="
     }
   ],
   "source_status": [
@@ -6752,7 +6092,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -6765,7 +6105,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.59,
+      "duration_seconds": 0.54,
       "error": null
     },
     {
@@ -6777,7 +6117,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.21,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -6790,7 +6130,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.78,
+      "duration_seconds": 0.74,
       "error": null
     },
     {
@@ -6802,7 +6142,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.8,
+      "duration_seconds": 0.65,
       "error": null
     },
     {
@@ -6814,7 +6154,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.23,
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -6826,7 +6166,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.2,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -6839,7 +6179,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.84,
+      "duration_seconds": 1.09,
       "error": null
     },
     {
@@ -6851,7 +6191,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.21,
       "error": null,
       "feed_event_blocks": 0
     },
@@ -6864,7 +6204,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.39,
+      "duration_seconds": 0.5,
       "error": null
     },
     {
@@ -6876,7 +6216,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.9,
+      "duration_seconds": 0.81,
       "error": "404 Client Error: Not Found for url: https://www.ssfca.gov/departments/library/events"
     },
     {
@@ -6888,7 +6228,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.24,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -6901,7 +6241,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 3.6,
+      "duration_seconds": 3.21,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -6914,7 +6254,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.42,
+      "duration_seconds": 1.82,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -6927,7 +6267,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.7,
+      "duration_seconds": 0.33,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -6940,7 +6280,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.36,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -6950,11 +6290,12 @@
       "region": "San Francisco",
       "community": "Museum & science",
       "found": 0,
-      "status": "http_error",
-      "http_status": 405,
-      "parser": null,
-      "duration_seconds": 0.08,
-      "error": "405 Client Error: Not Allowed for url: https://www.exploratorium.edu/visit/calendar"
+      "status": "zero_events",
+      "http_status": 200,
+      "parser": "none",
+      "duration_seconds": 0.2,
+      "error": null,
+      "content_type": "text/html; charset=utf-8"
     },
     {
       "name": "California Academy of Sciences Events",
@@ -6965,7 +6306,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.53,
+      "duration_seconds": 0.31,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -6978,7 +6319,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.18,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -6991,7 +6332,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 1.3,
+      "duration_seconds": 0.61,
       "error": null
     },
     {
@@ -7003,7 +6344,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.61,
+      "duration_seconds": 0.72,
       "error": null
     },
     {
@@ -7015,7 +6356,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 1.05,
+      "duration_seconds": 0.61,
       "error": null
     },
     {
@@ -7027,7 +6368,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.48,
+      "duration_seconds": 0.32,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7040,7 +6381,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "civicplus_rss",
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.44,
       "error": null
     },
     {
@@ -7052,7 +6393,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 0.56,
+      "duration_seconds": 0.65,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 1,
@@ -7067,7 +6408,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.58,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7080,9 +6421,13 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.84,
+      "duration_seconds": 0.61,
       "error": null,
       "content_type": "text/html; charset=utf-8",
+      "html_bytes": 4043,
+      "html_links": 0,
+      "html_event_link_samples": [],
+      "html_has_event_16": false,
       "detail_links_discovered": 0,
       "detail_pages_with_events": 0
     },
@@ -7107,7 +6452,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.48,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html;charset=iso-8859-1"
     },
@@ -7120,7 +6465,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.13,
+      "duration_seconds": 0.96,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7133,7 +6478,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.68,
       "error": null,
       "content_type": "text/html"
     },
@@ -7146,7 +6491,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.17,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7159,7 +6504,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.17,
+      "duration_seconds": 1.2,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7172,7 +6517,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.15,
       "error": null,
       "content_type": "text/html;charset=utf-8"
     },
@@ -7185,7 +6530,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.28,
       "error": null,
       "content_type": "text/html"
     },
@@ -7198,7 +6543,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 3.64,
+      "duration_seconds": 0.61,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7211,7 +6556,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.73,
+      "duration_seconds": 0.52,
       "error": null
     },
     {
@@ -7223,7 +6568,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.34,
+      "duration_seconds": 1.04,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7236,7 +6581,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.11,
+      "duration_seconds": 0.17,
       "error": null,
       "content_type": "text/html;charset=ISO-8859-1"
     },
@@ -7246,25 +6591,24 @@
       "region": "South Bay",
       "community": "Sikh gurdwara",
       "found": 0,
-      "status": "zero_events",
-      "http_status": 200,
-      "parser": "none",
-      "duration_seconds": 0.2,
-      "error": null,
-      "content_type": "text/html; charset=UTF-8"
+      "status": "blocked",
+      "http_status": 429,
+      "parser": null,
+      "duration_seconds": 0.12,
+      "error": "429 Client Error: Too Many Requests for url: https://www.siliconvalleygurdwara.org/svg-calendar.html"
     },
     {
       "name": "Akhand Kirtani Jatha – Bay Area Programs",
       "url": "https://www.akj.org/programs.php?prg_srch=View+Programs&srch_loc=39&srch_mn=",
       "region": "Bay Area",
       "community": "Sikh community",
-      "found": 3,
-      "status": "ok",
-      "http_status": 200,
-      "parser": "html_cards",
-      "duration_seconds": 0.71,
+      "found": 0,
+      "status": "zero_events",
+      "http_status": 202,
+      "parser": "none",
+      "duration_seconds": 0.29,
       "error": null,
-      "content_type": "text/html; charset=UTF-8"
+      "content_type": "text/html"
     },
     {
       "name": "Sanathana Dharma – Bay Area Temple Events",
@@ -7275,7 +6619,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.92,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7288,7 +6632,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.3,
+      "duration_seconds": 1.39,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7301,7 +6645,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.28,
+      "duration_seconds": 1.17,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7314,7 +6658,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.24,
+      "duration_seconds": 0.51,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7327,7 +6671,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.13,
+      "duration_seconds": 0.51,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7340,7 +6684,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.27,
+      "duration_seconds": 0.5,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7366,7 +6710,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.62,
+      "duration_seconds": 1.5,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7379,7 +6723,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.35,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7392,7 +6736,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.23,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7405,7 +6749,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.21,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7418,7 +6762,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.26,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7431,7 +6775,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.73,
+      "duration_seconds": 0.68,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7444,7 +6788,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7457,7 +6801,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.38,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7470,7 +6814,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.97,
       "error": "404 Client Error: Not Found for url: https://creativity.org/events/"
     },
     {
@@ -7482,7 +6826,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.09,
       "error": "403 Client Error: Forbidden for url: https://museumca.org/events/"
     },
     {
@@ -7494,7 +6838,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.13,
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -7506,7 +6850,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 1.22,
+      "duration_seconds": 1.01,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7519,7 +6863,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.3,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7532,7 +6876,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.23,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7557,7 +6901,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7570,7 +6914,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.05,
       "error": "403 Client Error: Forbidden for url: https://www.parks.marincounty.gov/events"
     },
     {
@@ -7582,7 +6926,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.41,
+      "duration_seconds": 0.25,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7595,7 +6939,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.86,
+      "duration_seconds": 1.23,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7608,7 +6952,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.14,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7621,7 +6965,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.64,
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -7633,7 +6977,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.77,
+      "duration_seconds": 0.66,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7646,7 +6990,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.27,
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -7658,7 +7002,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.58,
+      "duration_seconds": 0.5,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7671,7 +7015,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.92,
+      "duration_seconds": 1.44,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7684,7 +7028,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.05,
+      "duration_seconds": 0.03,
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -7696,7 +7040,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.56,
+      "duration_seconds": 0.74,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7709,7 +7053,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.18,
+      "duration_seconds": 0.11,
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -7721,7 +7065,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7734,7 +7078,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 5.02,
+      "duration_seconds": 4.71,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7747,7 +7091,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.13,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7760,7 +7104,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.36,
+      "duration_seconds": 0.61,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7773,7 +7117,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.86,
+      "duration_seconds": 1.18,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7786,7 +7130,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 10.02,
+      "duration_seconds": 13.04,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7799,7 +7143,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.12,
+      "duration_seconds": 1.58,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7812,7 +7156,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.58,
+      "duration_seconds": 0.72,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7825,7 +7169,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.21,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html"
     },
@@ -7838,7 +7182,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.63,
+      "duration_seconds": 0.71,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7851,7 +7195,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html"
     },
@@ -7864,7 +7208,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 5.31,
+      "duration_seconds": 3.91,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -7877,7 +7221,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.22,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7890,7 +7234,7 @@
       "status": "http_error",
       "http_status": null,
       "parser": null,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.1,
       "error": "HTTPSConnectionPool(host='www.chinmayamission.org', port=443): Max retries exceeded with url: /centers/sanjose (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     {
@@ -7898,13 +7242,13 @@
       "url": "https://akj.org/programs-list-view.php",
       "region": "Bay Area",
       "community": "Sikh community",
-      "found": 34,
-      "status": "ok",
-      "http_status": 200,
-      "parser": "html_cards",
-      "duration_seconds": 0.3,
+      "found": 0,
+      "status": "zero_events",
+      "http_status": 202,
+      "parser": "none",
+      "duration_seconds": 0.26,
       "error": null,
-      "content_type": "text/html; charset=UTF-8"
+      "content_type": "text/html"
     },
     {
       "name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
@@ -7915,7 +7259,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.15,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     }
@@ -7923,11 +7267,11 @@
   "health": {
     "status": "degraded",
     "sources_total": 92,
-    "sources_with_events": 41,
-    "sources_zero_events": 37,
+    "sources_with_events": 39,
+    "sources_zero_events": 39,
     "sources_with_errors": 14,
-    "zero_event_ratio": 0.402,
-    "events_total": 337
+    "zero_event_ratio": 0.424,
+    "events_total": 304
   },
   "notes": "Only dated, linked event records are published. Zero-event sources require adapter review; confirm details with organizers."
 }
