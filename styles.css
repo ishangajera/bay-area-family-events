@@ -5,3 +5,6 @@
 
 /* Multi-select region/category filters and exact-day planning */
 .multi-filter{position:relative;margin-top:7px}.multi-filter summary{display:block;width:100%;border:1px solid var(--line);border-radius:9px;background:#fff;padding:11px;color:var(--ink);font:500 13px 'DM Sans';cursor:pointer;list-style:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.multi-filter summary::-webkit-details-marker{display:none}.multi-filter summary:after{content:'▾';float:right;color:var(--muted)}.multi-options{position:absolute;z-index:20;top:calc(100% + 5px);left:0;min-width:190px;max-height:260px;overflow:auto;padding:9px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px #17223520}.multi-options label{display:flex;align-items:center;gap:8px;padding:8px 5px;color:var(--ink);font-size:13px;font-weight:500;white-space:nowrap}.multi-options input{width:16px;height:16px;margin:0;accent-color:var(--green)}#specificDate{display:block;width:100%;margin-top:7px;border:1px solid var(--line);border-radius:9px;background:#fff;padding:10px;color:var(--ink);font:500 13px 'DM Sans';min-height:39px}
+
+/* Map pin clarification */
+.map-note{background:rgba(255,255,255,.96);color:#243044;padding:9px 12px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.22);font-size:12px;line-height:1.4;max-width:230px;}
