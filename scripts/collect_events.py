@@ -468,6 +468,71 @@ def discover_community_event_urls(soup, source, base_url):
             if href not in found: found.append(href)
     return found
 
+
+def parse_510_calendar(soup, source, page_url):
+    """Parse 510 Families' date-grouped calendar, where each event inherits its day heading."""
+    out, seen = [], set()
+    current_day = None
+    headings = soup.find_all(["h2", "h3", "h4"])
+    for heading in headings:
+        heading_text = clean(heading.get_text(" ", strip=True))
+        day = extract_date(heading_text)
+        if day:
+            current_day = day
+            continue
+        if not current_day or len(heading_text) < 5:
+            continue
+        link = heading.find("a", href=True)
+        if not link:
+            continue
+        title = clean(link.get_text(" ", strip=True))
+        if not title or title.lower() in {"events", "calendar", "view all", "more"}:
+            continue
+        href = urljoin(page_url, link["href"])
+        if href in seen:
+            continue
+        seen.add(href)
+        nearby = []
+        node = heading
+        for _ in range(4):
+            node = node.find_next_sibling()
+            if node is None or getattr(node, "name", None) in ("h2", "h3", "h4"):
+                break
+            if getattr(node, "get_text", None):
+                nearby.append(clean(node.get_text(" ", strip=True)))
+        detail = " ".join(nearby)
+        time_match = re.search(r"\\b(\\d{1,2})(?::(\\d{2}))?\\s*(AM|PM)\\b", detail, re.I)
+        start_value = current_day
+        if time_match:
+            try:
+                event_day = date_parser.parse(current_day).date()
+                hour, minute = int(time_match.group(1)), int(time_match.group(2) or 0)
+                if time_match.group(3).upper() == "PM" and hour != 12: hour += 12
+                if time_match.group(3).upper() == "AM" and hour == 12: hour = 0
+                start_value = datetime.combine(event_day, datetime.min.time()).replace(
+                    hour=hour, minute=minute, tzinfo=ZoneInfo("America/Los_Angeles")).isoformat()
+            except (ValueError, TypeError):
+                pass
+        venue = ""
+        for sibling in heading.find_next_siblings(limit=4):
+            if getattr(sibling, "name", None) in ("h2", "h3", "h4"):
+                break
+            anchors = sibling.find_all("a", href=True) if getattr(sibling, "find_all", None) else []
+            for a in anchors:
+                label = clean(a.get_text(" ", strip=True))
+                if label and label != title and not any(w in label.lower() for w in ("register", "tickets", "details")):
+                    venue = label
+                    break
+            if venue: break
+        key = title.lower() + "|" + current_day + "|" + href
+        out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
+            "description": detail[:900], "start": start_value, "end": None, "time_known": bool(time_match),
+            "venue": venue, "city": source.get("locality", ""), "region": source.get("region", "East Bay"),
+            "lat": None, "lon": None, "category": "Other", "min_age": None, "max_age": None,
+            "price": "", "community": source.get("community", ""), "source_name": source["name"],
+            "source_url": href, "registration_url": href})
+    return out
+
 def collect(source):
     started = time.time()
     status = {"name": source["name"], "url": source["url"], "region": source.get("region"),
@@ -552,7 +617,7 @@ def collect(source):
         status["found"] = len(events)
         status["parser"] = parser_used if events else "none"
         status["status"] = "ok" if events else "zero_events"
-        if not events and source.get("adapter") == "libnet":
+        if not events and source.get("adapter") in ("retail_event_cards", "510families_calendar"):\n            status["status"] = "dynamic_content"\n            status["error"] = "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter."\n        if not events and source.get("adapter") == "libnet":
             status["status"] = "dynamic_content"
             status["error"] = "Communico/LibNet calendar shell did not expose event records; a public RSS/iCalendar feed may need to be enabled."
         if not events and source.get("adapter") == "bata_events" and status.get("html_bytes", 99999) < 5000 and status.get("html_links", 1) == 0:
