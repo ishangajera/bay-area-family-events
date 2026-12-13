@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:46:25.956770+00:00",
+  "generated_at": "2026-12-13T00:50:49.488891+00:00",
   "events": [
     {
       "id": "af65ea00e74f74",
@@ -1209,7 +1209,7 @@
     {
       "name": "Gujarati Cultural Association of Bay Area (GCA)",
       "found": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://gcabayarea.org/"
+      "error": "406 Client Error: Not Acceptable for url: https://gcabayarea.org/events"
     },
     {
       "name": "India Community Center – Events",
@@ -1259,7 +1259,7 @@
     {
       "name": "Naga Sai Temple – Santa Clara",
       "found": 0,
-      "error": null
+      "error": "HTTPSConnectionPool(host='nagasaitemple.org', port=443): Max retries exceeded with url: /events.html (Caused by NewConnectionError(\"HTTPSConnection(host='nagasaitemple.org', port=443): Failed to establish a new connection: [Errno 101] Netwo"
     },
     {
       "name": "Sunnyvale Hindu Temple & Community Center",
