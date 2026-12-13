@@ -213,7 +213,8 @@
       "library_id": "aclibrary",
       "branch_filter": [
         "Union City"
-      ]
+      ],
+      "branch_code": "UCY"
     },
     {
       "name": "Oakland Public Library – All Events",
@@ -234,11 +235,11 @@
     },
     {
       "name": "Berkeley Public Library – All Events",
-      "url": "https://berkeleypubliclibrary.libnet.info/events?r=thismonth&v=grid",
+      "url": "https://berkeleypubliclibrary.libnet.info/events?r=days&n=90&v=list",
       "region": "East Bay",
       "adapter": "libnet",
       "enabled": true,
-      "validation": "pending",
+      "validation": "list_view_adapter_configured",
       "priority": [
         "kids",
         "families",
@@ -246,15 +247,16 @@
         "movies",
         "free"
       ],
-      "community": "Library"
+      "community": "Library",
+      "notes": "Communico/LibNet list view over a rolling 90-day window; grid view was mostly JavaScript and not extractable."
     },
     {
       "name": "San Leandro Public Library – Events",
-      "url": "https://www.sanleandro.org/162/Public-Library",
+      "url": "https://www.sanleandro.org/Calendar.aspx?CID=25",
       "region": "East Bay",
       "adapter": "sanleandro",
       "enabled": true,
-      "validation": "pending",
+      "validation": "official_library_calendar",
       "priority": [
         "kids",
         "families",
@@ -262,7 +264,8 @@
         "movies",
         "free"
       ],
-      "community": "Library"
+      "community": "Library",
+      "notes": "Official CivicPlus Public Library calendar (calendar ID 25); prior library landing page returned 403."
     },
     {
       "name": "Gujarati Cultural Association of Bay Area (GCA)",
@@ -310,13 +313,14 @@
     },
     {
       "name": "Veda Temple – Milpitas",
-      "url": "https://www.vedatemple.org/",
+      "url": "https://www.siliconvalleytemple.net/",
       "region": "South Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending",
+      "validation": "official_site_corrected",
       "community": "Hindu temple",
-      "locality": "Milpitas"
+      "locality": "Milpitas",
+      "notes": "Corrected to the Milpitas VEDA temple's official website; vedatemple.org belongs to a temple in Redmond, Washington."
     },
     {
       "name": "Sri Krishna Balaram Mandir / IHF – Milpitas",
@@ -1456,6 +1460,17 @@
         "festival"
       ],
       "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
+      "url": "https://www.sharadaseva.org/",
+      "region": "South Bay",
+      "community": "Hindu temple",
+      "locality": "Milpitas",
+      "enabled": true,
+      "adapter": "auto",
+      "validation": "official_events_page_verified",
+      "notes": "Official Sri Sharadamba Temple / Sringeri Education and Vedic Academy events page."
     }
   ]
 }
