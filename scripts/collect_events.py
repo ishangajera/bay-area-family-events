@@ -268,7 +268,8 @@ def parse_ical_feed(text, source, page_url):
         for line in block.splitlines():
             if ":" not in line: continue
             key, value = line.split(":", 1)
-            fields[key.upper()] = value.replace(r"\n", " ").replace(r"\,", ",").replace(r"\;", ";").strip()
+            prop = key.split(";", 1)[0].upper()
+            fields[prop] = value.replace(r"\n", " ").replace(r"\,", ",").replace(r"\;", ";").strip()
         title = fields.get("SUMMARY", "")
         desc = fields.get("DESCRIPTION", "")
         if not any(term in (title + " " + desc).lower() for term in child_terms): continue
@@ -352,7 +353,7 @@ def discover_community_event_urls(soup, source, base_url):
     pattern = r"/events/[a-z0-9][a-z0-9-]*"
     for a in soup.find_all("a", href=True):
         href = urljoin(base_url, a["href"])
-        path = urlparse(href).path.lower()
+        path = urlparse(href).path.lower().rstrip("/")
         if re.fullmatch(pattern, path) and href not in found:
             found.append(href)
     return found
@@ -390,14 +391,19 @@ def collect(source):
             parser_used = "jsonld"
             if source.get("adapter") in ("gca_events", "bata_events"):
                 event_urls = discover_community_event_urls(soup, source, response.url)
+                status["detail_links_discovered"] = len(event_urls)
+                detail_count = 0
                 for event_url in event_urls[:80]:
                     try:
                         detail_response = SESSION.get(event_url, timeout=20)
                         detail_response.raise_for_status()
                         detail_soup = BeautifulSoup(detail_response.text, "html.parser")
-                        events.extend(parse_community_event_detail(detail_soup, source, event_url))
+                        parsed_detail = parse_community_event_detail(detail_soup, source, event_url)
+                        if parsed_detail: detail_count += 1
+                        events.extend(parsed_detail)
                     except requests.RequestException:
                         continue
+                status["detail_pages_with_events"] = detail_count
                 parser_used = "community_event_details"
                 if not events: events = parse_community_event_detail(soup, source, response.url)
             if not events:
