@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - "data/sources.json"
+      - ".github/workflows/collect.yml"
 permissions:
   contents: write
 jobs:
