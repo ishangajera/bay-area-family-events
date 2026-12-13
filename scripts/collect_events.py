@@ -58,7 +58,7 @@ def normalize_event(x, source, page_url):
         "lat": geo.get("latitude") if isinstance(geo, dict) else None,
         "lon": geo.get("longitude") if isinstance(geo, dict) else None,
         "category": "Other", "min_age": None, "max_age": None,
-        "price": clean(offers.get("price")), "source_name": source["name"],
+        "price": clean(offers.get("price")), "community": source.get("community", ""), "source_name": source["name"],
         "source_url": url, "registration_url": urljoin(page_url, offers.get("url")) if offers.get("url") else None}
 
 def parse_jsonld(soup, source, page_url):
@@ -95,7 +95,7 @@ def parse_rss(soup, source, page_url):
             "description": clean(item.find("description").get_text() if item.find("description") else ""),
             "start": date, "end": None, "venue": "", "city": "", "region": source.get("region", "East Bay"),
             "lat": None, "lon": None, "category": "Other", "min_age": None, "max_age": None,
-            "price": "", "source_name": source["name"], "source_url": urljoin(page_url, href), "registration_url": None})
+            "price": "", "community": source.get("community", ""), "source_name": source["name"], "source_url": urljoin(page_url, href), "registration_url": None})
     return out
 
 def extract_date(text):
@@ -145,7 +145,7 @@ def parse_event_cards(soup, source, page_url):
             "description": card_text[:900], "start": date, "end": None, "venue": "",
             "city": source.get("locality", ""), "region": source.get("region", "East Bay"),
             "lat": None, "lon": None, "category": "Other", "min_age": None, "max_age": None,
-            "price": "", "source_name": source["name"], "source_url": href, "registration_url": href})
+            "price": "", "community": source.get("community", ""), "source_name": source["name"], "source_url": href, "registration_url": href})
     return out
 
 def discover_event_links(soup, base_url):
