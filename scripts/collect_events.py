@@ -3,6 +3,7 @@
 import json, re, hashlib, html, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 import requests
@@ -186,28 +187,226 @@ def collect_detail_pages(source, soup, limit=80):
         except requests.RequestException: continue
     return out
 
+def xml_tag(block, tag):
+    match = re.search(r"<" + re.escape(tag) + r"(?:\s[^>]*)?>([\s\S]*?)</" + re.escape(tag) + r"\s*>", block, re.I)
+    if not match: return ""
+    value = match.group(1)
+    cdata = re.search(r"<!\[CDATA\[([\s\S]*?)\]\]>", value)
+    return clean(cdata.group(1) if cdata else BeautifulSoup(value, "html.parser").get_text(" ", strip=True))
+
+def xml_tags(block, tag):
+    return [xml_tag(m.group(0), tag) for m in re.finditer(r"<" + re.escape(tag) + r"(?:\s[^>]*)?>[\s\S]*?</" + re.escape(tag) + r"\s*>", block, re.I)]
+
+def parse_bibliocommons_xml(xml, source, page_url):
+    """Parse BiblioCommons' documented RSS fields, including its bc:* event timestamps."""
+    out = []
+    kids_terms = ("kids", "children", "baby", "babies", "toddler", "preschool", "pre-school",
+                  "family", "families", "storytime", "youth", "grades k", "everyone")
+    adult_only = ("adults", "seniors", "teens", "tweens", "adult learning")
+    for block in re.findall(r"<item\b[\s\S]*?</item\s*>", xml, re.I):
+        if xml_tag(block, "bc:is_cancelled").lower() == "true": continue
+        title = xml_tag(block, "title")
+        description = xml_tag(block, "description")
+        categories = xml_tags(block, "category")
+        category_text = " ".join(categories).lower()
+        haystack = (title + " " + description + " " + category_text).lower()
+        if any(term in category_text for term in adult_only) and not any(term in category_text for term in kids_terms):
+            continue
+        if not any(term in haystack for term in kids_terms): continue
+        start_raw = xml_tag(block, "bc:start_date_local")
+        end_raw = xml_tag(block, "bc:end_date_local")
+        if not start_raw: continue
+        try:
+            start_dt = date_parser.parse(start_raw)
+            if start_dt.tzinfo is None: start_dt = start_dt.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
+            if start_dt.date() < datetime.now(ZoneInfo("America/Los_Angeles")).date() - timedelta(days=2): continue
+            end_dt = date_parser.parse(end_raw) if end_raw else None
+            if end_dt and end_dt.tzinfo is None: end_dt = end_dt.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
+        except (ValueError, TypeError, OverflowError): continue
+        link = xml_tag(block, "link") or xml_tag(block, "guid") or page_url
+        loc_match = re.search(r"<bc:location\b[^>]*>([\s\S]*?)</bc:location\s*>", block, re.I)
+        loc_block = loc_match.group(1) if loc_match else ""
+        branch = xml_tag(loc_block, "bc:name")
+        street = xml_tag(loc_block, "bc:street")
+        city = xml_tag(loc_block, "bc:city")
+        venue = ", ".join(x for x in (branch, street) if x)
+        key = "|".join((title.lower(), start_dt.isoformat(), link))
+        out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
+            "description": description[:900], "start": start_dt.isoformat(),
+            "end": end_dt.isoformat() if end_dt else None, "venue": venue,
+            "city": city or source.get("locality", ""), "region": source.get("region", "East Bay"),
+            "lat": None, "lon": None, "category": "Library", "min_age": None, "max_age": None,
+            "price": "Free", "community": source.get("community", "Library"),
+            "source_name": source["name"], "source_url": urljoin(page_url, link),
+            "registration_url": urljoin(page_url, link)})
+    return out
+
+def unfold_ical(text):
+    return re.sub(r"\r?\n[ \t]", "", text)
+
+def parse_ical_date(value, params=""):
+    value = value.strip()
+    if not value: return None
+    try:
+        if value.endswith("Z"):
+            return datetime.strptime(value, "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+        if "T" in value:
+            dt = datetime.strptime(value, "%Y%m%dT%H%M%S") if len(value) >= 15 else datetime.strptime(value, "%Y%m%dT%H%M")
+            tz = re.search(r"TZID=([^;:]+)", params)
+            return dt.replace(tzinfo=ZoneInfo(tz.group(1)) if tz else ZoneInfo("America/Los_Angeles"))
+        return datetime.strptime(value, "%Y%m%d").replace(tzinfo=ZoneInfo("America/Los_Angeles"))
+    except (ValueError, TypeError): return None
+
+def parse_ical_feed(text, source, page_url):
+    out = []
+    child_terms = ("kid", "child", "family", "families", "storytime", "story time", "toddler",
+                   "preschool", "baby", "babies", "craft", "lego", "stem", "robot", "puppet")
+    for block in re.findall(r"BEGIN:VEVENT([\s\S]*?)END:VEVENT", unfold_ical(text), re.I):
+        fields = {}
+        for line in block.splitlines():
+            if ":" not in line: continue
+            key, value = line.split(":", 1)
+            fields[key.upper()] = value.replace(r"\n", " ").replace(r"\,", ",").replace(r"\;", ";").strip()
+        title = fields.get("SUMMARY", "")
+        desc = fields.get("DESCRIPTION", "")
+        if not any(term in (title + " " + desc).lower() for term in child_terms): continue
+        start_line = next((x for x in block.splitlines() if x.upper().startswith("DTSTART")), "")
+        end_line = next((x for x in block.splitlines() if x.upper().startswith("DTEND")), "")
+        if ":" not in start_line: continue
+        start_key, start_val = start_line.split(":", 1)
+        start_dt = parse_ical_date(start_val, start_key)
+        end_dt = None
+        if ":" in end_line:
+            end_key, end_val = end_line.split(":", 1)
+            end_dt = parse_ical_date(end_val, end_key)
+        if not start_dt or start_dt.date() < datetime.now(ZoneInfo("America/Los_Angeles")).date() - timedelta(days=2): continue
+        url = fields.get("URL", page_url)
+        uid = fields.get("UID", title + start_dt.isoformat())
+        key = "|".join((title.lower(), start_dt.isoformat(), uid))
+        out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
+            "description": desc[:900], "start": start_dt.isoformat(),
+            "end": end_dt.isoformat() if end_dt else None, "venue": fields.get("LOCATION", ""),
+            "city": source.get("locality", ""), "region": source.get("region", "South Bay"),
+            "lat": None, "lon": None, "category": "Library", "min_age": None, "max_age": None,
+            "price": "Free", "community": source.get("community", "Library"),
+            "source_name": source["name"], "source_url": urljoin(page_url, url),
+            "registration_url": urljoin(page_url, url)})
+    return out
+
+def parse_community_event_detail(soup, source, page_url):
+    """Parse dated event-detail pages for GCA and BATA; do not infer from undated listings."""
+    lines = [clean(x) for x in soup.stripped_strings if clean(x)]
+    full = " ".join(lines)
+    heading = next((clean(x.get_text(" ", strip=True)) for x in soup.find_all(["h1", "h2"])
+                    if clean(x.get_text(" ", strip=True)).lower() not in ("events", "upcoming events")), "")
+    title = heading or clean(soup.title.get_text(" ", strip=True) if soup.title else "")
+    if not title or title.lower() in ("events", "upcoming events"): return []
+    date_line = next((line for line in lines if re.search(r"\b20\d{2}\b", line) and extract_date(line)), "")
+    date_match = re.search(r"(?:" + MONTH + r"\s+\d{1,2}(?:st|nd|rd|th)?[,]?\s+20\d{2}|\d{1,2}\s+" + MONTH + r"\s+20\d{2})", date_line, re.I)
+    if not date_match: return []
+    try:
+        day = date_parser.parse(date_match.group(0), fuzzy=False).date()
+        if day < datetime.now().date() - timedelta(days=2): return []
+    except (ValueError, TypeError): return []
+    date_idx = lines.index(date_line)
+    time_text = date_line
+    location = ""
+    if source.get("adapter") == "gca_events":
+        for idx, line in enumerate(lines):
+            if line.lower() == "date" and idx + 1 < len(lines): date_line = lines[idx + 1]
+            if line.lower() == "time" and idx + 1 < len(lines): time_text = lines[idx + 1]
+            if line.lower() == "location" and idx + 1 < len(lines): location = lines[idx + 1]
+        date_match = re.search(r"(?:" + MONTH + r"\s+\d{1,2}(?:st|nd|rd|th)?[,]?\s+20\d{2}|\d{1,2}\s+" + MONTH + r"\s+20\d{2})", date_line, re.I)
+        if date_match:
+            try: day = date_parser.parse(date_match.group(0)).date()
+            except ValueError: pass
+    else:
+        time_text = date_line
+        if date_idx + 1 < len(lines):
+            candidate = lines[date_idx + 1]
+            if len(candidate) < 180 and not any(x in candidate.lower() for x in ("buy tickets", "register", "event details")):
+                location = candidate
+    tm = re.search(r"(\d{1,2})(?::(\d{2}))?\s*(AM|PM)", time_text, re.I)
+    start_dt = datetime.combine(day, datetime.min.time())
+    if tm:
+        hour, minute = int(tm.group(1)), int(tm.group(2) or 0)
+        if tm.group(3).upper() == "PM" and hour != 12: hour += 12
+        if tm.group(3).upper() == "AM" and hour == 12: hour = 0
+        start_dt = start_dt.replace(hour=hour, minute=minute)
+    start_dt = start_dt.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
+    desc = clean(soup.get_text(" ", strip=True))
+    price_match = re.search(r"\$\s?\d+(?:\.\d{2})?", desc)
+    key = "|".join((title.lower(), start_dt.isoformat(), page_url))
+    return [{"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
+        "description": desc[:900], "start": start_dt.isoformat(), "end": None,
+        "venue": location, "city": source.get("locality", ""), "region": source.get("region", "Bay Area"),
+        "lat": None, "lon": None, "category": "Community", "min_age": None, "max_age": None,
+        "price": price_match.group(0) if price_match else "See organizer",
+        "community": source.get("community", "Indian community"), "source_name": source["name"],
+        "source_url": page_url, "registration_url": page_url}]
+
+def discover_community_event_urls(soup, source, base_url):
+    found = []
+    pattern = r"/events/[a-z0-9][a-z0-9-]*"
+    for a in soup.find_all("a", href=True):
+        href = urljoin(base_url, a["href"])
+        path = urlparse(href).path.lower()
+        if re.fullmatch(pattern, path) and href not in found:
+            found.append(href)
+    return found
+
 def collect(source):
     started = time.time()
     status = {"name": source["name"], "url": source["url"], "region": source.get("region"),
         "community": source.get("community"), "found": 0, "status": "unknown",
         "http_status": None, "parser": None, "duration_seconds": 0, "error": None}
     try:
-        response = SESSION.get(source["url"], timeout=30)
-        status["http_status"] = response.status_code
-        response.raise_for_status()
-        status["content_type"] = response.headers.get("content-type", "")
-        soup = BeautifulSoup(response.text, "html.parser")
-        events = parse_jsonld(soup, source, response.url)
-        parser_used = "jsonld"
-        if not events:
-            events = parse_rss(soup, source, response.url)
-            parser_used = "rss"
-        if not events:
-            events = parse_event_cards(soup, source, response.url)
-            parser_used = "html_cards"
-        if not events:
-            details = collect_detail_pages(source, soup)
-            if details: events, parser_used = details, "detail_pages"
+        if source.get("adapter") == "bibliocommons_rss":
+            library_id = source.get("library_id")
+            feed_url = f"https://gateway.bibliocommons.com/v2/libraries/{library_id}/rss/events?size=200"
+            response = SESSION.get(feed_url, timeout=30)
+            status["url"] = feed_url
+            status["http_status"] = response.status_code
+            response.raise_for_status()
+            events = parse_bibliocommons_xml(response.text, source, feed_url)
+            parser_used = "bibliocommons_rss"
+        elif source.get("adapter") == "libcal_ical":
+            feed_url = source.get("feed_url")
+            response = SESSION.get(feed_url, timeout=30)
+            status["url"] = feed_url
+            status["http_status"] = response.status_code
+            response.raise_for_status()
+            events = parse_ical_feed(response.text, source, feed_url)
+            parser_used = "libcal_ical"
+        else:
+            response = SESSION.get(source["url"], timeout=30)
+            status["http_status"] = response.status_code
+            response.raise_for_status()
+            status["content_type"] = response.headers.get("content-type", "")
+            soup = BeautifulSoup(response.text, "html.parser")
+            events = parse_jsonld(soup, source, response.url)
+            parser_used = "jsonld"
+            if source.get("adapter") in ("gca_events", "bata_events"):
+                event_urls = discover_community_event_urls(soup, source, response.url)
+                for event_url in event_urls[:80]:
+                    try:
+                        detail_response = SESSION.get(event_url, timeout=20)
+                        detail_response.raise_for_status()
+                        detail_soup = BeautifulSoup(detail_response.text, "html.parser")
+                        events.extend(parse_community_event_detail(detail_soup, source, event_url))
+                    except requests.RequestException:
+                        continue
+                parser_used = "community_event_details"
+                if not events: events = parse_community_event_detail(soup, source, response.url)
+            if not events:
+                events = parse_rss(soup, source, response.url)
+                parser_used = "rss"
+            if not events:
+                events = parse_event_cards(soup, source, response.url)
+                parser_used = "html_cards"
+            if not events and source.get("adapter") not in ("gca_events", "bata_events"):
+                details = collect_detail_pages(source, soup)
+                if details: events, parser_used = details, "detail_pages"
         status["found"] = len(events)
         status["parser"] = parser_used if events else "none"
         status["status"] = "ok" if events else "zero_events"
