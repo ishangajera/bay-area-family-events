@@ -40,6 +40,11 @@ def normalize_event(x, source, page_url):
     start = x.get("startDate") or x.get("start_date")
     title = clean(x.get("name") or x.get("title"))
     if not start or not title: return None
+    # Drop stale one-time events, but keep ongoing events whose end date is still current.
+    try:
+        check_date = date_parser.parse(str(x.get("endDate") or start)).date()
+        if check_date < datetime.now().date() - timedelta(days=2): return None
+    except (ValueError, TypeError, OverflowError): return None
     loc = x.get("location") or {}
     if isinstance(loc, list): loc = loc[0] if loc else {}
     if not isinstance(loc, dict): loc = {"name": clean(loc)}
@@ -121,7 +126,7 @@ def parse_event_cards(soup, source, page_url):
         "more events", "read more", "learn more", "register", "details", "click here",
         "donate", "donate now", "contact us", "about", "about temple", "festivals",
         "activities", "services", "donations", "gallery", "priests", "preetibhoj",
-        "volunteer registration", "miscellaneous"}
+        "volunteer registration", "miscellaneous", "2026 temple calendar", "annual panjangam", "prayers / bhajans / slokas"}
     generic_prefixes = ("view all events", "click here", "donate", "contact", "about", "read more", "learn more")
     base_host = urlparse(page_url).netloc.lower()
     for a in soup.find_all("a", href=True):
