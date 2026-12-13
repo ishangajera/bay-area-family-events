@@ -23,6 +23,10 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Validate application JavaScript
+        run: node --check app.js
+      - name: Validate event feed JSON
+        run: python -m json.tool data/events.json > /dev/null
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
