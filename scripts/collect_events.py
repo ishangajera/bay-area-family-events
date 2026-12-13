@@ -227,6 +227,8 @@ def parse_bibliocommons_xml(xml, source, page_url):
         loc_match = re.search(r"<bc:location\b[^>]*>([\s\S]*?)</bc:location\s*>", block, re.I)
         loc_block = loc_match.group(1) if loc_match else ""
         branch = xml_tag(loc_block, "bc:name")
+        branch_filter = source.get("branch_filter") or []
+        if branch_filter and not any(term.lower() in branch.lower() for term in branch_filter): continue
         street = xml_tag(loc_block, "bc:street")
         city = xml_tag(loc_block, "bc:city")
         venue = ", ".join(x for x in (branch, street) if x)
