@@ -366,7 +366,9 @@ def collect(source):
     try:
         if source.get("adapter") == "bibliocommons_rss":
             library_id = source.get("library_id")
-            feed_url = f"https://gateway.bibliocommons.com/v2/libraries/{library_id}/rss/events?size=200"
+            feed_params = ["size=200"]
+            if source.get("branch_code"): feed_params.append("locations=" + source["branch_code"])
+            feed_url = f"https://gateway.bibliocommons.com/v2/libraries/{library_id}/rss/events?" + "&".join(feed_params)
             response = SESSION.get(feed_url, timeout=30)
             status["url"] = feed_url
             status["http_status"] = response.status_code
