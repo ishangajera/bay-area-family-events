@@ -976,12 +976,12 @@
       "notes": "Candidate official calendar; validate URL and event extraction using collection health."
     },
     {
-      "name": "Milpitas Community Events",
-      "url": "https://www.milpitas.gov/our-city/events",
+      "name": "Milpitas City Events Calendar",
+      "url": "https://www.milpitas.gov/events-calendar",
       "region": "South Bay",
       "adapter": "auto",
       "enabled": true,
-      "validation": "candidate",
+      "validation": "official_calendar_verified",
       "community": "City events",
       "locality": "Milpitas",
       "priority": [
@@ -993,7 +993,7 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Official City of Milpitas CivicEngage events calendar."
     },
     {
       "name": "Union City Community Calendar",
@@ -1076,12 +1076,12 @@
       "notes": "Candidate official calendar; validate URL and event extraction using collection health."
     },
     {
-      "name": "Alameda City Calendar",
-      "url": "https://www.alamedaca.gov/Calendar",
+      "name": "Alameda Recreation & Parks Events",
+      "url": "https://www.alamedaca.gov/Departments/Recreation-Parks/ARPD-Events",
       "region": "East Bay",
       "adapter": "auto",
       "enabled": true,
-      "validation": "candidate",
+      "validation": "official_calendar_verified",
       "community": "City events",
       "locality": "Alameda",
       "priority": [
@@ -1093,7 +1093,7 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Official City of Alameda Recreation and Parks events page."
     },
     {
       "name": "San Jose Parks & Recreation Events",
@@ -1117,11 +1117,11 @@
     },
     {
       "name": "Bay Area Prabasi",
-      "url": "https://www.prabasi.org/events",
+      "url": "https://www.prabasi.org/annual-calendar",
       "region": "East Bay",
       "adapter": "auto",
       "enabled": true,
-      "validation": "verified_pending_extraction",
+      "validation": "official_calendar_verified",
       "community": "Indian community",
       "locality": "Bengali",
       "priority": [
@@ -1133,7 +1133,7 @@
         "crafts",
         "festival"
       ],
-      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+      "notes": "Official annual community calendar for Bengali cultural festivals, family programs and community events."
     },
     {
       "name": "Kannada Koota of Northern California",
@@ -1176,14 +1176,14 @@
       "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
     },
     {
-      "name": "Bay Area Marathi Mandal",
-      "url": "https://www.bamm.org/",
+      "name": "Maharashtra Mandal Bay Area – Events",
+      "url": "https://mmbayarea.org/events-landing-page",
       "region": "East Bay",
       "adapter": "auto",
       "enabled": true,
-      "validation": "candidate",
+      "validation": "official_calendar_verified",
       "community": "Indian community",
-      "locality": "Marathi",
+      "locality": "Maharashtrian",
       "priority": [
         "families",
         "children",
@@ -1193,7 +1193,7 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Official Maharashtra Mandal Bay Area event calendar."
     },
     {
       "name": "Bay Area Tamil Manram",
