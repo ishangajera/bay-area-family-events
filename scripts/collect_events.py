@@ -11,7 +11,11 @@ from bs4 import BeautifulSoup
 from dateutil import parser as date_parser
 
 ROOT = Path(__file__).resolve().parents[1]
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; BayAreaFamilyEventsBot/2.0; +https://github.com/ishangajera/bay-area-family-events)"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 MONTH = r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
