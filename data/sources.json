@@ -13,10 +13,11 @@
       "name": "Contra Costa County Library Events",
       "url": "https://ccclib.org/events/",
       "region": "East Bay",
-      "adapter": "jsonld",
+      "adapter": "bibliocommons_rss",
       "enabled": true,
-      "validation": "pending",
-      "community": "Library"
+      "validation": "rss_adapter_configured",
+      "community": "Library",
+      "library_id": "ccclib"
     },
     {
       "name": "Hayward Public Library Calendar",
@@ -31,19 +32,21 @@
       "name": "San José Public Library Events",
       "url": "https://www.sjpl.org/events/",
       "region": "South Bay",
-      "adapter": "jsonld",
+      "adapter": "bibliocommons_rss",
       "enabled": true,
-      "validation": "pending",
-      "community": "Library"
+      "validation": "rss_adapter_configured",
+      "community": "Library",
+      "library_id": "sjpl"
     },
     {
       "name": "Santa Clara County Library Events",
       "url": "https://sccl.bibliocommons.com/v2/events",
       "region": "South Bay",
-      "adapter": "jsonld",
+      "adapter": "bibliocommons_rss",
       "enabled": true,
-      "validation": "pending",
-      "community": "Library"
+      "validation": "rss_adapter_configured",
+      "community": "Library",
+      "library_id": "sccl"
     },
     {
       "name": "Santa Clara City Library Kids Events",
@@ -67,27 +70,30 @@
       "name": "Palo Alto City Library Events",
       "url": "https://library.cityofpaloalto.org/events/",
       "region": "South Bay",
-      "adapter": "jsonld",
+      "adapter": "bibliocommons_rss",
       "enabled": true,
-      "validation": "pending",
-      "community": "Library"
+      "validation": "rss_adapter_configured",
+      "community": "Library",
+      "library_id": "paloalto"
     },
     {
       "name": "Sunnyvale Public Library Events",
       "url": "https://sunnyvale.libcal.com/",
       "region": "South Bay",
-      "adapter": "jsonld",
+      "adapter": "libcal_ical",
       "enabled": true,
-      "validation": "pending",
-      "community": "Library"
+      "validation": "ical_adapter_configured",
+      "community": "Library",
+      "feed_url": "https://sunnyvale.libcal.com/ical_subscribe.php?cid=13025"
     },
     {
       "name": "San Mateo County Libraries Events",
       "url": "https://smcl.org/events/",
       "region": "Peninsula",
-      "adapter": "jsonld",
+      "adapter": "bibliocommons_rss",
       "enabled": true,
-      "validation": "pending"
+      "validation": "rss_adapter_configured",
+      "library_id": "smcl"
     },
     {
       "name": "South San Francisco Public Library Events",
@@ -174,9 +180,9 @@
       "name": "Alameda County Library – All Events",
       "url": "https://aclibrary.bibliocommons.com/v2/events",
       "region": "East Bay",
-      "adapter": "bibliocommons",
+      "adapter": "bibliocommons_rss",
       "enabled": true,
-      "validation": "pending",
+      "validation": "rss_adapter_configured",
       "priority": [
         "kids",
         "preschoolers",
@@ -185,15 +191,16 @@
         "movies",
         "free"
       ],
-      "community": "Library"
+      "community": "Library",
+      "library_id": "aclibrary"
     },
     {
       "name": "Union City Library – Events",
       "url": "https://aclibrary.org/locations/UCY/",
       "region": "East Bay",
-      "adapter": "bibliocommons_location",
+      "adapter": "bibliocommons_rss",
       "enabled": true,
-      "validation": "pending",
+      "validation": "rss_adapter_configured",
       "priority": [
         "kids",
         "preschoolers",
@@ -202,15 +209,19 @@
         "movies",
         "free"
       ],
-      "community": "Library"
+      "community": "Library",
+      "library_id": "aclibrary",
+      "branch_filter": [
+        "Union City"
+      ]
     },
     {
       "name": "Oakland Public Library – All Events",
       "url": "https://oaklandlibrary.bibliocommons.com/v2/events",
       "region": "East Bay",
-      "adapter": "bibliocommons",
+      "adapter": "bibliocommons_rss",
       "enabled": true,
-      "validation": "pending",
+      "validation": "rss_adapter_configured",
       "priority": [
         "kids",
         "families",
@@ -218,7 +229,8 @@
         "movies",
         "free"
       ],
-      "community": "Library"
+      "community": "Library",
+      "library_id": "oaklandlibrary"
     },
     {
       "name": "Berkeley Public Library – All Events",
@@ -254,14 +266,14 @@
     },
     {
       "name": "Gujarati Cultural Association of Bay Area (GCA)",
-      "url": "https://gcabayarea.org/events",
+      "url": "https://www.gcabayarea.org/events",
       "region": "Bay Area",
-      "adapter": "jsonld",
+      "adapter": "gca_events",
       "enabled": true,
-      "validation": "website_verified",
+      "validation": "official_events_page_verified",
       "community": "Indian community",
       "locality": "Gujarati",
-      "notes": "Official GCA events page verified. Lists Navratri Garba, Holi, Diwali, picnics and cultural programs; homepage/events page currently lists the GCA Bay Area Kite Festival 2027. This confirms GCA as a relevant Gujarati community source; whether this is the separate group the user remembers as GCV/GCU remains unconfirmed."
+      "notes": "Official event list and dated event-detail pages; dedicated event-detail parser."
     },
     {
       "name": "India Community Center – Events",
@@ -278,21 +290,23 @@
       "name": "Bay Area Telugu Association (BATA) – Events",
       "url": "https://www.bata.org/events",
       "region": "Bay Area",
-      "adapter": "jsonld",
+      "adapter": "bata_events",
       "enabled": true,
-      "validation": "pending",
+      "validation": "official_events_page_verified",
       "community": "Indian community",
-      "locality": "Telugu"
+      "locality": "Telugu",
+      "notes": "Official dated event-detail pages; dedicated event-detail parser."
     },
     {
       "name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
-      "url": "https://www.baps.org/sanjose/",
+      "url": "https://www.baps.org/Global-Network/North-America/SanJose/Upcoming-Events.aspx",
       "region": "South Bay",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending",
+      "validation": "official_upcoming_events_page",
       "community": "Hindu temple",
-      "locality": "Swaminarayan"
+      "locality": "Swaminarayan",
+      "notes": "Use the official San Jose upcoming-events page rather than the mandir homepage; site may still rate-limit automated requests."
     },
     {
       "name": "Veda Temple – Milpitas",
@@ -378,12 +392,16 @@
       "name": "Milpitas Library – Events",
       "url": "https://sccld.org/locations/milpitas/",
       "region": "South Bay",
-      "adapter": "jsonld",
+      "adapter": "bibliocommons_rss",
       "enabled": true,
-      "validation": "pending",
+      "validation": "rss_adapter_configured",
       "community": "Library",
       "locality": "Milpitas",
-      "notes": "Santa Clara County Library District branch page with upcoming events"
+      "notes": "Santa Clara County Library District branch page with upcoming events",
+      "library_id": "sccl",
+      "branch_filter": [
+        "Milpitas Library"
+      ]
     },
     {
       "name": "Gurdwara Sahib Singh Sabha – Milpitas",
@@ -582,9 +600,9 @@
       "name": "Contra Costa County Library Family Events",
       "url": "https://ccclib.bibliocommons.com/v2/events?audiences=5d97e5a99761f3450079632f",
       "region": "East Bay",
-      "adapter": "auto",
-      "enabled": true,
-      "validation": "verified_pending_extraction",
+      "adapter": "bibliocommons_rss",
+      "enabled": false,
+      "validation": "duplicate_feed_merged",
       "community": "Library",
       "locality": "Contra Costa County",
       "priority": [
@@ -596,7 +614,8 @@
         "crafts",
         "festival"
       ],
-      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+      "notes": "Merged into the Contra Costa County Library Events source to avoid duplicate RSS collection.",
+      "library_id": "ccclib"
     },
     {
       "name": "Filoli Events",
