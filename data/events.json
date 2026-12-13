@@ -1,0 +1,5 @@
+{
+  "generated_at": null,
+  "events": [],
+  "notes": "No events are published until a source adapter extracts and validates them. Do not treat source pages as event records."
+}
