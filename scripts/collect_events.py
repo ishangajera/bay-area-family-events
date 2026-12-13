@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Conservative multi-format Bay Area event collector with source health reporting."""
 import json, re, hashlib, html, time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -208,9 +209,12 @@ def collect(source):
 def main():
     cfg = json.loads((ROOT / "data/sources.json").read_text())
     all_events, statuses = [], []
-    for source in cfg["sources"]:
-        if not source.get("enabled", True): continue
-        found, status = collect(source)
+    sources = [source for source in cfg["sources"] if source.get("enabled", True)]
+    # Keep a modest concurrency limit: finish a broad source list quickly
+    # without hammering individual publishers.
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        results = list(pool.map(collect, sources))
+    for source, (found, status) in zip(sources, results):
         all_events.extend(found); statuses.append(status)
         print(f'{status["status"]:12} {status["found"]:3} {source["name"]} {status.get("error") or ""}')
     unique = {}
