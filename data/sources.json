@@ -228,6 +228,192 @@
         "movies",
         "free"
       ]
+    },
+    {
+      "name": "Gujarati Cultural Association of Bay Area (GCA)",
+      "url": "https://gcabayarea.org/",
+      "region": "Bay Area",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Indian community",
+      "locality": "Gujarati",
+      "notes": "GCU identity not yet confirmed; GCA is the candidate source"
+    },
+    {
+      "name": "India Community Center – Events",
+      "url": "https://www.indiacc.org/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Indian community",
+      "locality": "Milpitas",
+      "notes": "Community programs and cultural events"
+    },
+    {
+      "name": "Bay Area Telugu Association (BATA) – Events",
+      "url": "https://www.bata.org/events",
+      "region": "Bay Area",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Indian community",
+      "locality": "Telugu"
+    },
+    {
+      "name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "url": "https://www.baps.org/sanjose/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple",
+      "locality": "Swaminarayan"
+    },
+    {
+      "name": "Veda Temple – Milpitas",
+      "url": "https://www.vedatemple.org/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple",
+      "locality": "Milpitas"
+    },
+    {
+      "name": "Sri Krishna Balaram Mandir / IHF – Milpitas",
+      "url": "https://www.ihfusa.org/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple",
+      "locality": "Milpitas"
+    },
+    {
+      "name": "Bay Area Hindu Temple – Sunnyvale",
+      "url": "https://bayareahindutemple.org/upcoming-events.html",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple",
+      "locality": "Sunnyvale"
+    },
+    {
+      "name": "East Bay Hindu Temple – Pittsburg",
+      "url": "https://www.eastbayhindutemple.com/events",
+      "region": "East Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple",
+      "locality": "Pittsburg"
+    },
+    {
+      "name": "East Bay Hindu Community & Cultural Center – Hayward",
+      "url": "https://eastbayhcc.org/",
+      "region": "East Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple",
+      "locality": "Hayward"
+    },
+    {
+      "name": "Radha Krishna Temple of Bay Area – San Jose",
+      "url": "https://rktbayarea.org/events",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple",
+      "locality": "San Jose"
+    },
+    {
+      "name": "Naga Sai Temple – Santa Clara",
+      "url": "https://nagasaitemple.org/events.html",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple",
+      "locality": "Santa Clara"
+    },
+    {
+      "name": "Sunnyvale Hindu Temple & Community Center",
+      "url": "https://www.sunnyvale-hindutemple.org/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple",
+      "locality": "Sunnyvale"
+    },
+    {
+      "name": "Milpitas Library – Events",
+      "url": "https://sccld.org/locations/milpitas/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Library",
+      "locality": "Milpitas",
+      "notes": "Santa Clara County Library District branch page with upcoming events"
+    },
+    {
+      "name": "Gurdwara Sahib Singh Sabha – Milpitas",
+      "url": "https://milpitasgurdwarasahib.com/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Sikh gurdwara",
+      "locality": "Milpitas"
+    },
+    {
+      "name": "Sikh Gurdwara Sahib – San Jose",
+      "url": "https://sanjosegurdwara.org/",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Sikh gurdwara",
+      "locality": "San Jose"
+    },
+    {
+      "name": "Silicon Valley Gurdwara Sahib – Calendar",
+      "url": "https://www.siliconvalleygurdwara.org/svg-calendar.html",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Sikh gurdwara",
+      "locality": "Silicon Valley",
+      "notes": "Calendar page may embed external calendar"
+    },
+    {
+      "name": "Akhand Kirtani Jatha – Bay Area Programs",
+      "url": "https://www.akj.org/programs.php?prg_srch=View+Programs&srch_loc=39&srch_mn=",
+      "region": "Bay Area",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Sikh community",
+      "locality": "Bay Area",
+      "notes": "Regional Sikh kirtan/samagam program listings"
+    },
+    {
+      "name": "Sanathana Dharma – Bay Area Temple Events",
+      "url": "https://sanathanadharma.us/in/ca/san-jose",
+      "region": "South Bay",
+      "adapter": "jsonld",
+      "enabled": true,
+      "validation": "pending",
+      "community": "Hindu temple aggregator",
+      "locality": "San Jose",
+      "notes": "Aggregator/discovery source; verify individual event dates"
     }
   ]
 }
