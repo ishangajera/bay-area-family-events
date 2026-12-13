@@ -568,6 +568,89 @@ def collect(source):
     status["duration_seconds"] = round(time.time() - started, 2)
     return [], status
 
+
+ADDRESS_RE = re.compile(
+    r"\b\d{1,6}\s+[A-Za-z0-9.'#-]+(?:\s+[A-Za-z0-9.'#-]+){0,7}\s+"
+    r"(?:Street|St\.?|Avenue|Ave\.?|Boulevard|Blvd\.?|Road|Rd\.?|Drive|Dr\.?|"
+    r"Way|Lane|Ln\.?|Court|Ct\.?|Circle|Cir\.?|Parkway|Pkwy\.?|Place|Pl\.?|"
+    r"Terrace|Ter\.?|Trail|Trl\.?|Highway|Hwy\.?)\b"
+    r"(?:[^\n,]{0,55},?\s+(?:[A-Za-z .'-]+,\s*)?CA\s+\d{5}(?:-\d{4})?)?",
+    re.I
+)
+
+def extract_event_address(event):
+    """Find a real street address in venue/description text; ignore non-California listings."""
+    venue = clean(event.get("venue"))
+    desc = BeautifulSoup(event.get("description") or "", "html.parser").get_text(" ", strip=True)
+    haystack = " | ".join(x for x in (venue, desc) if x)
+    match = ADDRESS_RE.search(haystack)
+    if not match:
+        return ""
+    address = clean(match.group(0)).strip(" ,|")
+    # Guard against accidentally using a remote community event as a Bay Area pin.
+    state_zip = re.search(r"\bCA\s+\d{5}(?:-\d{4})?\b", address, re.I)
+    if state_zip:
+        return address
+    city = clean(event.get("city"))
+    if city and city.lower() not in ("bay area", "peninsula", "east bay", "south bay", "north bay", "san francisco"):
+        return address + ", " + city + ", CA"
+    # A California region plus a street address is useful, but avoid guessing city.
+    if re.search(r"\b(?:CA|California)\b", haystack, re.I):
+        return address + ", California, USA"
+    return ""
+
+def geocode_events(events):
+    """Geocode extracted public venue addresses once and cache results between collector runs."""
+    cache_path = ROOT / "data/geocode_cache.json"
+    try:
+        cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
+    except Exception:
+        cache = {}
+    pending = {}
+    for event in events:
+        address = extract_event_address(event)
+        if not address:
+            continue
+        event["address"] = address
+        if not event.get("venue"):
+            event["venue"] = address
+        key = address.lower()
+        if key not in cache and key not in pending:
+            pending[key] = address
+    for key, address in pending.items():
+        try:
+            response = SESSION.get(
+                "https://nominatim.openstreetmap.org/search",
+                params={"q": address + ", USA", "format": "jsonv2", "limit": 1, "addressdetails": 1},
+                timeout=20,
+            )
+            response.raise_for_status()
+            results = response.json()
+            if results:
+                result = results[0]
+                details = result.get("address", {})
+                # Only accept US/California results; never map a similarly named out-of-state venue.
+                if details.get("country_code") == "us" and details.get("state", "").lower() in ("california", "ca"):
+                    cache[key] = {"lat": float(result["lat"]), "lon": float(result["lon"]),
+                                  "display_name": result.get("display_name", "")}
+                else:
+                    cache[key] = None
+            else:
+                cache[key] = None
+        except (requests.RequestException, ValueError, TypeError, KeyError):
+            # Leave transient failures uncached so the next scheduled run can retry.
+            continue
+        time.sleep(1.1)  # Respect the public Nominatim usage limit.
+    for event in events:
+        address = event.get("address")
+        if address:
+            result = cache.get(address.lower())
+            if result:
+                event["lat"], event["lon"] = result["lat"], result["lon"]
+                event["geocode_precision"] = "street address"
+    cache_path.write_text(json.dumps(cache, indent=2, ensure_ascii=False) + "\n")
+    return sum(1 for event in events if event.get("geocode_precision") == "street address")
+
 def main():
     cfg = json.loads((ROOT / "data/sources.json").read_text())
     all_events, statuses = [], []
@@ -584,6 +667,8 @@ def main():
         dedupe = "|".join([re.sub(r"\s+", " ", event["title"]).strip().lower(), str(event["start"]), (event.get("source_url") or "").lower()])
         unique.setdefault(dedupe, event)
     events = sorted(unique.values(), key=lambda e: e["start"])
+    geocoded_count = geocode_events(events)
+    print(f"Geocoded {geocoded_count}/{len(events)} events from venue street addresses.")
     total = len(statuses)
     zero = sum(s["status"] == "zero_events" for s in statuses)
     dynamic = sum(s["status"] == "dynamic_content" for s in statuses)
