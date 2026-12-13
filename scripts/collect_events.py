@@ -121,7 +121,7 @@ def parse_event_cards(soup, source, page_url):
         title = clean(a.get_text(" ", strip=True))
         if len(title) < 5 or len(title) > 180: continue
         generic_titles = {"events", "event details", "view event", "view all events", "view more events", "more events", "read more", "learn more", "register", "details", "click here"}
-        if title.lower() in generic_titles or re.match(r"view all events on\\b", title, re.I): continue
+        if title.lower() in generic_titles or re.match(r"view all events on\b", title, re.I): continue
         href = urljoin(page_url, a["href"])
         if urlparse(href).netloc and urlparse(href).netloc != urlparse(page_url).netloc: 
             # External registration links are not assumed to be event pages.
