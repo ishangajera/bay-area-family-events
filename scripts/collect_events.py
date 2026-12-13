@@ -240,6 +240,8 @@ def main():
     summary = f"Collection health: {health}; {len(events)} events; {healthy}/{total} sources returned events; {zero} returned zero; {errors} errored."
     print(summary)
     if health == "degraded": print(f"::warning::{summary}")
-    if health == "critical":\n        print(f"::error::{summary}")\n        raise SystemExit(1)
+    if health == "critical":
+        print(f"::error::{summary}")
+        raise SystemExit(1)
 
 if __name__ == "__main__": main()
