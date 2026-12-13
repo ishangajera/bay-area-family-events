@@ -570,37 +570,44 @@ def collect(source):
 
 
 ADDRESS_RE = re.compile(
-    r"\b\d{1,6}\s+[A-Za-z0-9.'#-]+(?:\s+[A-Za-z0-9.'#-]+){0,7}\s+"
-    r"(?:Street|St\.?|Avenue|Ave\.?|Boulevard|Blvd\.?|Road|Rd\.?|Drive|Dr\.?|"
-    r"Way|Lane|Ln\.?|Court|Ct\.?|Circle|Cir\.?|Parkway|Pkwy\.?|Place|Pl\.?|"
-    r"Terrace|Ter\.?|Trail|Trl\.?|Highway|Hwy\.?)\b"
-    r"(?:[^\n,]{0,55},?\s+(?:[A-Za-z .'-]+,\s*)?CA\s+\d{5}(?:-\d{4})?)?",
+    # Reject time prefixes such as "4 pm" so the venue name/time cannot become an address.
+    r"\\b(?!\\d{1,2}\\s*(?:AM|PM)\\b)\\d{1,6}\\s+(?!AM\\b|PM\\b)"
+    r"(?:[A-Za-z][A-Za-z0-9.'#-]*\\s+){1,6}"
+    r"(?:Street|St\\.?|Avenue|Ave\\.?|Boulevard|Blvd\\.?|Road|Rd\\.?|Drive|Dr\\.?|"
+    r"Way|Lane|Ln\\.?|Court|Ct\\.?|Circle|Cir\\.?|Parkway|Pkwy\\.?|Place|Pl\\.?|"
+    r"Terrace|Ter\\.?|Trail|Trl\\.?|Highway|Hwy\\.?)\\b"
+    r"(?:[ \\t]*,?[ \\t]*(?:Suite|Ste\\.?|Unit|#)\\s*[A-Za-z0-9-]+)?"
+    r"(?:[ \\t]+[A-Za-z][A-Za-z .'-]{1,45},[ \\t]*CA(?:[ \\t]+\\d{5}(?:-\\d{4})?)?)?",
     re.I
 )
 
 def extract_event_address(event):
-    """Find a real street address in venue/description text; ignore non-California listings."""
+    """Extract a street address, preferring venue text and rejecting time/venue-name prefixes."""
     venue = clean(event.get("venue"))
     desc = BeautifulSoup(event.get("description") or "", "html.parser").get_text(" ", strip=True)
-    haystack = " | ".join(x for x in (venue, desc) if x)
-    match = ADDRESS_RE.search(haystack)
+    match = ADDRESS_RE.search(venue) if venue else None
+    if not match and desc:
+        # Description addresses are a fallback; venue text is more authoritative.
+        match = ADDRESS_RE.search(desc)
     if not match:
         return ""
     address = clean(match.group(0)).strip(" ,|")
-    # Guard against accidentally using a remote community event as a Bay Area pin.
-    state_zip = re.search(r"\bCA\s+\d{5}(?:-\d{4})?\b", address, re.I)
+    # Do not turn a time or a named venue into an address.
+    if re.match(r"^\\d{1,2}\\s*(?:AM|PM)\\b", address, re.I):
+        return ""
+    state_zip = re.search(r"\\bCA\\s+\\d{5}(?:-\\d{4})?\\b", address, re.I)
     if state_zip:
         return address
     city = clean(event.get("city"))
     if city and city.lower() not in ("bay area", "peninsula", "east bay", "south bay", "north bay", "san francisco"):
         return address + ", " + city + ", CA"
-    # A California region plus a street address is useful, but avoid guessing city.
-    if re.search(r"\b(?:CA|California)\b", haystack, re.I):
+    # Only append California when the event itself clearly identifies the state.
+    if re.search(r"\\b(?:CA|California)\\b", venue + " " + desc, re.I):
         return address + ", California, USA"
     return ""
 
 def geocode_events(events):
-    """Geocode extracted public venue addresses once and cache results between collector runs."""
+    """Geocode validated street addresses and cache successful/negative lookups."""
     cache_path = ROOT / "data/geocode_cache.json"
     try:
         cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
@@ -608,6 +615,10 @@ def geocode_events(events):
         cache = {}
     pending = {}
     for event in events:
+        # Always clear stale coordinates from a previous, less strict address parse.
+        event.pop("address", None)
+        if event.get("geocode_precision") != "source coordinates":
+            event.pop("geocode_precision", None)
         address = extract_event_address(event)
         if not address:
             continue
@@ -615,7 +626,7 @@ def geocode_events(events):
         if not event.get("venue"):
             event["venue"] = address
         key = address.lower()
-        if key not in cache and key not in pending:
+        if key not in cache:
             pending[key] = address
     for key, address in pending.items():
         try:
@@ -629,10 +640,13 @@ def geocode_events(events):
             if results:
                 result = results[0]
                 details = result.get("address", {})
-                # Only accept US/California results; never map a similarly named out-of-state venue.
                 if details.get("country_code") == "us" and details.get("state", "").lower() in ("california", "ca"):
-                    cache[key] = {"lat": float(result["lat"]), "lon": float(result["lon"]),
-                                  "display_name": result.get("display_name", "")}
+                    lat, lon = float(result["lat"]), float(result["lon"])
+                    # Reject implausible coordinates outside the broad Bay Area region.
+                    if 36.5 <= lat <= 39.0 and -123.2 <= lon <= -120.8:
+                        cache[key] = {"lat": lat, "lon": lon, "display_name": result.get("display_name", "")}
+                    else:
+                        cache[key] = None
                 else:
                     cache[key] = None
             else:
@@ -648,7 +662,10 @@ def geocode_events(events):
             if result:
                 event["lat"], event["lon"] = result["lat"], result["lon"]
                 event["geocode_precision"] = "street address"
-    cache_path.write_text(json.dumps(cache, indent=2, ensure_ascii=False) + "\n")
+            elif event.get("lat") is None or event.get("lon") is None:
+                event.pop("lat", None)
+                event.pop("lon", None)
+    cache_path.write_text(json.dumps(cache, indent=2, ensure_ascii=False) + "\\n")
     return sum(1 for event in events if event.get("geocode_precision") == "street address")
 
 def main():
