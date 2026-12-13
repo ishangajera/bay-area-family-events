@@ -213,7 +213,10 @@ def main():
         found, status = collect(source)
         all_events.extend(found); statuses.append(status)
         print(f'{status["status"]:12} {status["found"]:3} {source["name"]} {status.get("error") or ""}')
-    unique = {e["id"]: e for e in all_events}
+    unique = {}
+    for event in all_events:
+        dedupe = "|".join([re.sub(r"\s+", " ", event["title"]).strip().lower(), str(event["start"]), (event.get("venue") or event.get("city") or "").lower()])
+        unique.setdefault(dedupe, event)
     events = sorted(unique.values(), key=lambda e: e["start"])
     total = len(statuses)
     zero = sum(s["status"] == "zero_events" for s in statuses)
