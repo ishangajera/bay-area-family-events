@@ -40,5 +40,16 @@
     "lon": -121.9599614,
     "display_name": "Fremont Tennis Center, 1110, Stevenson Boulevard, Fremont, Alameda County, California, 94536, United States"
   },
-  "3636 gurdwara ave, california, usa": null
+  "3636 gurdwara ave, california, usa": null,
+  "500 felton street, california, usa": null,
+  "1611 upper great highway, california, usa": null,
+  "7200 bancroft avenue, suite 211, oakland, ca": null,
+  "300 estudillo ave, california, usa": null,
+  "1231 addison st, berkeley, ca": {
+    "lat": 37.8689055,
+    "lon": -122.2880014,
+    "display_name": "Berkeley Unified School District Board Room, 1231, Addison Street, Central Berkeley, Berkeley, Alameda County, California, 94702, United States"
+  },
+  "1821 coit st, california, usa": null,
+  "1110 stevenson blvd, gujarati, ca": null
 }
