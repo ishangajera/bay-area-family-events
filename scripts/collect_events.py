@@ -128,7 +128,7 @@ def parse_event_cards(soup, source, page_url):
         "donate", "donate now", "contact us", "about", "about temple", "festivals",
         "activities", "services", "donations", "gallery", "priests", "preetibhoj",
         "volunteer registration", "miscellaneous", "2026 temple calendar", "annual panjangam", "prayers / bhajans / slokas", "subscribe", "donate", "monthly seva recurring contribution"}
-    generic_prefixes = ("view all events", "click here", "donate", "contact", "about", "read more", "learn more")
+    generic_prefixes = ("view all events", "click here", "donate", "contact", "about", "read more", "learn more", "subscribe", "monthly seva")
     base_host = urlparse(page_url).netloc.lower()
     for a in soup.find_all("a", href=True):
         title = clean(a.get_text(" ", strip=True))
@@ -348,6 +348,9 @@ def parse_community_event_detail(soup, source, page_url):
         if date_match:
             try: day = date_parser.parse(date_match.group(0)).date()
             except ValueError: pass
+    elif source.get("adapter") == "seva_events":
+        time_text = next((line for line in lines if re.search(r"\d{1,2}(?::\d{2})?\s*(?:AM|PM)", line, re.I)), date_line)
+        location = source.get("venue_default", "")
     else:
         time_text = date_line
         if date_idx + 1 < len(lines):
@@ -435,7 +438,7 @@ def collect(source):
                 status["html_has_event_16"] = "/events/16" in response.text
             events = parse_jsonld(soup, source, response.url)
             parser_used = "jsonld"
-            if source.get("adapter") in ("gca_events", "bata_events"):
+            if source.get("adapter") in ("gca_events", "bata_events", "seva_events"):
                 event_urls = discover_community_event_urls(soup, source, response.url)
                 status["detail_links_discovered"] = len(event_urls)
                 detail_count = 0
@@ -458,7 +461,7 @@ def collect(source):
             if not events:
                 events = parse_event_cards(soup, source, response.url)
                 parser_used = "html_cards"
-            if not events and source.get("adapter") not in ("gca_events", "bata_events"):
+            if not events and source.get("adapter") not in ("gca_events", "bata_events", "seva_events"):
                 details = collect_detail_pages(source, soup)
                 if details: events, parser_used = details, "detail_pages"
         status["found"] = len(events)
