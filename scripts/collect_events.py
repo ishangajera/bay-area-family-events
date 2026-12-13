@@ -577,7 +577,7 @@ ADDRESS_RE = re.compile(
     r"Way|Lane|Ln\.?|Court|Ct\.?|Circle|Cir\.?|Parkway|Pkwy\.?|Place|Pl\.?|"
     r"Terrace|Ter\.?|Trail|Trl\.?|Highway|Hwy\.?)\b"
     r"(?:[ \t]*,?[ \t]*(?:Suite|Ste\.?|Unit|#)\s*[A-Za-z0-9-]+)?"
-    r"(?:[ \t]+[A-Za-z][A-Za-z .'-]{1,45},[ \t]*CA(?:[ \t]+\d{5}(?:-\d{4})?)?)?",
+    r"(?:[ \t]*,?[ \t]+[A-Za-z][A-Za-z .'-]{1,45},[ \t]*CA(?:[ \t]+\d{5}(?:-\d{4})?)?)?",
     re.I
 )
 
@@ -615,7 +615,10 @@ def geocode_events(events):
         cache = {}
     pending = {}
     for event in events:
-        # Always clear stale coordinates from a previous, less strict address parse.
+        # Clear previous geocoder results before revalidating the address; preserve source-provided geo.
+        if event.get("geocode_precision") == "street address":
+            event.pop("lat", None)
+            event.pop("lon", None)
         event.pop("address", None)
         if event.get("geocode_precision") != "source coordinates":
             event.pop("geocode_precision", None)
