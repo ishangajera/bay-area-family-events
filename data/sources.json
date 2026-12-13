@@ -1469,9 +1469,10 @@
       "community": "Hindu temple",
       "locality": "Milpitas",
       "enabled": true,
-      "adapter": "auto",
-      "validation": "official_events_page_verified",
-      "notes": "Official Sri Sharadamba Temple / Sringeri Education and Vedic Academy events page."
+      "adapter": "seva_events",
+      "validation": "dedicated_detail_parser_configured",
+      "notes": "Official Sri Sharadamba Temple / Sringeri Education and Vedic Academy events page.",
+      "venue_default": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035"
     }
   ]
 }
