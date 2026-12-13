@@ -141,22 +141,28 @@ def parse_event_cards(soup, source, page_url):
         if parsed.netloc and parsed.netloc.lower() != base_host: continue
         path = parsed.path.lower().rstrip("/")
         if not path or path in ("/", "/events", "/calendar", "/donate", "/contact", "/about"): continue
-        node, card_text, event_date = a, "", None
+        node, card_text, event_date = a, "", extract_date(title)
         for _ in range(4):
+            if event_date: break
             if not node or not getattr(node, "parent", None): break
             node = node.parent
             card_text = clean(node.get_text(" ", strip=True))
-            if len(card_text) > 1000: break
-            candidate = extract_date(card_text)
-            if candidate and lower_title in card_text.lower():
+            if len(card_text) > 1400: break
+            pos = card_text.lower().find(lower_title)
+            if pos < 0: continue
+            nearby = card_text[max(0, pos - 220):pos + len(title) + 220]
+            candidate = extract_date(nearby)
+            if candidate:
                 event_date = candidate
                 break
         if not event_date or len(card_text) < 25: continue
         if re.search(r"\b(?:copyright|privacy policy|terms of use|all rights reserved)\b", card_text, re.I): continue
         if href in seen: continue
         seen.add(href)
-        key = title.lower() + "|" + event_date + "|" + href
-        out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
+        clean_title = re.sub(r"(?i)(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)?[,]?\\s*" + MONTH + r"\\s+\\d{1,2}(?:st|nd|rd|th)?[,]?\\s*20\\d{2}", "", title).strip(" •,-")
+        clean_title = clean_title or title
+        key = clean_title.lower() + "|" + event_date + "|" + href
+        out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": clean_title,
             "description": card_text[:900], "start": event_date, "end": None, "venue": "",
             "city": source.get("locality", ""), "region": source.get("region", "East Bay"),
             "lat": None, "lon": None, "category": "Other", "min_age": None, "max_age": None,
@@ -237,6 +243,25 @@ def parse_bibliocommons_xml(xml, source, page_url):
             "description": description[:900], "start": start_dt.isoformat(),
             "end": end_dt.isoformat() if end_dt else None, "venue": venue,
             "city": city or source.get("locality", ""), "region": source.get("region", "East Bay"),
+            "lat": None, "lon": None, "category": "Library", "min_age": None, "max_age": None,
+            "price": "Free", "community": source.get("community", "Library"),
+            "source_name": source["name"], "source_url": urljoin(page_url, link),
+            "registration_url": urljoin(page_url, link)})
+    return out
+
+def parse_civicplus_rss(xml, source, page_url):
+    out = []
+    for block in re.findall(r"<item\b[\s\S]*?</item\s*>", xml, re.I):
+        title = xml_tag(block, "title")
+        description = xml_tag(block, "description")
+        link = xml_tag(block, "link")
+        date_text = title + " " + description
+        event_date = extract_date(date_text)
+        if not event_date or not title: continue
+        key = title.lower() + "|" + event_date + "|" + link
+        out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
+            "description": description[:900], "start": event_date, "end": None,
+            "venue": "", "city": source.get("locality", ""), "region": source.get("region", "East Bay"),
             "lat": None, "lon": None, "category": "Library", "min_age": None, "max_age": None,
             "price": "Free", "community": source.get("community", "Library"),
             "source_name": source["name"], "source_url": urljoin(page_url, link),
@@ -356,6 +381,11 @@ def discover_community_event_urls(soup, source, base_url):
         path = urlparse(href).path.lower().rstrip("/")
         if re.fullmatch(pattern, path) and href not in found:
             found.append(href)
+    if source.get("adapter") == "bata_events":
+        raw = str(soup)
+        for match in re.findall(r"(?:https?://(?:www\\.)?bata\\.org)?(/events/\\d+)", raw, re.I):
+            href = urljoin(base_url, match)
+            if href not in found: found.append(href)
     return found
 
 def collect(source):
@@ -381,8 +411,17 @@ def collect(source):
             status["url"] = feed_url
             status["http_status"] = response.status_code
             response.raise_for_status()
+            status["feed_event_blocks"] = len(re.findall(r"BEGIN:VEVENT", response.text, re.I))
             events = parse_ical_feed(response.text, source, feed_url)
             parser_used = "libcal_ical"
+        elif source.get("adapter") == "civicplus_rss":
+            feed_url = source.get("feed_url")
+            response = SESSION.get(feed_url, timeout=30)
+            status["url"] = feed_url
+            status["http_status"] = response.status_code
+            response.raise_for_status()
+            events = parse_civicplus_rss(response.text, source, feed_url)
+            parser_used = "civicplus_rss"
         else:
             response = SESSION.get(source["url"], timeout=30)
             status["http_status"] = response.status_code
