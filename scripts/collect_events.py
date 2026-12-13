@@ -571,13 +571,13 @@ def collect(source):
 
 ADDRESS_RE = re.compile(
     # Reject time prefixes such as "4 pm" so the venue name/time cannot become an address.
-    r"\\b(?!\\d{1,2}\\s*(?:AM|PM)\\b)\\d{1,6}\\s+(?!AM\\b|PM\\b)"
-    r"(?:[A-Za-z][A-Za-z0-9.'#-]*\\s+){1,6}"
-    r"(?:Street|St\\.?|Avenue|Ave\\.?|Boulevard|Blvd\\.?|Road|Rd\\.?|Drive|Dr\\.?|"
-    r"Way|Lane|Ln\\.?|Court|Ct\\.?|Circle|Cir\\.?|Parkway|Pkwy\\.?|Place|Pl\\.?|"
-    r"Terrace|Ter\\.?|Trail|Trl\\.?|Highway|Hwy\\.?)\\b"
-    r"(?:[ \\t]*,?[ \\t]*(?:Suite|Ste\\.?|Unit|#)\\s*[A-Za-z0-9-]+)?"
-    r"(?:[ \\t]+[A-Za-z][A-Za-z .'-]{1,45},[ \\t]*CA(?:[ \\t]+\\d{5}(?:-\\d{4})?)?)?",
+    r"\b(?!\d{1,2}\s*(?:AM|PM)\b)\d{1,6}\s+(?!AM\b|PM\b)"
+    r"(?:[A-Za-z][A-Za-z0-9.'#-]*\s+){1,6}"
+    r"(?:Street|St\.?|Avenue|Ave\.?|Boulevard|Blvd\.?|Road|Rd\.?|Drive|Dr\.?|"
+    r"Way|Lane|Ln\.?|Court|Ct\.?|Circle|Cir\.?|Parkway|Pkwy\.?|Place|Pl\.?|"
+    r"Terrace|Ter\.?|Trail|Trl\.?|Highway|Hwy\.?)\b"
+    r"(?:[ \t]*,?[ \t]*(?:Suite|Ste\.?|Unit|#)\s*[A-Za-z0-9-]+)?"
+    r"(?:[ \t]+[A-Za-z][A-Za-z .'-]{1,45},[ \t]*CA(?:[ \t]+\d{5}(?:-\d{4})?)?)?",
     re.I
 )
 
@@ -593,16 +593,16 @@ def extract_event_address(event):
         return ""
     address = clean(match.group(0)).strip(" ,|")
     # Do not turn a time or a named venue into an address.
-    if re.match(r"^\\d{1,2}\\s*(?:AM|PM)\\b", address, re.I):
+    if re.match(r"^\d{1,2}\s*(?:AM|PM)\b", address, re.I):
         return ""
-    state_zip = re.search(r"\\bCA\\s+\\d{5}(?:-\\d{4})?\\b", address, re.I)
+    state_zip = re.search(r"\bCA\s+\d{5}(?:-\d{4})?\b", address, re.I)
     if state_zip:
         return address
     city = clean(event.get("city"))
     if city and city.lower() not in ("bay area", "peninsula", "east bay", "south bay", "north bay", "san francisco"):
         return address + ", " + city + ", CA"
     # Only append California when the event itself clearly identifies the state.
-    if re.search(r"\\b(?:CA|California)\\b", venue + " " + desc, re.I):
+    if re.search(r"\b(?:CA|California)\b", venue + " " + desc, re.I):
         return address + ", California, USA"
     return ""
 
@@ -665,7 +665,7 @@ def geocode_events(events):
             elif event.get("lat") is None or event.get("lon") is None:
                 event.pop("lat", None)
                 event.pop("lon", None)
-    cache_path.write_text(json.dumps(cache, indent=2, ensure_ascii=False) + "\\n")
+    cache_path.write_text(json.dumps(cache, indent=2, ensure_ascii=False) + "\n")
     return sum(1 for event in events if event.get("geocode_precision") == "street address")
 
 def main():
