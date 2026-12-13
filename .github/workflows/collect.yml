@@ -34,7 +34,18 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json
-          git commit -m "Refresh family events feed"
-          git pull --rebase origin main
-          git push
+          cp data/events.json /tmp/events.json
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/events.json data/events.json
+            git add data/events.json
+            git commit -m "Refresh family events feed"
+            if git push origin HEAD:main; then
+              echo "Event feed committed."
+              exit 0
+            fi
+            echo "Push raced with another main-branch update; retrying ($attempt/3)."
+          done
+          echo "Unable to publish event feed after three attempts."
+          exit 1
