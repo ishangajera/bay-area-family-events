@@ -68,7 +68,7 @@ def normalize_event(x, source, page_url):
     url = urljoin(page_url, x.get("url") or page_url)
     key = "|".join([title.lower(), str(start), url])
     return {"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
-        "description": clean(x.get("description"))[:900], "start": str(start), "end": x.get("endDate"), "time_known": bool(re.search(r"T(?!00:00)(?:[01]\d|2[0-3]):[0-5]\d", str(start))),
+        "description": clean(x.get("description"))[:900], "start": start_value, "end": end_value, "time_known": time_known,
         "venue": venue, "city": city, "region": source.get("region", "East Bay"),
         "lat": geo.get("latitude") if isinstance(geo, dict) else None,
         "lon": geo.get("longitude") if isinstance(geo, dict) else None,
@@ -144,7 +144,7 @@ def parse_event_cards(soup, source, page_url):
         lower_title = title.lower()
         if len(title) < 5 or len(title) > 180: continue
         if re.search(r"view all dates|find more events in", lower_title): continue
-        title = re.sub(r"(?i)\s*featured event\\.?\s*", " ", title).strip()
+        title = re.sub(r"(?i)\s*featured event\.?\s*", " ", title).strip()
         lower_title = title.lower()
         if lower_title in generic_titles or lower_title.startswith(generic_prefixes): continue
         if re.search(r"@|www\.", title, re.I): continue
