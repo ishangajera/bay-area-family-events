@@ -127,7 +127,7 @@ def parse_event_cards(soup, source, page_url):
         "more events", "read more", "learn more", "register", "details", "click here",
         "donate", "donate now", "contact us", "about", "about temple", "festivals",
         "activities", "services", "donations", "gallery", "priests", "preetibhoj",
-        "volunteer registration", "miscellaneous", "2026 temple calendar", "annual panjangam", "prayers / bhajans / slokas"}
+        "volunteer registration", "miscellaneous", "2026 temple calendar", "annual panjangam", "prayers / bhajans / slokas", "subscribe", "donate", "monthly seva recurring contribution"}
     generic_prefixes = ("view all events", "click here", "donate", "contact", "about", "read more", "learn more")
     base_host = urlparse(page_url).netloc.lower()
     for a in soup.find_all("a", href=True):
@@ -383,7 +383,7 @@ def discover_community_event_urls(soup, source, base_url):
             found.append(href)
     if source.get("adapter") == "bata_events":
         raw = str(soup)
-        for match in re.findall(r"(?:https?://(?:www\\.)?bata\\.org)?(/events/\\d+)", raw, re.I):
+        for match in re.findall(r"(?:https?://(?:www\.)?bata\.org)?(/events/\d+)", raw, re.I):
             href = urljoin(base_url, match)
             if href not in found: found.append(href)
     return found
@@ -428,6 +428,11 @@ def collect(source):
             response.raise_for_status()
             status["content_type"] = response.headers.get("content-type", "")
             soup = BeautifulSoup(response.text, "html.parser")
+            if source.get("adapter") == "bata_events":
+                status["html_bytes"] = len(response.content)
+                status["html_links"] = len(soup.find_all("a", href=True))
+                status["html_event_link_samples"] = [a.get("href") for a in soup.find_all("a", href=True) if "/events/" in a.get("href", "").lower()][:8]
+                status["html_has_event_16"] = "/events/16" in response.text
             events = parse_jsonld(soup, source, response.url)
             parser_used = "jsonld"
             if source.get("adapter") in ("gca_events", "bata_events"):
