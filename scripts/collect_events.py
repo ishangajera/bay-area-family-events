@@ -41,6 +41,35 @@ def parse_jsonld(soup,source):
             key="|".join([title,start,clean(loc.get("name"))])
             out.append({"id":hashlib.sha1(key.encode()).hexdigest()[:14],"title":title,"description":clean(x.get("description"))[:900],"start":start,"end":x.get("endDate"),"venue":venue,"city":city,"region":source.get("region","East Bay"),"lat":geo.get("latitude"),"lon":geo.get("longitude"),"category":"Other","min_age":None,"max_age":None,"price":clean((x.get("offers") or {}).get("price")),"source_name":source["name"],"source_url":url,"registration_url":(x.get("offers") or {}).get("url") if isinstance(x.get("offers"),dict) else None})
     return out
+
+def discover_event_links(soup, base_url):
+    """Find explicit event-detail links exposed by library calendars."""
+    found=[]
+    for a in soup.find_all("a", href=True):
+        href=urljoin(base_url,a["href"])
+        label=clean(a.get_text(" ",strip=True))
+        path=href.lower()
+        if not label or len(label)<4: continue
+        if any(token in path for token in ("/v2/events/","/event/","/events/event/","/event-details/")):
+            if href not in found: found.append(href)
+    return found
+
+def collect_detail_pages(source, soup, limit=100):
+    """Library calendars often expose event cards whose detail pages carry Event JSON-LD."""
+    out=[]
+    for url in discover_event_links(soup,source["url"])[:limit]:
+        try:
+            page=requests.get(url,headers=HEADERS,timeout=18); page.raise_for_status()
+            detail=BeautifulSoup(page.text,"html.parser")
+            records_found=parse_jsonld(detail,source)
+            for event in records_found:
+                event["source_url"]=url
+                event["registration_url"]=event.get("registration_url") or url
+                out.append(event)
+        except Exception:
+            continue
+    return out
+
 def collect(source):
     try:
         r=requests.get(source["url"],headers=HEADERS,timeout=25); r.raise_for_status()
