@@ -14,15 +14,15 @@ SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 MONTH = r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
 DATE_PATTERNS = [
-    re.compile(r"\\b20\\d{2}-\\d{1,2}-\\d{1,2}\\b"),
-    re.compile(r"\\b" + MONTH + r"\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s+20\\d{2})?\\b", re.I),
-    re.compile(r"\\b\\d{1,2}\\s+" + MONTH + r"(?:\\s+20\\d{2})?\\b", re.I),
+    re.compile(r"\b20\d{2}-\d{1,2}-\d{1,2}\b"),
+    re.compile(r"\b" + MONTH + r"\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s+20\d{2})?\b", re.I),
+    re.compile(r"\b\d{1,2}\s+" + MONTH + r"(?:\s+20\d{2})?\b", re.I),
 ]
 
 def clean(v):
     if isinstance(v, list): return ", ".join(clean(x) for x in v if x)
     if isinstance(v, dict): return clean(v.get("name") or v.get("streetAddress") or "")
-    return re.sub(r"\\s+", " ", html.unescape(str(v or ""))).strip()
+    return re.sub(r"\s+", " ", html.unescape(str(v or ""))).strip()
 
 def event_records(obj):
     if isinstance(obj, list):
@@ -88,7 +88,7 @@ def parse_rss(soup, source, page_url):
         date = clean(date_node.get_text() if date_node else "")
         link = item.find("link")
         href = link.get("href") if link and link.get("href") else (link.get_text() if link else page_url)
-        if not title or not date or not re.search(r"20\\d{2}", date): continue
+        if not title or not date or not re.search(r"20\d{2}", date): continue
         key = title + "|" + date + "|" + href
         out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
             "description": clean(item.find("description").get_text() if item.find("description") else ""),
@@ -136,7 +136,7 @@ def parse_event_cards(soup, source, page_url):
             date = None
         if not date: date = extract_date(card_text)
         if not date: continue
-        if re.search(r"\\b(?:copyright|privacy policy|terms of use|all rights reserved)\\b", card_text, re.I): continue
+        if re.search(r"\b(?:copyright|privacy policy|terms of use|all rights reserved)\b", card_text, re.I): continue
         if href in seen: continue
         seen.add(href)
         key = title.lower() + "|" + date + "|" + href
@@ -226,7 +226,7 @@ def main():
         "sources_with_events": healthy, "sources_zero_events": zero, "sources_with_errors": errors,
         "zero_event_ratio": round(zero_ratio, 3), "events_total": len(events)},
         "notes": "Only dated, linked event records are published. Zero-event sources require adapter review; confirm details with organizers."}
-    (ROOT / "data/events.json").write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\\n")
+    (ROOT / "data/events.json").write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n")
     summary = f"Collection health: {health}; {len(events)} events; {healthy}/{total} sources returned events; {zero} returned zero; {errors} errored."
     print(summary)
     if health == "critical": raise SystemExit(1)
