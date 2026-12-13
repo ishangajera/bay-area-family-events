@@ -8,3 +8,5 @@
 
 /* Map pin clarification */
 .map-note{background:rgba(255,255,255,.96);color:#243044;padding:9px 12px;border-radius:8px;box-shadow:0 1px 6px rgba(0,0,0,.22);font-size:12px;line-height:1.4;max-width:230px;}
+
+.filters .filter-field{min-width:0}.filters .filter-caption{display:block;font-size:11px;color:var(--muted);font-weight:700}.filter-field .multi-filter{margin-top:7px}
