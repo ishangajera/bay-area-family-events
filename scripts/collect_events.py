@@ -126,6 +126,7 @@ def parse_event_cards(soup, source, page_url):
             continue
         node = a
         card_text = ""
+        date = None
         for _ in range(5):
             if not node or not getattr(node, "parent", None): break
             node = node.parent
