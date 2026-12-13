@@ -588,6 +588,12 @@ def collect(source):
                 status["html_has_event_16"] = "/events/16" in response.text
             events = parse_jsonld(soup, source, response.url)
             parser_used = "jsonld"
+            if source.get("adapter") == "510families_calendar":
+                events = parse_510_calendar(soup, source, response.url) or events
+                parser_used = "510families_calendar"
+            elif source.get("adapter") == "retail_event_cards" and not events:
+                events = parse_event_cards(soup, source, response.url)
+                parser_used = "retail_event_cards"
             if source.get("adapter") in ("gca_events", "bata_events", "seva_events"):
                 event_urls = discover_community_event_urls(soup, source, response.url)
                 status["detail_links_discovered"] = len(event_urls)
@@ -617,7 +623,10 @@ def collect(source):
         status["found"] = len(events)
         status["parser"] = parser_used if events else "none"
         status["status"] = "ok" if events else "zero_events"
-        if not events and source.get("adapter") in ("retail_event_cards", "510families_calendar"):\n            status["status"] = "dynamic_content"\n            status["error"] = "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter."\n        if not events and source.get("adapter") == "libnet":
+        if not events and source.get("adapter") in ("retail_event_cards", "510families_calendar"): 
+            status["status"] = "dynamic_content"
+            status["error"] = "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter."
+        if not events and source.get("adapter") == "libnet":
             status["status"] = "dynamic_content"
             status["error"] = "Communico/LibNet calendar shell did not expose event records; a public RSS/iCalendar feed may need to be enabled."
         if not events and source.get("adapter") == "bata_events" and status.get("html_bytes", 99999) < 5000 and status.get("html_links", 1) == 0:
