@@ -581,7 +581,7 @@ def main():
         print(f'{status["status"]:12} {status["found"]:3} {source["name"]} {status.get("error") or ""}')
     unique = {}
     for event in all_events:
-        dedupe = "|".join([re.sub(r"\s+", " ", event["title"]).strip().lower(), str(event["start"]), (event.get("venue") or event.get("city") or "").lower()])
+        dedupe = "|".join([re.sub(r"\s+", " ", event["title"]).strip().lower(), str(event["start"]), (event.get("source_url") or "").lower()])
         unique.setdefault(dedupe, event)
     events = sorted(unique.values(), key=lambda e: e["start"])
     total = len(statuses)
