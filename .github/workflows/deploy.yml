@@ -11,7 +11,7 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: pages-release
   cancel-in-progress: true
 jobs:
   build:
