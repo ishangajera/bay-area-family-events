@@ -23,6 +23,7 @@ DATE_PATTERNS = [
     re.compile(r"\b20\d{2}-\d{1,2}-\d{1,2}\b"),
     re.compile(r"\b" + MONTH + r"\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s+20\d{2})?\b", re.I),
     re.compile(r"\b\d{1,2}\s+" + MONTH + r"(?:\s+20\d{2})?\b", re.I),
+    re.compile(r"\b\d{1,2}/\d{1,2}/20\d{2}\b"),
 ]
 
 def clean(v):
