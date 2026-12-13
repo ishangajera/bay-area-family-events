@@ -1,5 +1,346 @@
 {
-  "generated_at": null,
-  "events": [],
-  "notes": "No events are published until a source adapter extracts and validates them. Do not treat source pages as event records."
-}
+  "generated_at": "2026-12-13T00:31:23.477953+00:00",
+  "events": [
+    {
+      "id": "af65ea00e74f74",
+      "title": "Baby Rave x IlluminOdyssey",
+      "description": "<p>Big beats, little feet, and a whole lot of glow! That Baby Rave lights up IlluminOdyssey 10 with live DJs, games, crafts, and a dance floor made for little ravers.…</p>\\n",
+      "start": "2026-12-12T09:30:00-08:00",
+      "end": "2026-12-12T11:30:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free with the price of admission",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/baby-rave-x-illuminodyssey/",
+      "registration_url": "https://curiodyssey.org/event/baby-rave-x-illuminodyssey/"
+    },
+    {
+      "id": "9ad56034a97a74",
+      "title": "Early Closure at 12:30 PM for Sensory Sunday",
+      "description": "<p>Registration is required to attend Sensory Sunday.</p>\\n",
+      "start": "2026-12-13T09:30:00-08:00",
+      "end": "2026-12-13T12:30:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/early-closure-at-1230-pm-for-sensory-sunday/",
+      "registration_url": null
+    },
+    {
+      "id": "2ba94981d75a09",
+      "title": "Sensory Sunday",
+      "description": "<p>Sensory Sunday is an event for visitors with sensory sensitivities. Preregistration is required for Sensory Sunday.</p>\\n",
+      "start": "2026-12-13T13:30:00-08:00",
+      "end": "2026-12-13T16:30:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "0",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/sensory-sunday-10/2026-12-13/",
+      "registration_url": "https://curiodyssey.org/event/sensory-sunday-10/2026-12-13/"
+    },
+    {
+      "id": "520be2503e2ab5",
+      "title": "Winter Bird Count Hike",
+      "description": "<p>Bundle up and discover who’s spending the winter in the baylands right outside our doors. Join CuriOdyssey educators for a guided hike through Coyote Point’s wetlands, where we’ll look and…</p>\\n",
+      "start": "2026-12-18T09:30:00-08:00",
+      "end": "2026-12-18T11:00:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "0",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/winter-bird-count-hike/2026-12-18/",
+      "registration_url": "https://curiodyssey.org/event/winter-bird-count-hike/2026-12-18/"
+    },
+    {
+      "id": "1570a8471c6d65",
+      "title": "Early Closure at 3 PM on December 24",
+      "description": "",
+      "start": "2026-12-24T09:30:00-08:00",
+      "end": "2026-12-24T15:00:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/closed-december-24-2/2026-12-24/",
+      "registration_url": null
+    },
+    {
+      "id": "8b2aac8eec7d4a",
+      "title": "Closed December 25",
+      "description": "",
+      "start": "2026-12-25T09:30:00-08:00",
+      "end": "2026-12-25T16:30:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/closed-december-25/2026-12-25/",
+      "registration_url": null
+    },
+    {
+      "id": "c8e800b8c8a8ef",
+      "title": "New Year’s Eve General Admission Hours",
+      "description": "",
+      "start": "2026-12-31T09:30:00-08:00",
+      "end": "2026-12-31T15:00:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/new-years-eve-general-admission-hours/2026-12-31/",
+      "registration_url": null
+    },
+    {
+      "id": "8a0db93bf1a0e2",
+      "title": "Early closure at 3 PM for New Year’s Eve",
+      "description": "",
+      "start": "2026-12-31T15:00:00-08:00",
+      "end": "2026-12-31T16:30:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/early-closure-at-3-pm-for-new-years-eve/2026-12-31/",
+      "registration_url": null
+    },
+    {
+      "id": "3dcb9221873636",
+      "title": "Closed New Year’s Day",
+      "description": "",
+      "start": "2027-01-01T00:00:00-08:00",
+      "end": "2027-01-01T23:59:59-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/closed-new-years-day/2027-01-01/",
+      "registration_url": null
+    },
+    {
+      "id": "eb0ae3091ab31b",
+      "title": "Winter Bird Count Hike",
+      "description": "<p>Bundle up and discover who’s spending the winter in the baylands right outside our doors. Join CuriOdyssey educators for a guided hike through Coyote Point’s wetlands, where we’ll look and…</p>\\n",
+      "start": "2027-01-04T14:30:00-08:00",
+      "end": "2027-01-04T16:00:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "0",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/winter-bird-count-hike/2027-01-04/",
+      "registration_url": "https://curiodyssey.org/event/winter-bird-count-hike/2027-01-04/"
+    },
+    {
+      "id": "5574b383100f05",
+      "title": "Sensory Sunday",
+      "description": "<p>Sensory Sunday is an event for visitors with sensory sensitivities. Preregistration is required for Sensory Sunday.</p>\\n",
+      "start": "2027-01-17T14:00:00-08:00",
+      "end": "2027-01-17T17:00:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "0",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/sensory-sunday-10/2027-01-17/",
+      "registration_url": "https://curiodyssey.org/event/sensory-sunday-10/2027-01-17/"
+    },
+    {
+      "id": "3a0f459a4656f4",
+      "title": "Open Martin Luther King, Jr. Day",
+      "description": "",
+      "start": "2027-01-18T09:30:00-08:00",
+      "end": "2027-01-18T16:30:00-08:00",
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/open-martin-luther-king-jr-day/2027-01-18/",
+      "registration_url": null
+    }
+  ],
+  "source_status": [
+    {
+      "name": "510 Families",
+      "found": 0,
+      "error": "Couldn't find a tree builder with the features you requested: xml. Do you need to install a parser library?"
+    },
+    {
+      "name": "Oakland Public Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Berkeley Public Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Alameda County Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Contra Costa County Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Hayward Public Library Calendar",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "San José Public Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Santa Clara County Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Santa Clara City Library Kids Events",
+      "found": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
+    },
+    {
+      "name": "Children's Discovery Museum of San Jose Calendar",
+      "found": 0,
+      "error": "Couldn't find a tree builder with the features you requested: xml. Do you need to install a parser library?"
+    },
+    {
+      "name": "Palo Alto City Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Sunnyvale Public Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "San Mateo County Libraries Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "South San Francisco Public Library Events",
+      "found": 0,
+      "error": "404 Client Error: Not Found for url: https://www.ssfca.gov/departments/library/events"
+    },
+    {
+      "name": "Bay Area Discovery Museum Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "CuriOdyssey Events",
+      "found": 12,
+      "error": null
+    },
+    {
+      "name": "Marin County Free Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Sonoma County Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "San Francisco Public Library Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Exploratorium Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "California Academy of Sciences Events",
+      "found": 0,
+      "error": null
+    },
+    {
+      "name": "Oakland Zoo Events",
+      "found": 0,
+      "error": null
+    }
+  ],
+  "notes": "Only structured event records are included. Confirm details with organizers."
+}\n
