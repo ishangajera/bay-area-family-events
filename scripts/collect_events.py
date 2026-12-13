@@ -47,8 +47,13 @@ def normalize_event(x, source, page_url):
     if not start or not title: return None
     # Drop stale one-time events, but keep ongoing events whose end date is still current.
     try:
-        check_date = date_parser.parse(str(x.get("endDate") or start)).date()
+        start_dt = date_parser.parse(str(start))
+        end_dt = date_parser.parse(str(x.get("endDate"))) if x.get("endDate") else None
+        check_date = (end_dt or start_dt).date()
         if check_date < datetime.now().date() - timedelta(days=2): return None
+        start_value = start_dt.isoformat()
+        end_value = end_dt.isoformat() if end_dt else None
+        time_known = start_dt.time() != datetime.min.time()
     except (ValueError, TypeError, OverflowError): return None
     loc = x.get("location") or {}
     if isinstance(loc, list): loc = loc[0] if loc else {}
@@ -138,6 +143,9 @@ def parse_event_cards(soup, source, page_url):
         title = clean(a.get_text(" ", strip=True))
         lower_title = title.lower()
         if len(title) < 5 or len(title) > 180: continue
+        if re.search(r"view all dates|find more events in", lower_title): continue
+        title = re.sub(r"(?i)\\s*featured event\\.?\\s*", " ", title).strip()
+        lower_title = title.lower()
         if lower_title in generic_titles or lower_title.startswith(generic_prefixes): continue
         if re.search(r"@|www\.", title, re.I): continue
         href = urljoin(page_url, a["href"])
