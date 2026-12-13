@@ -50,7 +50,7 @@ def discover_event_links(soup, base_url):
         label=clean(a.get_text(" ",strip=True))
         path=href.lower()
         if not label or len(label)<4: continue
-        if any(token in path for token in ("/v2/events/","/event/","/events/event/","/event-details/")):
+        if any(token in path for token in ("/v2/events/","/event/","/events/event/","/event-details/","/calendar/event/")):
             if href not in found: found.append(href)
     return found
 
@@ -88,6 +88,11 @@ def collect(source):
                     if title and date and re.search(r"20\d\d",date):
                         key=title+"|"+date
                         events.append({"id":hashlib.sha1(key.encode()).hexdigest()[:14],"title":title,"description":"","start":date,"end":None,"venue":"","city":"","region":source.get("region","East Bay"),"lat":None,"lon":None,"category":"Other","min_age":None,"max_age":None,"price":"","source_name":source["name"],"source_url":urljoin(source["url"],href),"registration_url":None})
+        # Many library and community calendars publish event cards without JSON-LD
+        # on the listing page. Follow their explicitly linked event-detail pages,
+        # where dates and Event JSON-LD are more commonly available.
+        if not events:
+            events.extend(collect_detail_pages(source, soup, limit=100))
         return events, None
     except Exception as e: return [], str(e)[:240]
 def main():
