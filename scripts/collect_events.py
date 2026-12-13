@@ -115,40 +115,47 @@ def extract_date(text):
     return None
 
 def parse_event_cards(soup, source, page_url):
-    """Extract only linked cards with an explicit, plausible calendar date in nearby card text."""
+    """Extract linked event cards only when a nearby card contains an explicit date."""
     out, seen = [], set()
+    generic_titles = {"events", "event details", "view event", "view all events", "view more events",
+        "more events", "read more", "learn more", "register", "details", "click here",
+        "donate", "donate now", "contact us", "about", "about temple", "festivals",
+        "activities", "services", "donations", "gallery", "priests", "preetibhoj",
+        "volunteer registration", "miscellaneous"}
+    generic_prefixes = ("view all events", "click here", "donate", "contact", "about", "read more", "learn more")
+    base_host = urlparse(page_url).netloc.lower()
     for a in soup.find_all("a", href=True):
         title = clean(a.get_text(" ", strip=True))
+        lower_title = title.lower()
         if len(title) < 5 or len(title) > 180: continue
-        generic_titles = {"events", "event details", "view event", "view all events", "view more events", "more events", "read more", "learn more", "register", "details", "click here"}
-        if title.lower() in generic_titles or re.match(r"view all events on\b", title, re.I): continue
+        if lower_title in generic_titles or lower_title.startswith(generic_prefixes): continue
+        if re.search(r"@|www\.", title, re.I): continue
         href = urljoin(page_url, a["href"])
-        if urlparse(href).netloc and urlparse(href).netloc != urlparse(page_url).netloc: 
-            # External registration links are not assumed to be event pages.
-            continue
-        node = a
-        card_text = ""
-        date = None
-        for _ in range(5):
+        parsed = urlparse(href)
+        if parsed.netloc and parsed.netloc.lower() != base_host: continue
+        path = parsed.path.lower().rstrip("/")
+        if not path or path in ("/", "/events", "/calendar", "/donate", "/contact", "/about"): continue
+        node, card_text, event_date = a, "", None
+        for _ in range(4):
             if not node or not getattr(node, "parent", None): break
             node = node.parent
             card_text = clean(node.get_text(" ", strip=True))
-            if len(card_text) > 1800: break
-            date = extract_date(card_text)
-            if date and 25 <= len(card_text) <= 1800: break
-        else:
-            date = None
-        if not date: date = extract_date(card_text)
-        if not date: continue
+            if len(card_text) > 1000: break
+            candidate = extract_date(card_text)
+            if candidate and lower_title in card_text.lower():
+                event_date = candidate
+                break
+        if not event_date or len(card_text) < 25: continue
         if re.search(r"\b(?:copyright|privacy policy|terms of use|all rights reserved)\b", card_text, re.I): continue
         if href in seen: continue
         seen.add(href)
-        key = title.lower() + "|" + date + "|" + href
+        key = title.lower() + "|" + event_date + "|" + href
         out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
-            "description": card_text[:900], "start": date, "end": None, "venue": "",
+            "description": card_text[:900], "start": event_date, "end": None, "venue": "",
             "city": source.get("locality", ""), "region": source.get("region", "East Bay"),
             "lat": None, "lon": None, "category": "Other", "min_age": None, "max_age": None,
-            "price": "", "community": source.get("community", ""), "source_name": source["name"], "source_url": href, "registration_url": href})
+            "price": "", "community": source.get("community", ""), "source_name": source["name"],
+            "source_url": href, "registration_url": href})
     return out
 
 def discover_event_links(soup, base_url):
