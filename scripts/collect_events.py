@@ -362,7 +362,7 @@ def parse_libcal_html(soup, source, page_url):
             "source_name": source["name"], "source_url": href, "registration_url": href})
     return out
 
-def parse_ical_feed(text, source, page_url):
+def parse_ical_feed(text, source, page_url, include_all=False):
     out = []
     child_terms = ("kid", "child", "family", "families", "storytime", "story time", "toddler",
                    "preschool", "baby", "babies", "craft", "lego", "stem", "robot", "puppet")
@@ -375,7 +375,7 @@ def parse_ical_feed(text, source, page_url):
             fields[prop] = value.replace(r"\n", " ").replace(r"\,", ",").replace(r"\;", ";").strip()
         title = fields.get("SUMMARY", "")
         desc = fields.get("DESCRIPTION", "")
-        if not any(term in (title + " " + desc).lower() for term in child_terms): continue
+        if not include_all and not any(term in (title + " " + desc).lower() for term in child_terms): continue
         start_line = next((x for x in block.splitlines() if x.upper().startswith("DTSTART")), "")
         end_line = next((x for x in block.splitlines() if x.upper().startswith("DTEND")), "")
         if ":" not in start_line: continue
@@ -502,7 +502,7 @@ def parse_510_calendar(soup, source, page_url):
             if getattr(node, "get_text", None):
                 nearby.append(clean(node.get_text(" ", strip=True)))
         detail = " ".join(nearby)
-        time_match = re.search(r"\\b(\\d{1,2})(?::(\\d{2}))?\\s*(AM|PM)\\b", detail, re.I)
+        time_match = re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\b", detail, re.I)
         start_value = current_day
         if time_match:
             try:
@@ -540,7 +540,19 @@ def collect(source):
         "community": source.get("community"), "found": 0, "status": "unknown",
         "http_status": None, "parser": None, "duration_seconds": 0, "error": None}
     try:
-        if source.get("adapter") == "bibliocommons_rss":
+        if source.get("adapter") == "510families_calendar":
+            feed_url = "https://www.510families.com/calendar.ics"
+            response = SESSION.get(feed_url, timeout=30)
+            status["url"] = feed_url
+            status["http_status"] = response.status_code
+            response.raise_for_status()
+            status["feed_event_blocks"] = len(re.findall(r"BEGIN:VEVENT", response.text, re.I))
+            if "BEGIN:VCALENDAR" not in response.text:
+                raise ValueError("Expected an Events Manager iCalendar feed at /calendar.ics; response was not VCALENDAR")
+            events = parse_ical_feed(response.text, source, feed_url, include_all=True)
+            parser_used = "events_manager_ical"
+            status["coverage"] = "full_feed"
+        elif source.get("adapter") == "bibliocommons_rss":
             library_id = source.get("library_id")
             feed_params = ["size=200"]
             if source.get("branch_code"): feed_params.append("locations=" + source["branch_code"])
