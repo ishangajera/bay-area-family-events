@@ -254,9 +254,9 @@
       "name": "San Leandro Public Library – Events",
       "url": "https://www.sanleandro.org/Calendar.aspx?CID=25",
       "region": "East Bay",
-      "adapter": "sanleandro",
+      "adapter": "civicplus_rss",
       "enabled": true,
-      "validation": "official_library_calendar",
+      "validation": "official_library_rss_feed",
       "priority": [
         "kids",
         "families",
@@ -265,7 +265,8 @@
         "free"
       ],
       "community": "Library",
-      "notes": "Official CivicPlus Public Library calendar (calendar ID 25); prior library landing page returned 403."
+      "notes": "Official CivicPlus Public Library calendar (calendar ID 25); prior library landing page returned 403.",
+      "feed_url": "https://www.sanleandro.org/RSSFeed.aspx?CID=Public-Library-25&ModID=58"
     },
     {
       "name": "Gujarati Cultural Association of Bay Area (GCA)",
