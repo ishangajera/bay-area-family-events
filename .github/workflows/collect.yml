@@ -19,10 +19,11 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install collector dependencies
-        run: pip install requests beautifulsoup4 lxml
-      - name: Collect structured event listings
+        run: pip install requests beautifulsoup4 lxml python-dateutil
+      - name: Collect events and assess source health
         run: python scripts/collect_events.py
-      - name: Commit updated event feed
+      - name: Commit updated event feed even when health is degraded
+        if: always()
         run: |
           if git diff --quiet -- data/events.json; then
             echo "No event feed changes."
