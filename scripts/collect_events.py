@@ -159,7 +159,7 @@ def parse_event_cards(soup, source, page_url):
         if re.search(r"\b(?:copyright|privacy policy|terms of use|all rights reserved)\b", card_text, re.I): continue
         if href in seen: continue
         seen.add(href)
-        clean_title = re.sub(r"(?i)(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)?[,]?\\s*" + MONTH + r"\\s+\\d{1,2}(?:st|nd|rd|th)?[,]?\\s*20\\d{2}", "", title).strip(" •,-")
+        clean_title = re.sub(r"(?i)(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)?[,]?\s*" + MONTH + r"\s+\d{1,2}(?:st|nd|rd|th)?[,]?\s*20\d{2}", "", title).strip(" •,-")
         clean_title = clean_title or title
         key = clean_title.lower() + "|" + event_date + "|" + href
         out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": clean_title,
