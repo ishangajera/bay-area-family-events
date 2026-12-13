@@ -80,11 +80,10 @@
       "name": "Sunnyvale Public Library Events",
       "url": "https://sunnyvale.libcal.com/",
       "region": "South Bay",
-      "adapter": "libcal_ical",
+      "adapter": "libcal_html",
       "enabled": true,
-      "validation": "ical_adapter_configured",
-      "community": "Library",
-      "feed_url": "https://sunnyvale.libcal.com/ical_subscribe.php?cid=13025"
+      "validation": "public_upcoming_events_page",
+      "community": "Library"
     },
     {
       "name": "San Mateo County Libraries Events",
@@ -296,10 +295,10 @@
       "region": "Bay Area",
       "adapter": "bata_events",
       "enabled": true,
-      "validation": "official_events_page_verified",
+      "validation": "js_rendered_no_public_feed",
       "community": "Indian community",
       "locality": "Telugu",
-      "notes": "Official dated event-detail pages; dedicated event-detail parser."
+      "notes": "Official events page returns a 4 KB JavaScript shell with no event links to non-browser clients; monitored but requires a public RSS/API or rendered-page adapter."
     },
     {
       "name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
