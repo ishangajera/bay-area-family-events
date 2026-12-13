@@ -231,14 +231,14 @@
     },
     {
       "name": "Gujarati Cultural Association of Bay Area (GCA)",
-      "url": "https://gcabayarea.org/",
+      "url": "https://gcabayarea.org/events",
       "region": "Bay Area",
       "adapter": "jsonld",
       "enabled": true,
-      "validation": "pending",
+      "validation": "website_verified",
       "community": "Indian community",
       "locality": "Gujarati",
-      "notes": "GCU identity not yet confirmed; GCA is the candidate source"
+      "notes": "Official GCA events page verified. Lists Navratri Garba, Holi, Diwali, picnics and cultural programs; homepage/events page currently lists the GCA Bay Area Kite Festival 2027. This confirms GCA as a relevant Gujarati community source; whether this is the separate group the user remembers as GCV/GCU remains unconfirmed."
     },
     {
       "name": "India Community Center – Events",
