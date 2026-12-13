@@ -414,6 +414,1006 @@
       "community": "Hindu temple aggregator",
       "locality": "San Jose",
       "notes": "Aggregator/discovery source; verify individual event dates"
+    },
+    {
+      "name": "Fremont Library",
+      "url": "https://aclibrary.org/locations/frm/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Library",
+      "locality": "Fremont",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Newark Library",
+      "url": "https://aclibrary.org/locations/NWK/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Library",
+      "locality": "Newark",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "San Lorenzo Library",
+      "url": "https://aclibrary.org/locations/slz/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Library",
+      "locality": "San Lorenzo",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Castro Valley Library",
+      "url": "https://aclibrary.org/locations/csv/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Library",
+      "locality": "Castro Valley",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Centerville Library",
+      "url": "https://aclibrary.org/locations/ctv/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Library",
+      "locality": "Fremont",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Sonoma County Library Live Calendar",
+      "url": "https://events.sonomalibrary.org/events/month",
+      "region": "North Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Library",
+      "locality": "Sonoma County",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Novato Library",
+      "url": "https://marinlibrary.org/locations/MN/",
+      "region": "North Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Library",
+      "locality": "Novato",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Contra Costa County Library Family Events",
+      "url": "https://ccclib.bibliocommons.com/v2/events?audiences=5d97e5a99761f3450079632f",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Library",
+      "locality": "Contra Costa County",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Filoli Events",
+      "url": "https://filoli.org/whats-on/events/",
+      "region": "Peninsula",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Museum & gardens",
+      "locality": "Woodside",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Chabot Space & Science Center",
+      "url": "https://chabotspace.org/events/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Museum & science",
+      "locality": "Oakland",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Lawrence Hall of Science",
+      "url": "https://lawrencehallofscience.org/visitors/events/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Museum & science",
+      "locality": "Berkeley",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "The Tech Interactive",
+      "url": "https://www.thetech.org/upcomingevents",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Museum & science",
+      "locality": "San Jose",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Gilroy Gardens",
+      "url": "https://www.gilroygardens.org/calendar-hours/",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Attraction",
+      "locality": "Gilroy",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Randall Museum",
+      "url": "https://randallmuseum.org/randall-museum-events/",
+      "region": "San Francisco",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Museum & science",
+      "locality": "San Francisco",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "MOCHA Museum of Children's Art",
+      "url": "https://mocha.org/events/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Museum & arts",
+      "locality": "Oakland",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Children's Creativity Museum",
+      "url": "https://creativity.org/events/",
+      "region": "San Francisco",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Museum & arts",
+      "locality": "San Francisco",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Oakland Museum of California",
+      "url": "https://museumca.org/events/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Museum & arts",
+      "locality": "Oakland",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Fine Arts Museums of San Francisco",
+      "url": "https://www.famsf.org/events",
+      "region": "San Francisco",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Museum & arts",
+      "locality": "San Francisco",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "SFMOMA",
+      "url": "https://www.sfmoma.org/events/",
+      "region": "San Francisco",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Museum & arts",
+      "locality": "San Francisco",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "East Bay Regional Parks",
+      "url": "https://www.ebparks.org/calendar",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Parks & outdoors",
+      "locality": "East Bay",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Midpeninsula Regional Open Space",
+      "url": "https://www.openspace.org/events",
+      "region": "Peninsula",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Parks & outdoors",
+      "locality": "Peninsula",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Santa Clara County Parks",
+      "url": "https://parks.sccgov.org/events",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Parks & outdoors",
+      "locality": "Santa Clara County",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "San Mateo County Parks",
+      "url": "https://www.smcgov.org/parks/events",
+      "region": "Peninsula",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Parks & outdoors",
+      "locality": "San Mateo County",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Marin County Parks",
+      "url": "https://www.parks.marincounty.gov/events",
+      "region": "North Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Parks & outdoors",
+      "locality": "Marin County",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Presidio Public Events",
+      "url": "https://presidio.gov/events",
+      "region": "San Francisco",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Parks & outdoors",
+      "locality": "San Francisco",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "San Francisco Recreation & Parks",
+      "url": "https://sfrecpark.org/Calendar.aspx",
+      "region": "San Francisco",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Parks & outdoors",
+      "locality": "San Francisco",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Berkeley Community Events",
+      "url": "https://berkeleyca.gov/community-recreation/events",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "City events",
+      "locality": "Berkeley",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Fremont City Events",
+      "url": "https://www.fremont.gov/government/departments/parks-recreation/events",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "City events",
+      "locality": "Fremont",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Milpitas Community Events",
+      "url": "https://www.milpitas.gov/our-city/events",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "City events",
+      "locality": "Milpitas",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Union City Community Calendar",
+      "url": "https://www.unioncity.org/Calendar.aspx",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "City events",
+      "locality": "Union City",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Hayward Community Events",
+      "url": "https://www.hayward-ca.gov/discover/events",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "City events",
+      "locality": "Hayward",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Oakland City Events",
+      "url": "https://www.oaklandca.gov/events",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "City events",
+      "locality": "Oakland",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "San Leandro City Calendar",
+      "url": "https://www.sanleandro.org/Calendar.aspx",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "City events",
+      "locality": "San Leandro",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Alameda City Calendar",
+      "url": "https://www.alamedaca.gov/Calendar",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "City events",
+      "locality": "Alameda",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "San Jose Parks & Recreation Events",
+      "url": "https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "City events",
+      "locality": "San Jose",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Bay Area Prabasi",
+      "url": "https://www.prabasi.org/events",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Indian community",
+      "locality": "Bengali",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Kannada Koota of Northern California",
+      "url": "https://kknc.org/",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Indian community",
+      "locality": "Kannada",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Central Valley Gujarati Community Association",
+      "url": "https://cvgca.org/",
+      "region": "Tri-Valley",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Indian community",
+      "locality": "Gujarati",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Bay Area Marathi Mandal",
+      "url": "https://www.bamm.org/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Indian community",
+      "locality": "Marathi",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Bay Area Tamil Manram",
+      "url": "https://www.bayareatamilmanram.org/",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Indian community",
+      "locality": "Tamil",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Jain Center of Northern California",
+      "url": "https://jcnc.org/",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Jain temple",
+      "locality": "Milpitas",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Sri Siddhi Vinayaka Cultural Center",
+      "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/1",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Hindu temple",
+      "locality": "Fremont",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Fremont Hindu Temple",
+      "url": "https://www.fremonttemple.org/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Hindu temple",
+      "locality": "Fremont",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Shiva-Vishnu Temple",
+      "url": "https://www.livermoretemple.org/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Hindu temple",
+      "locality": "Livermore",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Shiva Murugan Temple",
+      "url": "https://www.temple.org/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Hindu temple",
+      "locality": "Concord",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Balaji Matha & Temple",
+      "url": "https://balajitemple.net/",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Hindu temple",
+      "locality": "San Jose",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Shirdi Sai Parivaar",
+      "url": "https://shirdisaiparivaar.org/",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Hindu temple",
+      "locality": "Milpitas",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "The Sikh Center / Gurdwara Sahib",
+      "url": "https://thesikhcenter.com/",
+      "region": "East Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Sikh gurdwara",
+      "locality": "El Sobrante",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+    },
+    {
+      "name": "Chinmaya Mission San Jose",
+      "url": "https://www.chinmayamission.org/centers/sanjose",
+      "region": "South Bay",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "candidate",
+      "community": "Hindu community",
+      "locality": "San Jose",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+    },
+    {
+      "name": "Akhand Kirtani Jatha Bay Area Programs",
+      "url": "https://akj.org/programs-list-view.php",
+      "region": "Bay Area",
+      "adapter": "auto",
+      "enabled": true,
+      "validation": "verified_pending_extraction",
+      "community": "Sikh community",
+      "locality": "Bay Area",
+      "priority": [
+        "families",
+        "children",
+        "kids",
+        "free",
+        "arts",
+        "crafts",
+        "festival"
+      ],
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
     }
   ]
 }
