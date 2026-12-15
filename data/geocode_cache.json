@@ -51,5 +51,15 @@
     "display_name": "Berkeley Unified School District Board Room, 1231, Addison Street, Central Berkeley, Berkeley, Alameda County, California, 94702, United States"
   },
   "1821 coit st, california, usa": null,
-  "1110 stevenson blvd, gujarati, ca": null
+  "1110 stevenson blvd, gujarati, ca": null,
+  "2727 milvia st, berkeley, ca 94703": {
+    "lat": 37.8597201,
+    "lon": -122.2687492,
+    "display_name": "Sports Basement, 2727, Milvia Street, South Berkeley, Berkeley, Alameda County, California, 94703, United States"
+  },
+  "600 oddstad boulevard, pacifica, ca": {
+    "lat": 37.58068,
+    "lon": -122.476224,
+    "display_name": "600, Oddstad Boulevard, Pacifica, San Mateo County, California, 94044, United States"
+  }
 }
