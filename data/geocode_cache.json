@@ -66,5 +66,35 @@
     "lat": 37.5273822,
     "lon": -122.5126166,
     "display_name": "516, Virginia Avenue, Moss Beach, San Mateo County, California, 94038, United States"
+  },
+  "1901 hearst avenue, berkeley, ca": {
+    "lat": 37.8737051,
+    "lon": -122.272828,
+    "display_name": "North Berkeley Senior Center, 1901, Hearst Avenue, North Berkeley, Berkeley, Alameda County, California, 94709, United States"
+  },
+  "2400 stevenson blvd fremont, ca 94538": {
+    "lat": 37.5514469,
+    "lon": -121.9722563,
+    "display_name": "2400, Stevenson Boulevard, Fremont, Alameda County, California, 94538, United States"
+  },
+  "37055 newark blvd, newark, ca": {
+    "lat": 37.5364275,
+    "lon": -122.0300317,
+    "display_name": "37055, Newark Boulevard, Newark, Alameda County, California, 94560, United States"
+  },
+  "3600 norbridge ave castro valley, ca 94546": {
+    "lat": 37.6929694,
+    "lon": -122.0710301,
+    "display_name": "Castro Valley Library, 3600, Norbridge Avenue, Castro Valley, Alameda County, California, 94546, United States"
+  },
+  "3801 nicolet ave fremont, ca 94536": {
+    "lat": 37.567793,
+    "lon": -122.021429,
+    "display_name": "3801, Nicolet Avenue, Centerville District, Fremont, Alameda County, California, 94536, United States"
+  },
+  "1720 novato blvd novato, ca 94947": {
+    "lat": 38.1067441,
+    "lon": -122.5799249,
+    "display_name": "1720, Novato Boulevard, Novato, Marin County, California, 94947, United States"
   }
 }
