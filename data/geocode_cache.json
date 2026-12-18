@@ -61,5 +61,10 @@
     "lat": 37.58068,
     "lon": -122.476224,
     "display_name": "600, Oddstad Boulevard, Pacifica, San Mateo County, California, 94044, United States"
+  },
+  "516 virginia ave, moss beach, ca": {
+    "lat": 37.5273822,
+    "lon": -122.5126166,
+    "display_name": "516, Virginia Avenue, Moss Beach, San Mateo County, California, 94038, United States"
   }
 }
