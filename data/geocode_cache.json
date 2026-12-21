@@ -96,5 +96,10 @@
     "lat": 38.1067441,
     "lon": -122.5799249,
     "display_name": "1720, Novato Boulevard, Novato, Marin County, California, 94947, United States"
+  },
+  "1301 shattuck ave, berkeley, ca 94709": {
+    "lat": 37.8838347,
+    "lon": -122.2691124,
+    "display_name": "Live Oak Recreation Center, 1301, Shattuck Avenue, Gourmet Ghetto, Berkeley, Alameda County, California, 94709, United States"
   }
 }
