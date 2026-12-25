@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:01:47.513456+00:00",
+  "generated_at": "2026-12-25T13:48:44.225915+00:00",
   "events": [
     {
       "id": "60ccf9be86aec1",
@@ -107,27 +107,6 @@
       "registration_url": null
     },
     {
-      "id": "aba24baf0bb8ec",
-      "title": "Community Youth Art Show",
-      "description": "Community Youth Art Show In Progress All day , Thursday, December 24 on December 24, 2026 View all dates View all dates for: Community Youth Art Show Corte Madera Event location: Corte Madera Corte Madera Library is excited to host a Youth Art Show this winter! Works from young artists throughout our community will be on display in the community room December 12 - January 7. Artists ages 5-18 are invited to submit their… Exhibits Find more events in: Exhibits Kids (5-9 yrs) Find more events in: Kids (5-9 yrs) Teens (12-18 yrs) Find more events in: Teens (12-18 yrs) Tweens (9-12 yrs) Find more events in: Tweens (9-12 yrs) English Find more events in: English",
-      "start": "2026-12-24T00:00:00",
-      "end": null,
-      "time_known": false,
-      "venue": "",
-      "city": "",
-      "region": "North Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "Marin County Free Library Events",
-      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff8fa",
-      "registration_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff8fa"
-    },
-    {
       "id": "cbcdcb86bc483a",
       "title": "On-Site Accessibility",
       "description": "PLAN YOUR VISIT Winter Weeks (December 19–January 3): Open daily, 10:00 a.m.–5:00 p.m. Closed December 24–25 and January 4–8. ‘ammatka Cafe is open 11:00 a.m.–3:00 p.m. View Additional Hours > Buy Tickets Hours + Admission Today’s Activities Parking + Directions On-Site Accessibility",
@@ -147,316 +126,6 @@
       "source_name": "Lawrence Hall of Science",
       "source_url": "https://lawrencehallofscience.org/visitors/on-site-accessibility/",
       "registration_url": "https://lawrencehallofscience.org/visitors/on-site-accessibility/"
-    },
-    {
-      "id": "b8540e3bedc5fa",
-      "title": "Gilroy Library Closes at 5pm for Christmas Eve",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/v2/locations\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24</strong> for Christmas Eve. <a href=\"https://sccl.bibliocommons.com/v2/locations\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "Gilroy Library, W. Sixth Street",
-      "city": "Gilroy",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fc002d06078d3600746feb",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fc002d06078d3600746feb"
-    },
-    {
-      "id": "069af4113dfc33",
-      "title": "Cupertino Library Closes at 5pm for Christmas Eve",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/v2/locations\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24</strong> for Christmas Eve. <a href=\"https://sccl.bibliocommons.com/v2/locations\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "Cupertino Library, Torre Avenue",
-      "city": "Cupertino",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fbbdcf06078d360074626e",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fbbdcf06078d360074626e"
-    },
-    {
-      "id": "09e50414935ceb",
-      "title": "Los Altos Library Closes at 5pm for Christmas Eve",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/v2/locations\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24</strong> for Christmas Eve. <a href=\"https://sccl.bibliocommons.com/v2/locations\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "Los Altos Library, S. San Antonio Road",
-      "city": "Los Altos",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fc04f0831f063d005395b9",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fc04f0831f063d005395b9"
-    },
-    {
-      "id": "0700743bc9cf79",
-      "title": "Milpitas Library Closes at 5pm for Christmas",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/locations/\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24 </strong>for Christmas Eve. <a href=\"https://sccl.bibliocommons.com/locations/list/\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "Milpitas Library, North Main Street",
-      "city": "Milpitas",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fc02290562322f002cf8d3",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fc02290562322f002cf8d3"
-    },
-    {
-      "id": "6134e397ea2e6d",
-      "title": "Morgan Hill Library Closes at 5pm for Christmas",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/locations/\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24</strong> for Christmas. <a href=\"https://sccl.bibliocommons.com/locations/list/\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "Morgan Hill Library, West Main Ave.",
-      "city": "Morgan Hill",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fc0826fbf38a2800206d6b",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fc0826fbf38a2800206d6b"
-    },
-    {
-      "id": "c6a555fa51d647",
-      "title": "All Libraries Close at 5pm for Christmas Eve",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/v2/locations\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24</strong> for Christmas Eve. <a href=\"https://sccl.bibliocommons.com/v2/locations\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "",
-      "city": "",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fbc717831f063d00538865",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fbc717831f063d00538865"
-    },
-    {
-      "id": "3b5c418f382c2d",
-      "title": "Saratoga Library Closes at 5pm for Christmas",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/locations/\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24 </strong>for Christmas Eve.. <a href=\"https://sccl.bibliocommons.com/locations/list/\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "Saratoga Library, Saratoga Avenue",
-      "city": "Saratoga",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fc0c9a886bb73600b77d7b",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fc0c9a886bb73600b77d7b"
-    },
-    {
-      "id": "979365a173315a",
-      "title": "Campbell Library Closes at 5pm for Christmas",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/locations/\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24</strong> for Christmas Eve. <a href=\"https://sccl.bibliocommons.com/locations/list/\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "Campbell Library, Harrison Ave.",
-      "city": "Campbell",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fbba8506078d360074607b",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fbba8506078d360074607b"
-    },
-    {
-      "id": "f80c3903e33691",
-      "title": "Bookmobile Service Closes 5pm for Christmas Eve",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/locations/\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24</strong> for Christmas Eve. <a href=\"https://sccl.bibliocommons.com/locations/list/\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "Bookmobile",
-      "city": "",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fbb68b61706d28001f5dc8",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fbb68b61706d28001f5dc8"
-    },
-    {
-      "id": "f5d12a633c5660",
-      "title": "Woodland Branch Library Closes at 5pm for Christmas Eve",
-      "description": "<p><a href=\"https://sccl.bibliocommons.com/v2/locations\">All SCCLD locations</a> will <strong>CLOSE at 5:00PM Thursday, December 24</strong> for Christmas Eve. <a href=\"https://sccl.bibliocommons.com/v2/locations\">See regular library hours</a>.</p> <p><a href=\"https://sccld.org/online-library/\">The Online Library is available 24/7</a>, including holidays and closures. Visit our website for eBooks, downloads, streaming, and more!<br></p>",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-24T00:00:00-08:00",
-      "venue": "Woodland Branch Library, Grant Road",
-      "city": "Los Altos",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/68fc11d1831f063d005398b8",
-      "registration_url": "https://sccl.bibliocommons.com/events/68fc11d1831f063d005398b8"
-    },
-    {
-      "id": "1a588f6eef1605",
-      "title": "Library Closed",
-      "description": "Library Closed Date: Thursday, December 24, 2026 Time: All Day Event Room: Main Branch Audience: Children Categories: All Ages",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": null,
-      "venue": "Main Branch Audience: Children Categories: All Ages",
-      "city": "",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Sunnyvale Public Library Events",
-      "source_url": "https://sunnyvale.libcal.com/event/15889215",
-      "registration_url": "https://sunnyvale.libcal.com/event/15889215"
-    },
-    {
-      "id": "8ad19795925cd7",
-      "title": "Cycle Track Open All Day",
-      "description": "Cycle Track Open All Day December 24, 2026, 5:00 AM Cycle Track Open All Day 2026-12-24T05:00:00 Event Location San Francisco CA 94612 More Details",
-      "start": "2026-12-24T05:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "San Francisco",
-      "region": "San Francisco",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Parks & outdoors",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10794&month=12&year=2026&day=24&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10794&month=12&year=2026&day=24&calType=0"
-    },
-    {
-      "id": "3130669d4ee00a",
-      "title": "(510) 284-0675",
-      "description": "Today's Hours Today: Christmas Eve Closed until 10:00am Saturday Regular Hours Monday 12:00PM - 8:00PM Tuesday 12:00PM - 8:00PM Wednesday 10:00AM - 6:00PM Thursday 10:00AM - 6:00PM Friday Closed Saturday 10:00AM - 5:00PM Sunday 1:00PM - 5:00PM Upcoming Holidays and Closures Christmas Eve Thursday, December 24, 2026 Closes early: 5:00pm Christmas Day Holiday Friday, December 25, 2026 Closed All Day 37055 Newark Blvd. Newark, CA 94560 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 284-0675 Email: newarklibrary@aclibrary.org Library Manager: Joe Stoner Newark Library League",
-      "start": "2026-12-24T17:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "37055 Newark Blvd, Newark, CA",
-      "city": "Newark",
-      "region": "East Bay",
-      "lat": 37.5364275,
-      "lon": -122.0300317,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "Newark Library",
-      "source_url": "tel:(510)%20284-0675",
-      "registration_url": "tel:(510)%20284-0675",
-      "address": "37055 Newark Blvd, Newark, CA",
-      "geocode_precision": "street address"
-    },
-    {
-      "id": "28b51d8c2693f0",
-      "title": "(510) 795-2629",
-      "description": "Today's Hours Today: Christmas Eve Closed until 10:00am Saturday Regular Hours Monday Closed Tuesday 10:00AM - 5:00PM Wednesday 1:00PM - 8:00PM Thursday 11:00AM - 6:00PM Friday Closed Saturday 10:00AM - 5:00PM Sunday Closed Upcoming Holidays and Closures Christmas Eve Thursday, December 24, 2026 Closes early: 5:00pm Christmas Day Holiday Friday, December 25, 2026 Closed All Day 3801 Nicolet Ave Fremont, CA 94536 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 795-2629 Email: fremontneighborhood@aclibrary.org Library Manager: Elizabeth Gamell About the Library",
-      "start": "2026-12-24T17:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "3801 Nicolet Ave Fremont, CA 94536",
-      "city": "Fremont",
-      "region": "East Bay",
-      "lat": 37.567793,
-      "lon": -122.021429,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "Centerville Library",
-      "source_url": "tel:(510)%20795-2629",
-      "registration_url": "tel:(510)%20795-2629",
-      "address": "3801 Nicolet Ave Fremont, CA 94536",
-      "geocode_precision": "street address"
-    },
-    {
-      "id": "af6c8b43defa3c",
-      "title": "(415) 473-2050",
-      "description": "Today's Hours Today: Christmas Eve Closed until 10:00am Saturday Regular Hours Monday 9:00AM - 8:00PM Tuesday 9:00AM - 8:00PM Wednesday 9:00AM - 8:00PM Thursday 9:00AM - 8:00PM Friday 12:00PM - 5:00PM Saturday 10:00AM - 5:00PM Sunday Closed Upcoming Holidays and Closures Christmas Eve Thursday, December 24, 2026 Closes early: 5:00pm Christmas Day Friday, December 25, 2026 Closed All Day 1720 Novato Blvd Novato, CA 94947 Get Directions , opens a new window Phone: (415) 473-2050 About Novato Library",
-      "start": "2026-12-24T17:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "1720 Novato Blvd Novato, CA 94947",
-      "city": "Novato",
-      "region": "North Bay",
-      "lat": 38.1067441,
-      "lon": -122.5799249,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "Novato Library",
-      "source_url": "tel:(415)%20473-2050",
-      "registration_url": "tel:(415)%20473-2050",
-      "address": "1720 Novato Blvd Novato, CA 94947",
-      "geocode_precision": "street address"
     },
     {
       "id": "17ee6bd6e694c3",
@@ -761,7 +430,7 @@
       "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2557/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html"
     },
     {
-      "id": "7627236f73493b",
+      "id": "e776b4e22cbaab",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 25, 2026, 5:00 AM Cycle Track Open All Day 2026-12-25T05:00:00 Event Location San Francisco CA 94612 More Details",
       "start": "2026-12-25T05:00:00-08:00",
@@ -778,8 +447,8 @@
       "price": "",
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10795&month=12&year=2026&day=24&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10795&month=12&year=2026&day=24&calType=0"
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10795&month=12&year=2026&day=25&calType=0",
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10795&month=12&year=2026&day=25&calType=0"
     },
     {
       "id": "6e3d51ae474c86",
@@ -826,7 +495,7 @@
     {
       "id": "a210083913be09",
       "title": "(510) 745-1400",
-      "description": "Today's Hours Today: Christmas Eve Closed until 10:00am Saturday Regular Hours Monday 12:00PM - 8:00PM Tuesday 12:00PM - 8:00PM Wednesday 11:00AM - 6:00PM Thursday 11:00AM - 6:00PM Friday 10:00AM - 5:00PM Saturday 10:00AM - 5:00PM Sunday 1:00PM - 5:00PM Upcoming Holidays and Closures Christmas Eve Thursday, December 24, 2026 Closes early: 5:00pm Christmas Day Holiday Friday, December 25, 2026 Closed All Day 2400 Stevenson Blvd Fremont, CA 94538 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 745-1400 Email: fremont@aclibrary.org Library Manager: Becky Machetta Reserve a Display Space Memory Lab Group Visits Solarium Friends of the Library",
+      "description": "Today's Hours Today: Christmas Day Holiday Closed until 10:00am tomorrow Regular Hours Monday 12:00PM - 8:00PM Tuesday 12:00PM - 8:00PM Wednesday 11:00AM - 6:00PM Thursday 11:00AM - 6:00PM Friday 10:00AM - 5:00PM Saturday 10:00AM - 5:00PM Sunday 1:00PM - 5:00PM Upcoming Holidays and Closures Christmas Day Holiday Friday, December 25, 2026 Closed All Day New Year's Eve Thursday, December 31, 2026 Closes early: 5:00pm 2400 Stevenson Blvd Fremont, CA 94538 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 745-1400 Email: fremont@aclibrary.org Library Manager: Becky Machetta Reserve a Display Space Memory Lab Group Visits Solarium Friends of the Library",
       "start": "2026-12-25T17:00:00-08:00",
       "end": null,
       "time_known": true,
@@ -847,9 +516,32 @@
       "geocode_precision": "street address"
     },
     {
+      "id": "cc8a24d130227c",
+      "title": "(510) 284-0675",
+      "description": "Today's Hours Today: Christmas Day Holiday Closed until 10:00am tomorrow Regular Hours Monday 12:00PM - 8:00PM Tuesday 12:00PM - 8:00PM Wednesday 10:00AM - 6:00PM Thursday 10:00AM - 6:00PM Friday Closed Saturday 10:00AM - 5:00PM Sunday 1:00PM - 5:00PM Upcoming Holidays and Closures Christmas Day Holiday Friday, December 25, 2026 Closed All Day New Year's Eve Thursday, December 31, 2026 Closes early: 5:00pm 37055 Newark Blvd. Newark, CA 94560 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 284-0675 Email: newarklibrary@aclibrary.org Library Manager: Joe Stoner Newark Library League",
+      "start": "2026-12-25T17:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "37055 Newark Blvd, Newark, CA",
+      "city": "Newark",
+      "region": "East Bay",
+      "lat": 37.5364275,
+      "lon": -122.0300317,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "Newark Library",
+      "source_url": "tel:(510)%20284-0675",
+      "registration_url": "tel:(510)%20284-0675",
+      "address": "37055 Newark Blvd, Newark, CA",
+      "geocode_precision": "street address"
+    },
+    {
       "id": "2534ca323992d1",
       "title": "(510) 284-0640",
-      "description": "Today's Hours Today: Christmas Eve Closed until 10:00am Saturday Regular Hours Monday 12:00PM - 8:00PM Tuesday 12:00PM - 8:00PM Wednesday 10:00AM - 6:00PM Thursday 10:00AM - 6:00PM Friday Closed Saturday 10:00AM - 5:00PM Sunday 1:00PM - 5:00PM Upcoming Holidays and Closures Christmas Eve Thursday, December 24, 2026 Closes early: 5:00pm Christmas Day Holiday Friday, December 25, 2026 Closed All Day 395 Paseo Grande San Lorenzo, CA 94580 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 284-0640 Email: sanlorenzo@aclibrary.org Library Manager: Rachel Sher",
+      "description": "Today's Hours Today: Christmas Day Holiday Closed until 10:00am tomorrow Regular Hours Monday 12:00PM - 8:00PM Tuesday 12:00PM - 8:00PM Wednesday 10:00AM - 6:00PM Thursday 10:00AM - 6:00PM Friday Closed Saturday 10:00AM - 5:00PM Sunday 1:00PM - 5:00PM Upcoming Holidays and Closures Christmas Day Holiday Friday, December 25, 2026 Closed All Day New Year's Eve Thursday, December 31, 2026 Closes early: 5:00pm 395 Paseo Grande San Lorenzo, CA 94580 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 284-0640 Email: sanlorenzo@aclibrary.org Library Manager: Rachel Sher",
       "start": "2026-12-25T17:00:00-08:00",
       "end": null,
       "time_known": true,
@@ -868,26 +560,49 @@
       "registration_url": "tel:(510)%20284-0640"
     },
     {
-      "id": "91e1b01e242331",
-      "title": "(510) 667-7900",
-      "description": "Today's Hours Today: Christmas Eve Closed until 10:00am Saturday Regular Hours Monday 12:00PM - 8:00PM Tuesday 12:00PM - 8:00PM Wednesday 10:00AM - 6:00PM Thursday 10:00AM - 6:00PM Friday Closed Saturday 10:00AM - 5:00PM Sunday 1:00PM - 5:00PM Upcoming Holidays and Closures Christmas Eve Thursday, December 24, 2026 Closes early: 5:00pm Christmas Day Holiday Friday, December 25, 2026 Closed All Day 3600 Norbridge Ave Castro Valley, CA 94546 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 667-7900 Email: castrovalley@aclibrary.org Library Manager: Dawn Balestreri About the Library About Castro Valley Reads Seed Sharing Library Friends of the Library - Bookstore",
+      "id": "eeffa6ccecfe6d",
+      "title": "(510) 795-2629",
+      "description": "Today's Hours Today: Christmas Day Holiday Closed until 10:00am tomorrow Regular Hours Monday Closed Tuesday 10:00AM - 5:00PM Wednesday 1:00PM - 8:00PM Thursday 11:00AM - 6:00PM Friday Closed Saturday 10:00AM - 5:00PM Sunday Closed Upcoming Holidays and Closures Christmas Day Holiday Friday, December 25, 2026 Closed All Day New Year's Eve Thursday, December 31, 2026 Closes early: 5:00pm 3801 Nicolet Ave Fremont, CA 94536 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 795-2629 Email: fremontneighborhood@aclibrary.org Library Manager: Elizabeth Gamell About the Library",
       "start": "2026-12-25T17:00:00-08:00",
       "end": null,
       "time_known": true,
-      "venue": "3600 Norbridge Ave Castro Valley, CA 94546",
-      "city": "Castro Valley",
+      "venue": "3801 Nicolet Ave Fremont, CA 94536",
+      "city": "Fremont",
       "region": "East Bay",
-      "lat": 37.6929694,
-      "lon": -122.0710301,
+      "lat": 37.567793,
+      "lon": -122.021429,
       "category": "Other",
       "min_age": null,
       "max_age": null,
       "price": "",
       "community": "Library",
-      "source_name": "Castro Valley Library",
-      "source_url": "tel:(510)%20667-7900",
-      "registration_url": "tel:(510)%20667-7900",
-      "address": "3600 Norbridge Ave Castro Valley, CA 94546",
+      "source_name": "Centerville Library",
+      "source_url": "tel:(510)%20795-2629",
+      "registration_url": "tel:(510)%20795-2629",
+      "address": "3801 Nicolet Ave Fremont, CA 94536",
+      "geocode_precision": "street address"
+    },
+    {
+      "id": "f418b87517f699",
+      "title": "(415) 473-2050",
+      "description": "Today's Hours Today: Christmas Day Closed until 10:00am tomorrow Regular Hours Monday 9:00AM - 8:00PM Tuesday 9:00AM - 8:00PM Wednesday 9:00AM - 8:00PM Thursday 9:00AM - 8:00PM Friday 12:00PM - 5:00PM Saturday 10:00AM - 5:00PM Sunday Closed Upcoming Holidays and Closures Christmas Day Friday, December 25, 2026 Closed All Day New Year's Eve Thursday, December 31, 2026 Closes early: 5:00pm 1720 Novato Blvd Novato, CA 94947 Get Directions , opens a new window Phone: (415) 473-2050 About Novato Library",
+      "start": "2026-12-25T17:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "1720 Novato Blvd Novato, CA 94947",
+      "city": "Novato",
+      "region": "North Bay",
+      "lat": 38.1067441,
+      "lon": -122.5799249,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "Novato Library",
+      "source_url": "tel:(415)%20473-2050",
+      "registration_url": "tel:(415)%20473-2050",
+      "address": "1720 Novato Blvd Novato, CA 94947",
       "geocode_precision": "street address"
     },
     {
@@ -1038,48 +753,6 @@
       "registration_url": "https://sfpl.org/quickview/162218"
     },
     {
-      "id": "4db9fd8092ea0d",
-      "title": "Storytime: For Families",
-      "description": "Saturday, 12/26/2026, 10:30 - 11:00 Storytime: For Families",
-      "start": "2026-12-26T00:00:00",
-      "end": null,
-      "time_known": false,
-      "venue": "",
-      "city": "",
-      "region": "San Francisco",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2026/12/26/storytime-families-4",
-      "registration_url": "https://sfpl.org/events/2026/12/26/storytime-families-4"
-    },
-    {
-      "id": "012dd8e42a62d2",
-      "title": "Quick View",
-      "description": "Saturday, 12/26/2026, 10:30 - 11:00 Storytime: For Families Babies, Toddlers or Preschoolers Storytime for Families Quick View Excelsior",
-      "start": "2026-12-26T00:00:00",
-      "end": null,
-      "time_known": false,
-      "venue": "",
-      "city": "",
-      "region": "San Francisco",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/154758",
-      "registration_url": "https://sfpl.org/quickview/154758"
-    },
-    {
       "id": "1f673228bb5f1e",
       "title": "Storytime: For Families",
       "description": "Saturday, 12/26/2026, 10:30 - 11:00 Storytime: For Families",
@@ -1162,6 +835,48 @@
       "source_name": "San Francisco Public Library Events",
       "source_url": "https://sfpl.org/quickview/119020",
       "registration_url": "https://sfpl.org/quickview/119020"
+    },
+    {
+      "id": "4db9fd8092ea0d",
+      "title": "Storytime: For Families",
+      "description": "Saturday, 12/26/2026, 10:30 - 11:00 Storytime: For Families",
+      "start": "2026-12-26T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/26/storytime-families-4",
+      "registration_url": "https://sfpl.org/events/2026/12/26/storytime-families-4"
+    },
+    {
+      "id": "012dd8e42a62d2",
+      "title": "Quick View",
+      "description": "Saturday, 12/26/2026, 10:30 - 11:00 Storytime: For Families Babies, Toddlers or Preschoolers Storytime for Families Quick View Excelsior",
+      "start": "2026-12-26T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/154758",
+      "registration_url": "https://sfpl.org/quickview/154758"
     },
     {
       "id": "ecb686fd70749d",
@@ -1416,48 +1131,6 @@
       "registration_url": "https://sfpl.org/quickview/131559"
     },
     {
-      "id": "a9b351676717ad",
-      "title": "Storytime: For Families",
-      "description": "Saturday, 12/26/2026, 11:30 - 12:00 Storytime: For Families",
-      "start": "2026-12-26T00:00:00",
-      "end": null,
-      "time_known": false,
-      "venue": "",
-      "city": "",
-      "region": "San Francisco",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2026/12/26/storytime-families-2",
-      "registration_url": "https://sfpl.org/events/2026/12/26/storytime-families-2"
-    },
-    {
-      "id": "7f3228a6f65078",
-      "title": "Quick View",
-      "description": "Saturday, 12/26/2026, 11:30 - 12:00 Storytime: For Families Families Babies, Toddlers or Preschoolers Storytime for Families Quick View Main",
-      "start": "2026-12-26T00:00:00",
-      "end": null,
-      "time_known": false,
-      "venue": "",
-      "city": "",
-      "region": "San Francisco",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/151559",
-      "registration_url": "https://sfpl.org/quickview/151559"
-    },
-    {
       "id": "b0f64818207d15",
       "title": "Storytime: For Families",
       "description": "Saturday, 12/26/2026, 11:30 - 12:00 Storytime: For Families",
@@ -1498,6 +1171,48 @@
       "source_name": "San Francisco Public Library Events",
       "source_url": "https://sfpl.org/quickview/174916",
       "registration_url": "https://sfpl.org/quickview/174916"
+    },
+    {
+      "id": "a9b351676717ad",
+      "title": "Storytime: For Families",
+      "description": "Saturday, 12/26/2026, 11:30 - 12:00 Storytime: For Families",
+      "start": "2026-12-26T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/26/storytime-families-2",
+      "registration_url": "https://sfpl.org/events/2026/12/26/storytime-families-2"
+    },
+    {
+      "id": "7f3228a6f65078",
+      "title": "Quick View",
+      "description": "Saturday, 12/26/2026, 11:30 - 12:00 Storytime: For Families Families Babies, Toddlers or Preschoolers Storytime for Families Quick View Main",
+      "start": "2026-12-26T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/151559",
+      "registration_url": "https://sfpl.org/quickview/151559"
     },
     {
       "id": "0b24bd4a1c86ed",
@@ -1796,7 +1511,7 @@
     {
       "id": "c8be592b8a5a41",
       "title": "Today's panchangam for San Jose",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified",
       "start": "2026-12-26T00:00:00",
       "end": null,
       "time_known": false,
@@ -1853,6 +1568,26 @@
       "source_name": "San José Public Library Events",
       "source_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa2d",
       "registration_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa2d"
+    },
+    {
+      "id": "d9d1067702fc4b",
+      "title": "Library Closed",
+      "description": "Library Closed Date: Saturday, December 26, 2026 Time: All Day Event Room: Main Branch Audience: Children Categories: All Ages",
+      "start": "2026-12-26T00:00:00-08:00",
+      "end": null,
+      "venue": "Main Branch Audience: Children Categories: All Ages",
+      "city": "",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Sunnyvale Public Library Events",
+      "source_url": "https://sunnyvale.libcal.com/event/17868980",
+      "registration_url": "https://sunnyvale.libcal.com/event/17868980"
     },
     {
       "id": "57efe493651514",
@@ -1917,7 +1652,7 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDUyOQ=="
     },
     {
-      "id": "ca37e5c85c90c6",
+      "id": "bdf183a9383543",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 26, 2026, 5:00 AM Cycle Track Open All Day 2026-12-26T05:00:00 Event Location San Francisco CA 94612 More Details",
       "start": "2026-12-26T05:00:00-08:00",
@@ -1934,8 +1669,8 @@
       "price": "",
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10796&month=12&year=2026&day=24&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10796&month=12&year=2026&day=24&calType=0"
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10796&month=12&year=2026&day=25&calType=0",
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10796&month=12&year=2026&day=25&calType=0"
     },
     {
       "id": "3cb2b07253b002",
@@ -2259,6 +1994,26 @@
       "source_name": "San José Public Library Events",
       "source_url": "https://sjpl.bibliocommons.com/events/6920f1ccd6833e76917eb704",
       "registration_url": "https://sjpl.bibliocommons.com/events/6920f1ccd6833e76917eb704"
+    },
+    {
+      "id": "2e322357ce4ed3",
+      "title": "Family Storytime",
+      "description": "<p>Join us for fun stories, fingerplays, action rhymes and songs! Please park strollers in the Children's room.</p><p>For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility</p> <p>7+days prior to the event. If you need assistance with the form, speak with a staff member at your</p> <p>local library, call (408) 540-3945, or email us at <a title=\"mailto:ask@sccl.org\" id=\"LPlnkOWAfee08056-2129-04af-fee9-044583a978a2\" href=\"mailto:ask@sccl.org\" data-linkindex=\"0\">ask@sccl.org</a>.</p>",
+      "start": "2026-12-26T11:00:00-08:00",
+      "end": "2026-12-26T11:30:00-08:00",
+      "venue": "Saratoga Library, Saratoga Avenue",
+      "city": "Saratoga",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/677d78bede0d01f3611a7be4",
+      "registration_url": "https://sccl.bibliocommons.com/events/677d78bede0d01f3611a7be4"
     },
     {
       "id": "b0f1f67aa21bb5",
@@ -2798,7 +2553,7 @@
     {
       "id": "559defd8caae37",
       "title": "Sankashti Chaturthi",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Sankashti Chaturthi Select a date below at 06:30 PM This auspicious day, observed on the fourth day after the full moon, is dedicated to Lord Ganesha, remover of obstacles. Devotees perform abhishekam, prayers, and fasting, seeking relief from diffi",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Sankashti Chaturthi | Sri Sharadamba Temple (SEVA) Sankashti Chaturthi Select a date below at 06:30 PM This auspicious day, observed on the fourth day after the full moon, is dedicated to Lord Ganesha, remover of obstacles. Devotees perform abhishek",
       "start": "2026-12-26T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -2820,7 +2575,7 @@
     {
       "id": "74ad1ed1843dd0",
       "title": "Pushpa Seva",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Dec 26, 2026 Sat, Jan 2, 2027 Sat, Jan 9, 2027 Sat, Jan 16, 2027 Sat, Jan 23, 2027 Sat, Jan 30, 2027",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva | Sri Sharadamba Temple (SEVA) Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Dec 26, 2026 Sat, Jan 2, 2027 Sat, Jan 9, 2027 Sat, Jan 1",
       "start": "2026-12-26T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -2842,7 +2597,7 @@
     {
       "id": "117d5e5ba1968f",
       "title": "Sankashta Chaturthi Ganesha Abhishekam",
-      "description": "Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified",
+      "description": "Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified",
       "start": "2026-12-26T19:00:00-08:00",
       "end": null,
       "time_known": true,
@@ -3091,7 +2846,7 @@
       "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2559/-/ganesha,-shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html"
     },
     {
-      "id": "9b7e47c11686d4",
+      "id": "60f21d43d878ee",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 27, 2026, 5:00 AM Cycle Track Open All Day 2026-12-27T05:00:00 Event Location San Francisco CA 94612 More Details",
       "start": "2026-12-27T05:00:00-08:00",
@@ -3108,8 +2863,8 @@
       "price": "",
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10797&month=12&year=2026&day=24&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10797&month=12&year=2026&day=24&calType=0"
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10797&month=12&year=2026&day=25&calType=0",
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10797&month=12&year=2026&day=25&calType=0"
     },
     {
       "id": "15d0eb11348aec",
@@ -3256,6 +3011,26 @@
       "registration_url": "https://aclibrary.bibliocommons.com/events/6a6bb1a53f18b57d52320cac"
     },
     {
+      "id": "6bfaf75dd5a9fc",
+      "title": "Cinema Sunday: Home Alone",
+      "description": "<p>Join us for <em><a href=\"https://sccl.bibliocommons.com/v2/record/S118C87449\">Home Alone</a></em>, the holiday classic about eight-year-old Kevin McCallister, who is accidentally left behind when his family flies to Paris for Christmas. Enjoy watching Kevin use elaborate booby traps to defend his home from two bumbling burglars before reuniting with his family.</p> <figure><img src=\"https://sccl.bibliocommons.com/events/uploads/images/full/18ea9ccfd36f9a54e09ca3fd610f81f3/images.jpg\" data-image=\"6b04b62af018c300334517a5\" width=\"110.59345794392524\" height=\"147\" style=\"width: 110.593px; height: 147px;\"></figure> <p>The film carries a <strong>PG rating. </strong> </p> <p><strong>No Registration is </strong>required. <br> </p> <p>This is our last Cinema Sunday! Free snacks will be provided while supplies last. We hope you’ll join us for an afternoon of great films and community! <br> <br>",
+      "start": "2026-12-27T14:00:00-08:00",
+      "end": "2026-12-27T16:00:00-08:00",
+      "venue": "Campbell Library, Harrison Ave.",
+      "city": "Campbell",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b0644fe3e2a5f0050f1a4f0",
+      "registration_url": "https://sccl.bibliocommons.com/events/6b0644fe3e2a5f0050f1a4f0"
+    },
+    {
       "id": "206da9e5cdfe11",
       "title": "Community Youth Art Show",
       "description": "Community Youth Art Show All day , Monday, December 28 on December 28, 2026 View all dates View all dates for: Community Youth Art Show Corte Madera Event location: Corte Madera Corte Madera Library is excited to host a Youth Art Show this winter! Works from young artists throughout our community will be on display in the community room December 12 - January 7. Artists ages 5-18 are invited to submit their… Exhibits Find more events in: Exhibits Kids (5-9 yrs) Find more events in: Kids (5-9 yrs) Teens (12-18 yrs) Find more events in: Teens (12-18 yrs) Tweens (9-12 yrs) Find more events in: Tweens (9-12 yrs) English Find more events in: English",
@@ -3319,7 +3094,7 @@
       "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2560/-/krishna-sashti.html"
     },
     {
-      "id": "fc238eef40c7ed",
+      "id": "cfa49f7f08e4e7",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 28, 2026, 5:00 AM Cycle Track Open All Day 2026-12-28T05:00:00 Event Location San Francisco CA 94612 More Details",
       "start": "2026-12-28T05:00:00-08:00",
@@ -3336,8 +3111,8 @@
       "price": "",
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10798&month=12&year=2026&day=24&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10798&month=12&year=2026&day=24&calType=0"
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10798&month=12&year=2026&day=25&calType=0",
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10798&month=12&year=2026&day=25&calType=0"
     },
     {
       "id": "e1e86fbfdf4b6b",
@@ -3565,6 +3340,26 @@
       "registration_url": "https://aclibrary.org/locations/CSV"
     },
     {
+      "id": "b7ea2f5d4c13ed",
+      "title": "Voyagers Book Club for Grades 3 & 4",
+      "description": "<p>Calling all 3rd and 4th graders! Please join us for Voyagers Book Club. This month our book selection is, <em>Blue Stars Vice Principal Problem </em>By Kekla Magoon and Cynthia<em></em> Leitich Smith. A craft and snacks will be provided. Please sign up in person beginning Tuesday, December 1st at the Cupertino Library Children's Reference Desk. A copy of the book will be provided. Please read the book and bring the book with you on the day of book club. </p><p>Generously sponsored by the Friends of Cupertino Library.</p><p>For accessibility accommodations (ex. ASL), please fill out the online form at <a href=\"https://sccld.org/accessibility/\" target=\"_blank\" rel=\"noopener noreferrer\" data-auth=\"NotApplicable\" id=\"OWA5e41f473-2c03-8a9a-5ea1-2cc34f0e05c7\" data-linkindex=\"0\" title=\"https://sccld.org/accessibility/\">sccld.org/accessibility</a> 7+ days prior to the event. If you need assis",
+      "start": "2026-12-28T14:00:00-08:00",
+      "end": "2026-12-28T15:00:00-08:00",
+      "venue": "Cupertino Library, Torre Avenue",
+      "city": "Cupertino",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6afe83a38b254c003ada6a08",
+      "registration_url": "https://sccl.bibliocommons.com/events/6afe83a38b254c003ada6a08"
+    },
+    {
       "id": "138110859acbea",
       "title": "Mending Mondays",
       "description": "Mending Mondays Monday, December 28 on December 28, 2026 , 2:00pm – 4:00pm 2:00pm to 4:00pm View all dates View all dates for: Mending Mondays Bolinas Event location: Bolinas Do you have clothing items that need repair? Want company while you mend? Or have other handicrafts in mind? Bring your projects to the Bolinas Library and join our Monday's Mending Circle. We meet most Mondays from 2-4 pm, at the… Community and Social Events Find more events in: Community and Social Events Crafts and Making Find more events in: Crafts and Making Adults Find more events in: Adults Teens (12-18 yrs) Find more events in: Teens (12-18 yrs) English Find more events in: English",
@@ -3584,6 +3379,26 @@
       "source_name": "Marin County Free Library Events",
       "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b04ce5af018c30033451b7c",
       "registration_url": "https://marinlibrary.bibliocommons.com/v2/events/6b04ce5af018c30033451b7c"
+    },
+    {
+      "id": "6b71ffa236a28f",
+      "title": "After School Meals",
+      "description": "<p>San Pablo Library has free, healthy meals for students after school Monday to Friday from 3:00 to 5:00 p.m. Meals are provided by the WCCUSD Food Services.<br></p> <p>Must be 18 and under, no registration required.<br></p>",
+      "start": "2026-12-28T15:00:00-08:00",
+      "end": "2026-12-28T17:00:00-08:00",
+      "venue": "San Pablo, San Pablo Avenue",
+      "city": "San Pablo",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6a67d4c59943bdf31ea207b0",
+      "registration_url": "https://ccclib.bibliocommons.com/events/6a67d4c59943bdf31ea207b0"
     },
     {
       "id": "252116bc15b5b4",
@@ -3729,7 +3544,7 @@
     {
       "id": "bcf699e043ee00",
       "title": "Shashthi - Archana",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Shashthi - Archana | Sri Sharadamba Temple (SEVA) Shashthi - Archana Select a date below at 06:00 PM | SEVA Temple, Milpitas Shashthi (or Shasti) refers to the sixth lunar day of the Hindu fortnight, primarily dedicated to Goddess Shashthi—a protect",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Shashthi - Archana Select a date below at 06:00 PM | SEVA Temple, Milpitas Shashthi (or Shasti) refers to the sixth lunar day of the Hindu fortnight, primarily dedicated to Goddess Shashthi—a protector of children—or Lord Kartikeya/Murugan, whose Sk",
       "start": "2026-12-28T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -3834,7 +3649,7 @@
       "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2561/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html"
     },
     {
-      "id": "b35b647c0e0713",
+      "id": "7518d3e1d3c3bb",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 29, 2026, 5:00 AM Cycle Track Open All Day 2026-12-29T05:00:00 Event Location San Francisco CA 94612 More Details",
       "start": "2026-12-29T05:00:00-08:00",
@@ -3851,8 +3666,8 @@
       "price": "",
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10799&month=12&year=2026&day=24&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10799&month=12&year=2026&day=24&calType=0"
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10799&month=12&year=2026&day=25&calType=0",
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10799&month=12&year=2026&day=25&calType=0"
     },
     {
       "id": "3fad2cb56502bd",
@@ -4141,6 +3956,27 @@
       "registration_url": "https://aclibrary.bibliocommons.com/events/6b1b14f77e8dd0230b8ec799"
     },
     {
+      "id": "c7b2fac02ffd8e",
+      "title": "Drop-in Tech Help and Tips",
+      "description": "Drop-in Tech Help and Tips Tuesday, December 29 on December 29, 2026 , 5:00pm – 7:00pm 5:00pm to 7:00pm View all dates View all dates for: Drop-in Tech Help and Tips Stinson Beach Event location: Stinson Beach Do you have questions about your laptop, tablet, or smartphone? Are there programs, apps, or digital library services that you want to learn more about? We are here to help! Bring your devices and/or your questions to the… Technology Classes and Help Find more events in: Technology Classes and Help Adults Find more events in: Adults Teens (12-18 yrs) Find more events in: Teens (12-18 yrs) English Find more events in: English Spanish Find more events in: Spanish",
+      "start": "2026-12-29T17:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "",
+      "region": "North Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b0c9adfa179420061715b25",
+      "registration_url": "https://marinlibrary.bibliocommons.com/v2/events/6b0c9adfa179420061715b25"
+    },
+    {
       "id": "874b29f0b55140",
       "title": "City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027",
       "description": "Wed, 12/30/2026 / 12:00 am - 11:59 pm City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027 Hayward City Hall",
@@ -4183,7 +4019,7 @@
       "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2562/-/krishna-ashtami.html"
     },
     {
-      "id": "6871fb7d990863",
+      "id": "f6d53f946cc99d",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 30, 2026, 5:00 AM Cycle Track Open All Day 2026-12-30T05:00:00 Event Location San Francisco CA 94612 More Details",
       "start": "2026-12-30T05:00:00-08:00",
@@ -4200,8 +4036,8 @@
       "price": "",
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10800&month=12&year=2026&day=24&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10800&month=12&year=2026&day=24&calType=0"
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10800&month=12&year=2026&day=25&calType=0",
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10800&month=12&year=2026&day=25&calType=0"
     },
     {
       "id": "2f962a5ac1d56f",
@@ -4453,7 +4289,7 @@
       "address": "1821 Coit St, California, USA"
     },
     {
-      "id": "3a06fb70688e57",
+      "id": "cb2fd93def6238",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 31, 2026, 5:00 AM Cycle Track Open All Day 2026-12-31T05:00:00 Event Location San Francisco CA 94612 More Details",
       "start": "2026-12-31T05:00:00-08:00",
@@ -4470,8 +4306,8 @@
       "price": "",
       "community": "Parks & outdoors",
       "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=24&calType=0",
-      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=24&calType=0"
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=25&calType=0",
+      "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=25&calType=0"
     },
     {
       "id": "c9cf06d8238356",
@@ -4643,7 +4479,7 @@
     {
       "id": "ce73b49c3a1624",
       "title": "Guides",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides Qu",
       "start": "2026-12-31T11:45:00-08:00",
       "end": null,
       "time_known": true,
@@ -4664,7 +4500,7 @@
     {
       "id": "11fc218186f921",
       "title": "Questions and answers",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides Qu",
       "start": "2026-12-31T11:45:00-08:00",
       "end": null,
       "time_known": true,
@@ -4685,7 +4521,7 @@
     {
       "id": "908fbbfc67d1ff",
       "title": "Content rules",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides Qu",
       "start": "2026-12-31T11:45:00-08:00",
       "end": null,
       "time_known": true,
@@ -4706,7 +4542,7 @@
     {
       "id": "49cafdd7d3166e",
       "title": "Privacy",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides Qu",
       "start": "2026-12-31T11:45:00-08:00",
       "end": null,
       "time_known": true,
@@ -4727,7 +4563,7 @@
     {
       "id": "9fea6abbdbb03c",
       "title": "Terms",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides Qu",
       "start": "2026-12-31T11:45:00-08:00",
       "end": null,
       "time_known": true,
@@ -4748,7 +4584,7 @@
     {
       "id": "12543721c93190",
       "title": "2027 calendar",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides Qu",
       "start": "2026-12-31T11:45:00-08:00",
       "end": null,
       "time_known": true,
@@ -4769,7 +4605,7 @@
     {
       "id": "5f13439c34074c",
       "title": "Suggest an event",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides Qu",
       "start": "2026-12-31T11:45:00-08:00",
       "end": null,
       "time_known": true,
@@ -4790,7 +4626,7 @@
     {
       "id": "d48b14529add8c",
       "title": "Send feedback",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides Qu",
       "start": "2026-12-31T11:45:00-08:00",
       "end": null,
       "time_known": true,
@@ -4851,9 +4687,32 @@
       "registration_url": null
     },
     {
+      "id": "9511704f42736c",
+      "title": "(510) 667-7900",
+      "description": "Today's Hours Today: Christmas Day Holiday Closed until 10:00am tomorrow Regular Hours Monday 12:00PM - 8:00PM Tuesday 12:00PM - 8:00PM Wednesday 10:00AM - 6:00PM Thursday 10:00AM - 6:00PM Friday Closed Saturday 10:00AM - 5:00PM Sunday 1:00PM - 5:00PM Upcoming Holidays and Closures Christmas Day Holiday Friday, December 25, 2026 Closed All Day New Year's Eve Thursday, December 31, 2026 Closes early: 5:00pm 3600 Norbridge Ave Castro Valley, CA 94546 Get Directions , opens a new window Transit Directions , opens a new window Main: (510) 667-7900 Email: castrovalley@aclibrary.org Library Manager: Dawn Balestreri About the Library About Castro Valley Reads Seed Sharing Library Friends of the Library - Bookstore",
+      "start": "2026-12-31T17:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "3600 Norbridge Ave Castro Valley, CA 94546",
+      "city": "Castro Valley",
+      "region": "East Bay",
+      "lat": 37.6929694,
+      "lon": -122.0710301,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "Castro Valley Library",
+      "source_url": "tel:(510)%20667-7900",
+      "registration_url": "tel:(510)%20667-7900",
+      "address": "3600 Norbridge Ave Castro Valley, CA 94546",
+      "geocode_precision": "street address"
+    },
+    {
       "id": "f1edc82ba284c1",
       "title": "Link to us",
-      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 6 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Sat, Dec 26 Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides",
+      "description": "Browse / California Hindu temples and events in San Jose , California 2 temples listed, with 4 events in the next two weeks. Timings come from each temple's own website and are refreshed daily. Today's panchangam for San Jose Temples Balaji Matha Temple San Jose San Jose , CA · South Indian 4 upcoming Radha Krishna Temple of the Bay Area San Jose San Jose , CA · Bhakti No events yet The next two weeks Tomorrow Saturday, December 26 · 1 event 7 PM Sankashta Chaturthi Ganesha Abhishekam Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Sun, Dec 27 Sunday, December 27 · 2 events 11 AM Hanuman Chalisa Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , San Jose Abhishekam Ganesha Verified Thu, Dec 31 Thursday, December 31 · 1 event 11:45 AM Ganesha Pooja Balaji Matha Temple , San Jose Puja Ganesha Verified About Link to us Guides Qu",
       "start": "2026-12-31T19:00:00-08:00",
       "end": null,
       "time_known": true,
@@ -5356,7 +5215,7 @@
     {
       "id": "63dca3059e0c7f",
       "title": "Pradosham - Rudraabhishekam",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam | Sri Sharadamba Temple (SEVA) Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Jan 4, 2027 Tue, Jan 19, 2027 Wed, Feb 3, 2027 Thu, Feb 18, 2027 Fri, Mar 5, 2027 Fri, Mar 19, 2027 Sat, Apr",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Jan 4, 2027 Tue, Jan 19, 2027 Wed, Feb 3, 2027 Thu, Feb 18, 2027 Fri, Mar 5, 2027 Fri, Mar 19, 2027 Sat, Apr 3, 2027 Sat, Apr 17, 2027 Or sponsor every Pradosham - Rud",
       "start": "2027-01-04T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -7141,27 +7000,6 @@
       "registration_url": null
     },
     {
-      "id": "306618ca0a40a9",
-      "title": "Raensabaayee Keertan",
-      "description": "Raensabaayee Keertan Gurudwara Singh Sabha, Main Bazar, Mansa Gurudwara Singh Sabha, Main Bazar, Mansa Mansa (PB) 2027-02-20, Saturday To 2027-02-21, Sunday 7:00 PM to 4:00 AM",
-      "start": "2027-02-20T19:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcxOQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcxOQ=="
-    },
-    {
       "id": "24c7f6125ac422",
       "title": "Raensabaayee Keertan",
       "description": "Raensabaayee Keertan Gurdwara Bebe Nanaki Ji 189 Rookery Rd, Handsworth, Birmingham B21 9PX Birmingham (West Midlands) 2027-02-20, Saturday To 2027-02-21, Sunday 7:00 PM to 4:00 AM",
@@ -7181,6 +7019,27 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDcyMw==",
       "registration_url": "https://akj.org/programdetail.php?q=NDcyMw=="
+    },
+    {
+      "id": "306618ca0a40a9",
+      "title": "Raensabaayee Keertan",
+      "description": "Raensabaayee Keertan Gurudwara Singh Sabha, Main Bazar, Mansa Gurudwara Singh Sabha, Main Bazar, Mansa Mansa (PB) 2027-02-20, Saturday To 2027-02-21, Sunday 7:00 PM to 4:00 AM",
+      "start": "2027-02-20T19:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcxOQ==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDcxOQ=="
     },
     {
       "id": "f82579ed9f221d",
@@ -7750,6 +7609,27 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDcxMA=="
     },
     {
+      "id": "cdf9749ebda6e5",
+      "title": "Annual Akhand Keertan Smaagam",
+      "description": "Annual Akhand Keertan Smaagam Gurdwara Sahib Gurdwara Sahib, 2 Sri Guru Ramdas Way, Hamilton, Leicester LE5 1GB Leicester (East Midlands) 2027-04-29, Thursday To 2027-05-02, Sunday 3:00 AM to 4:00 AM",
+      "start": "2027-04-29T03:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyNg==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDcyNg=="
+    },
+    {
       "id": "b6c44853292dbc",
       "title": "Raensabaayee Keertan",
       "description": "Raensabaayee Keertan Commemorating Gurpurab Guru Amar Das Saheb Jee Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 2, 3, 4) 7080 Dixie Rd, Mississauga ON L5S 1B7 Toronto (ON) 2027-05-22, Saturday To 2027-05-23, Sunday 7:00 PM to 3:00 AM",
@@ -7855,6 +7735,48 @@
       "registration_url": "https://marinlibrary.org/news/dolly-partons-imagination-library-comes-to-marin/"
     },
     {
+      "id": "ed7d1b82e0f840",
+      "title": "Annual Akhand Keertan Smaagam",
+      "description": "Annual Akhand Keertan Smaagam Chapeltown Gurdwara Chapeltown Gurdwara, 192 Chapeltown Rd, Leeds LS7 4HZ Leeds (West Yorkshire) 2027-06-23, Wednesday To 2027-06-27, Sunday 3:00 AM to 4:00 AM",
+      "start": "2027-06-23T03:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyNw==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDcyNw=="
+    },
+    {
+      "id": "b84d4ca62186b9",
+      "title": "Annual Akhand Keertan Smaagam",
+      "description": "Annual Akhand Keertan Smaagam Gurdwara Sri Guru Singh Sabha Birmingham Gurdwara Sri Guru Singh Sabha Birmingham, 400 Aldridge Rd, Birmingham B44 8BH Birmingham (West Midlands) 2027-07-26, Monday To 2027-07-31, Saturday 3:00 AM to 4:00 AM",
+      "start": "2027-07-26T03:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyOA==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDcyOA=="
+    },
+    {
       "id": "2426bf37934322",
       "title": "Akhand Keertan Smaagam",
       "description": "Akhand Keertan Smaagam Annual New York Akhand Keertan Samagam Various Gurdwaray in New York NY/NJ/CT (NY) 2027-07-30, Friday To 2027-08-08, Sunday 3:00 AM to 5:00 AM",
@@ -7876,6 +7798,48 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDY1NQ=="
     },
     {
+      "id": "719d7ba34736b7",
+      "title": "Sree Akhand Paatth Saaheb",
+      "description": "Sree Akhand Paatth Saaheb Gurdwara Sri Guru Singh Sabha Birmingham Gurdwara Sri Guru Singh Sabha Birmingham, 400 Aldridge Rd, Birmingham B44 8BH Birmingham (West Midlands) 2027-09-24, Friday To 2027-09-26, Sunday 3:00 AM to 4:00 AM",
+      "start": "2027-09-24T03:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyOQ==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDcyOQ=="
+    },
+    {
+      "id": "be20692701a198",
+      "title": "Annual Akhand Keertan Smaagam",
+      "description": "Annual Akhand Keertan Smaagam Gurdwara Dukh Niwaran Sahib Gurdwara Dukh Niwaran Sahib, 1 Bayton Rd, Exhall, Coventry CV7 9EL Coventry (West Midlands) 2027-10-25, Monday To 2027-10-30, Saturday 3:00 AM to 4:00 AM",
+      "start": "2027-10-25T03:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczMA==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDczMA=="
+    },
+    {
       "id": "b6af3c8e3cf3b4",
       "title": "Raensabaayee Keertan",
       "description": "Raensabaayee Keertan Parkash Purab Guru Nanak Dev Saheb Jee Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 2, 3, 4) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-11-06, Saturday To 2027-11-07, Sunday 7:00 PM to 3:00 AM",
@@ -7895,6 +7859,48 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDcxMg==",
       "registration_url": "https://akj.org/programdetail.php?q=NDcxMg=="
+    },
+    {
+      "id": "3af18a4e4d85a5",
+      "title": "Raensabaayee Keertan",
+      "description": "Raensabaayee Keertan Gurdwara Guru Nanak Nishkam Sewak Jatha Gurdwara Guru Nanak Nishkam Sewak Jatha, 142 Martindale Rd, Hounslow TW4 7HQ Hounslow (Greater London) 2027-11-20, Saturday To 2027-11-21, Sunday 7:00 PM to 4:00 AM",
+      "start": "2027-11-20T19:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczMQ==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDczMQ=="
+    },
+    {
+      "id": "8892fa67623ceb",
+      "title": "Raensabaayee Keertan",
+      "description": "Raensabaayee Keertan Guru Gobind Singh Gurdwara Bradford Guru Gobind Singh Gurdwara Bradford, Leeds Road, Bradford BD3 9JN Bradford (West Yorkshire) 2027-12-04, Saturday To 2027-12-05, Sunday 7:00 PM to 4:00 AM",
+      "start": "2027-12-04T19:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczMg==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDczMg=="
     }
   ],
   "source_status": [
@@ -7904,22 +7910,22 @@
       "region": "East Bay",
       "community": "Family events",
       "found": 0,
-      "status": "blocked",
-      "http_status": 403,
+      "status": "http_error",
+      "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.11,
-      "error": "403 Client Error: Forbidden for url: https://www.510families.com/calendar.ics"
+      "duration_seconds": 1.04,
+      "error": "404 Client Error: Not Found for url: https://www.510families.com/calendar.ics"
     },
     {
       "name": "Contra Costa County Library Events",
       "url": "https://gateway.bibliocommons.com/v2/libraries/ccclib/rss/events?size=200",
       "region": "East Bay",
       "community": "Library",
-      "found": 7,
+      "found": 8,
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.51,
       "error": null
     },
     {
@@ -7931,7 +7937,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.41,
+      "duration_seconds": 0.26,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7944,7 +7950,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.47,
+      "duration_seconds": 0.52,
       "error": null
     },
     {
@@ -7952,11 +7958,11 @@
       "url": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?size=200",
       "region": "South Bay",
       "community": "Library",
-      "found": 21,
+      "found": 14,
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.54,
+      "duration_seconds": 0.61,
       "error": null
     },
     {
@@ -7968,7 +7974,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.28,
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -7993,7 +7999,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.51,
       "error": null
     },
     {
@@ -8005,7 +8011,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "libcal_html",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.3,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8018,7 +8024,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.3,
       "error": null
     },
     {
@@ -8030,7 +8036,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.71,
+      "duration_seconds": 0.34,
       "error": "404 Client Error: Not Found for url: https://www.ssfca.gov/departments/library/events"
     },
     {
@@ -8055,7 +8061,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 2.72,
+      "duration_seconds": 3.54,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8068,7 +8074,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.08,
+      "duration_seconds": 4.81,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8094,7 +8100,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.39,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8107,7 +8113,7 @@
       "status": "http_error",
       "http_status": 405,
       "parser": null,
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.11,
       "error": "405 Client Error: Not Allowed for url: https://www.exploratorium.edu/visit/calendar"
     },
     {
@@ -8119,7 +8125,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 2.1,
+      "duration_seconds": 0.73,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8132,7 +8138,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.49,
+      "duration_seconds": 0.74,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8145,7 +8151,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.47,
       "error": null
     },
     {
@@ -8157,7 +8163,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.39,
+      "duration_seconds": 0.47,
       "error": null
     },
     {
@@ -8169,7 +8175,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.3,
+      "duration_seconds": 0.39,
       "error": null
     },
     {
@@ -8181,7 +8187,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.36,
+      "duration_seconds": 0.28,
       "error": "Communico/LibNet calendar shell did not expose event records; a public RSS/iCalendar feed may need to be enabled.",
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8194,7 +8200,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "civicplus_rss",
-      "duration_seconds": 0.63,
+      "duration_seconds": 0.69,
       "error": null
     },
     {
@@ -8206,7 +8212,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 5.88,
+      "duration_seconds": 2.92,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 1,
@@ -8218,11 +8224,12 @@
       "region": "South Bay",
       "community": "Indian community",
       "found": 0,
-      "status": "blocked",
-      "http_status": 403,
-      "parser": null,
-      "duration_seconds": 0.36,
-      "error": "403 Client Error: Forbidden for url: https://www.indiacc.org/"
+      "status": "zero_events",
+      "http_status": 200,
+      "parser": "none",
+      "duration_seconds": 0.29,
+      "error": null,
+      "content_type": "text/html; charset=UTF-8"
     },
     {
       "name": "Bay Area Telugu Association (BATA) – Events",
@@ -8233,7 +8240,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.16,
       "error": "BATA page returned a small JavaScript shell with no event links; no public feed/API was exposed to the collector.",
       "content_type": "text/html; charset=utf-8",
       "html_bytes": 4043,
@@ -8252,7 +8259,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.11,
       "error": "403 Client Error: Forbidden for url: https://www.baps.org/Global-Network/North-America/SanJose/Upcoming-Events.aspx"
     },
     {
@@ -8264,7 +8271,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.48,
+      "duration_seconds": 0.14,
       "error": null,
       "content_type": "text/html;charset=iso-8859-1"
     },
@@ -8277,7 +8284,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 3.71,
+      "duration_seconds": 3.88,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8290,7 +8297,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.34,
       "error": null,
       "content_type": "text/html"
     },
@@ -8303,7 +8310,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.34,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8316,7 +8323,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 6.35,
+      "duration_seconds": 4.73,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8329,7 +8336,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.1,
       "error": null,
       "content_type": "text/html;charset=utf-8"
     },
@@ -8342,7 +8349,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.26,
       "error": null,
       "content_type": "text/html"
     },
@@ -8355,7 +8362,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 2.49,
+      "duration_seconds": 1.57,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8364,11 +8371,11 @@
       "url": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?size=200",
       "region": "South Bay",
       "community": "Library",
-      "found": 2,
+      "found": 1,
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.62,
       "error": null
     },
     {
@@ -8380,7 +8387,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.22,
       "error": null,
       "content_type": "text/html"
     },
@@ -8393,7 +8400,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.31,
       "error": null,
       "content_type": "text/html;charset=ISO-8859-1"
     },
@@ -8403,12 +8410,11 @@
       "region": "South Bay",
       "community": "Sikh gurdwara",
       "found": 0,
-      "status": "zero_events",
-      "http_status": 200,
-      "parser": "none",
-      "duration_seconds": 0.5,
-      "error": null,
-      "content_type": "text/html; charset=UTF-8"
+      "status": "blocked",
+      "http_status": 429,
+      "parser": null,
+      "duration_seconds": 0.18,
+      "error": "429 Client Error: Too Many Requests for url: https://www.siliconvalleygurdwara.org/svg-calendar.html"
     },
     {
       "name": "Akhand Kirtani Jatha – Bay Area Programs",
@@ -8419,7 +8425,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.2,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8432,7 +8438,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.22,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8445,7 +8451,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.0,
+      "duration_seconds": 1.09,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8458,7 +8464,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.1,
+      "duration_seconds": 1.27,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8471,7 +8477,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.02,
+      "duration_seconds": 1.28,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8484,7 +8490,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.86,
+      "duration_seconds": 1.36,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8497,7 +8503,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.42,
+      "duration_seconds": 1.19,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8510,7 +8516,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.62,
+      "duration_seconds": 0.74,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8523,7 +8529,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.66,
+      "duration_seconds": 1.75,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8536,7 +8542,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.52,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8549,7 +8555,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 1.14,
+      "duration_seconds": 1.21,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8562,7 +8568,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.14,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8575,7 +8581,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.46,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8588,7 +8594,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 1.0,
+      "duration_seconds": 0.76,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8601,7 +8607,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.28,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8614,7 +8620,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.39,
       "error": "404 Client Error: Not Found for url: https://www.mocha.org/events"
     },
     {
@@ -8626,7 +8632,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.8,
+      "duration_seconds": 0.44,
       "error": "404 Client Error: Not Found for url: https://creativity.org/events/"
     },
     {
@@ -8638,7 +8644,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.09,
       "error": "403 Client Error: Forbidden for url: https://museumca.org/events/"
     },
     {
@@ -8662,7 +8668,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.14,
+      "duration_seconds": 0.46,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8675,7 +8681,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8688,7 +8694,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.38,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8701,7 +8707,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.33,
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -8713,7 +8719,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.42,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8726,7 +8732,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.11,
+      "duration_seconds": 0.19,
       "error": "403 Client Error: Forbidden for url: https://www.parks.marincounty.gov/events"
     },
     {
@@ -8738,7 +8744,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.19,
+      "duration_seconds": 1.51,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8747,11 +8753,11 @@
       "url": "https://sfrecpark.org/Calendar.aspx",
       "region": "San Francisco",
       "community": "Parks & outdoors",
-      "found": 8,
+      "found": 7,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.67,
+      "duration_seconds": 1.53,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8764,7 +8770,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.48,
+      "duration_seconds": 0.49,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8777,7 +8783,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 2.41,
+      "duration_seconds": 0.43,
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -8789,7 +8795,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.09,
+      "duration_seconds": 0.6,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8802,7 +8808,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.48,
+      "duration_seconds": 0.66,
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -8814,7 +8820,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.33,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8827,7 +8833,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.14,
+      "duration_seconds": 0.98,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8840,7 +8846,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.05,
+      "duration_seconds": 0.09,
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -8852,7 +8858,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.65,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8865,7 +8871,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.13,
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -8877,7 +8883,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.59,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8890,7 +8896,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 5.47,
+      "duration_seconds": 5.21,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8903,7 +8909,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.21,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8916,7 +8922,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.49,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8929,7 +8935,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.43,
+      "duration_seconds": 1.46,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8942,7 +8948,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 6.34,
+      "duration_seconds": 1.53,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8955,7 +8961,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.97,
+      "duration_seconds": 2.93,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8968,7 +8974,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 2.57,
+      "duration_seconds": 2.75,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8981,7 +8987,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.3,
+      "duration_seconds": 0.25,
       "error": null,
       "content_type": "text/html"
     },
@@ -8994,7 +9000,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.88,
+      "duration_seconds": 0.97,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9007,7 +9013,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.14,
       "error": null,
       "content_type": "text/html"
     },
@@ -9020,7 +9026,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 6.58,
+      "duration_seconds": 6.5,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9033,7 +9039,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.35,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9046,19 +9052,19 @@
       "status": "http_error",
       "http_status": null,
       "parser": null,
-      "duration_seconds": 0.16,
-      "error": "HTTPSConnectionPool(host='www.chinmayamission.org', port=443): Max retries exceeded with url: /centers/sanjose (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "duration_seconds": 0.14,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "name": "Akhand Kirtani Jatha Bay Area Programs",
       "url": "https://akj.org/programs-list-view.php",
       "region": "Bay Area",
       "community": "Sikh community",
-      "found": 30,
+      "found": 37,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9071,7 +9077,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 3.66,
+      "duration_seconds": 3.52,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 9,
@@ -9086,7 +9092,7 @@
       "status": "parse_error",
       "http_status": 200,
       "parser": null,
-      "duration_seconds": 0.63,
+      "duration_seconds": 0.41,
       "error": "'int' object is not iterable",
       "content_type": "text/html;charset=utf-8"
     },
@@ -9099,7 +9105,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.49,
+      "duration_seconds": 0.41,
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter.",
       "content_type": "text/html; charset=utf-8"
     },
@@ -9112,7 +9118,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.17,
       "error": "403 Client Error: Forbidden for url: https://www.homedepot.com/c/kids-workshop"
     },
     {
@@ -9124,7 +9130,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.25,
       "error": "403 Client Error: Forbidden for url: https://www.lowes.com/diy-projects-and-ideas/workshops"
     }
   ],
