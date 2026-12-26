@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:56:49.478270+00:00",
+  "generated_at": "2026-12-26T05:55:18.733451+00:00",
   "events": [
     {
       "id": "60ccf9be86aec1",
@@ -20,90 +20,6 @@
       "community": "Hindu temple",
       "source_name": "Shirdi Sai Parivaar",
       "source_url": "https://shirdisaiparivaar.org/event/toy-blanket-drive-2026/",
-      "registration_url": null
-    },
-    {
-      "id": "83d9d84a1de092",
-      "title": "Visit",
-      "description": "Special holiday hours: SFMOMA will be open Wednesday, Dec 23 from 10 a.m.–5 p.m, Thursday, Dec. 24 from 10 a.m.–3 p.m., and closed on Christmas Day. Main navigation Menu What’s On View Stories Art + Artists Visit Events Become a Member For Members Ways to Give For Educators Press Room Shop Membership Tickets Search Search Close Search for: Visit Exhibitions Events Membership Art & Artists Museum Store Press Room Join Our Team",
-      "start": "2026-12-23T00:00:00",
-      "end": null,
-      "time_known": false,
-      "venue": "",
-      "city": "San Francisco",
-      "region": "San Francisco",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Museum & arts",
-      "source_name": "SFMOMA",
-      "source_url": "https://www.sfmoma.org/visit/",
-      "registration_url": "https://www.sfmoma.org/visit/"
-    },
-    {
-      "id": "9dd8bba4dc120d",
-      "title": "Annual Akhand Keertan Smaagam",
-      "description": "Annual Akhand Keertan Smaagam Gurdwara Joitysaroop Sahib, SH12A, Jyoti Saroop, Fatehgarh Sahib, Punjab 140407 FatehgarhSahib (PB) 2026-12-23, Wednesday To 2026-12-28, Monday 5:30 AM to 5:30 AM",
-      "start": "2026-12-23T05:30:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDY5MQ==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDY5MQ=="
-    },
-    {
-      "id": "797e8307fd0e06",
-      "title": "WinterFest: Frosty Science",
-      "description": "<p>Step Into a Season of Science and Wonder! December 16th, 2026-January 3rd, 2027 Closed December 24th-25th & January 1st Celebrate the magic of winter at Chabot Space & Science Center […]</p>\\n",
-      "start": "2026-12-23T10:00:00-08:00",
-      "end": "2026-12-23T17:00:00-08:00",
-      "time_known": true,
-      "venue": "",
-      "city": "",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Museum & science",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2026-12-23/",
-      "registration_url": null
-    },
-    {
-      "id": "da82bfe01490f4",
-      "title": "North Pole Nights",
-      "description": "",
-      "start": "2026-12-23T13:00:00+00:00",
-      "end": "2026-12-23T21:00:00+00:00",
-      "time_known": true,
-      "venue": "",
-      "city": "",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Attraction",
-      "source_name": "Gilroy Gardens",
-      "source_url": "https://www.gilroygardens.org/mc-events/north-pole-nights-15/?mc_id=616",
       "registration_url": null
     },
     {
@@ -388,48 +304,6 @@
       "registration_url": "https://smcl.bibliocommons.com/events/691cc39a06078d360078840a"
     },
     {
-      "id": "04c6cc93f8a475",
-      "title": "City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027",
-      "description": "Fri, 12/25/2026 / 12:00 am - 11:59 pm City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027 Hayward City Hall",
-      "start": "2026-12-25T00:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Hayward",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "City events",
-      "source_name": "Hayward Community Events",
-      "source_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-2",
-      "registration_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-2"
-    },
-    {
-      "id": "de2d97264b2068",
-      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "description": "25 Dec 2026 ; 12:00AM Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
-      "start": "2026-12-25T00:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Concord",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Hindu temple",
-      "source_name": "Shiva Murugan Temple",
-      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2557/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
-      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2557/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html"
-    },
-    {
       "id": "e776b4e22cbaab",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 25, 2026, 5:00 AM Cycle Track Open All Day 2026-12-25T05:00:00 Event Location San Francisco CA 94612 More Details",
@@ -449,27 +323,6 @@
       "source_name": "San Francisco Recreation & Parks",
       "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10795&month=12&year=2026&day=25&calType=0",
       "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10795&month=12&year=2026&day=25&calType=0"
-    },
-    {
-      "id": "6e3d51ae474c86",
-      "title": "Closed December 25",
-      "description": "",
-      "start": "2026-12-25T09:30:00-08:00",
-      "end": "2026-12-25T16:30:00-08:00",
-      "time_known": true,
-      "venue": "",
-      "city": "",
-      "region": "Peninsula",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Museum & science",
-      "source_name": "CuriOdyssey Events",
-      "source_url": "https://curiodyssey.org/event/closed-december-25/2026-12-25/",
-      "registration_url": null
     },
     {
       "id": "63891569a9d384",
@@ -2283,6 +2136,26 @@
       "registration_url": null
     },
     {
+      "id": "2e43e773094583",
+      "title": "Saturday Fun: Arts, Crafts, and More",
+      "description": "<p>Join us for a free, fun-filled program with arts, crafts & more! All supplies will be provided. All ages are welcome and no registration is required.</p>",
+      "start": "2026-12-26T13:00:00-08:00",
+      "end": "2026-12-26T14:00:00-08:00",
+      "venue": "Hillview, Hopkins Dr",
+      "city": "San Jose",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/69445123571fb4d550be638a",
+      "registration_url": "https://sjpl.bibliocommons.com/events/69445123571fb4d550be638a"
+    },
+    {
       "id": "a0aa262638ac77",
       "title": "Afternoon Art for December, 2026",
       "description": "Afternoon Art Drop-in Art Workshops Drop by the Randall Museum’s Art Room and get creative with your kids. Art instructors guide a different hands-on art activity each week. All ages are welcome to participate. Afternoon Art is a great way to get a taste of the Randall Museum’s arts and crafts programs. All children under 8 must be with a paying participating adult. Time: Saturdays, 1 – 4 pm. Drop in anytime Registration: Register at the front desk. Sign up time is between 12:30 until 3:30 pm Fee: Fee: $5 per person. Members receive 50% off Ages: Projects suitable for ages 4 and up. Kids under 8 years old must be accompanied by a paying adult.",
@@ -2553,7 +2426,7 @@
     {
       "id": "559defd8caae37",
       "title": "Sankashti Chaturthi",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Sankashti Chaturthi Select a date below at 06:30 PM This auspicious day, observed on the fourth day after the full moon, is dedicated to Lord Ganesha, remover of obstacles. Devotees perform abhishekam, prayers, and fasting, seeking relief from diffi",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Sankashti Chaturthi | Sri Sharadamba Temple (SEVA) Sankashti Chaturthi Select a date below at 06:30 PM This auspicious day, observed on the fourth day after the full moon, is dedicated to Lord Ganesha, remover of obstacles. Devotees perform abhishek",
       "start": "2026-12-26T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -2569,28 +2442,6 @@
       "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
       "source_url": "https://www.sharadaseva.org/events/sankatahara-chaturthi",
       "registration_url": "https://www.sharadaseva.org/events/sankatahara-chaturthi",
-      "address": "1633 S Main St, Milpitas, CA 95035",
-      "geocode_precision": "street address"
-    },
-    {
-      "id": "74ad1ed1843dd0",
-      "title": "Pushpa Seva",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Dec 26, 2026 Sat, Jan 2, 2027 Sat, Jan 9, 2027 Sat, Jan 16, 2027 Sat, Jan 23, 2027 Sat, Jan 30, 2027",
-      "start": "2026-12-26T18:00:00-08:00",
-      "end": null,
-      "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
-      "city": "Milpitas",
-      "region": "South Bay",
-      "lat": 37.406724,
-      "lon": -121.902821,
-      "category": "Community",
-      "min_age": null,
-      "max_age": null,
-      "price": "See organizer",
-      "community": "Hindu temple",
-      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
-      "source_url": "https://www.sharadaseva.org/events/pushpa",
-      "registration_url": "https://www.sharadaseva.org/events/pushpa",
       "address": "1633 S Main St, Milpitas, CA 95035",
       "geocode_precision": "street address"
     },
@@ -3217,6 +3068,26 @@
       "registration_url": "https://smcl.bibliocommons.com/events/6adb978829c3d6003331ef74"
     },
     {
+      "id": "b6af2a04b571ac",
+      "title": "Toddler Storytime",
+      "description": "<p>Songs, active rhymes and stories especially for ages 18 months to 3 years. Every Monday morning at 10:30am. Stay and play after Storytime with fun age-appropriate toys.</p> <p></p> <p><a href=\"https://oaklandlibrary.org/faqs/how-can-i-request-event-accommodations/\" id=\"OWA68a442e0-2eee-8871-98a0-6cc136097124\" title=\"https://oaklandlibrary.org/faqs/how-can-i-request-event-accommodations/\" data-auth=\"NotApplicable\" data-olk-copy-source=\"MailCompose\">Get accessibility information</a>.</p> <p></p>",
+      "start": "2026-12-28T10:30:00-08:00",
+      "end": "2026-12-28T11:00:00-08:00",
+      "venue": "Main Library Children's Room, 14th Street",
+      "city": "Oakland",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/6ab57b6e08693b0f73745f4b",
+      "registration_url": "https://oaklandlibrary.bibliocommons.com/events/6ab57b6e08693b0f73745f4b"
+    },
+    {
       "id": "bb102c3d004bcc",
       "title": "Baby Bounce Storytime With Stay and Play!",
       "description": "<p>Bring your bouncing baby to our weekly playtime, full of nursery rhymes and songs you can do together to stimulate your baby’s development. Ideal for newborns up to 18 months old, but all are welcome. <br><br>After Storytime, join us for Stay and Play, a time to engage in open-ended exploration and learning in the company of other children and caregivers. <br><br><br><br><br></p>",
@@ -3544,7 +3415,7 @@
     {
       "id": "bcf699e043ee00",
       "title": "Shashthi - Archana",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Shashthi - Archana | Sri Sharadamba Temple (SEVA) Shashthi - Archana Select a date below at 06:00 PM | SEVA Temple, Milpitas Shashthi (or Shasti) refers to the sixth lunar day of the Hindu fortnight, primarily dedicated to Goddess Shashthi—a protect",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Shashthi - Archana Select a date below at 06:00 PM | SEVA Temple, Milpitas Shashthi (or Shasti) refers to the sixth lunar day of the Hindu fortnight, primarily dedicated to Goddess Shashthi—a protector of children—or Lord Kartikeya/Murugan, whose Sk",
       "start": "2026-12-28T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -3584,6 +3455,26 @@
       "registration_url": "https://www.sharadaseva.org/events/monday-rudrabhishekam-",
       "address": "1633 S Main St, Milpitas, CA 95035",
       "geocode_precision": "street address"
+    },
+    {
+      "id": "8a6ad515d74062",
+      "title": "Pajama Storytime / Hora de cuentos en pijama",
+      "description": "<p>Please join us at Gilroy Library for the Pajama Storytime where we read stories, sing songs, play games, and wear our pajamas for children of all ages. Learning while having fun.<br>Every Monday at 6:30pm, in the Burrow</p> <p>--</p> <p>Acompañenos en nuestra Hora de Cuentos en Pijama en la biblioteca de Gilroy, donde leemos cuentos, cantamos canciones, y jugamos con la bibliotecario Cameron. No olviden traer sus pijamas puestas. ¡Aprendan mientras se divierten!<br>Cada Lunes a las 6:30pm en la zona infantil.</p>",
+      "start": "2026-12-28T18:30:00-08:00",
+      "end": "2026-12-28T19:00:00-08:00",
+      "venue": "Gilroy Library, W. Sixth Street",
+      "city": "Gilroy",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b2d7309c3c08a00336e7375",
+      "registration_url": "https://sccl.bibliocommons.com/events/6b2d7309c3c08a00336e7375"
     },
     {
       "id": "36a1bd4d86eb03",
@@ -5002,6 +4893,28 @@
       "registration_url": null
     },
     {
+      "id": "f7dc87785cb14c",
+      "title": "Pushpa Seva",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva | Sri Sharadamba Temple (SEVA) Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Jan 2, 2027 Sat, Jan 9, 2027 Sat, Jan 16, 2027 Sat, Jan 2",
+      "start": "2027-01-02T18:00:00-08:00",
+      "end": null,
+      "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
+      "city": "Milpitas",
+      "region": "South Bay",
+      "lat": 37.406724,
+      "lon": -121.902821,
+      "category": "Community",
+      "min_age": null,
+      "max_age": null,
+      "price": "See organizer",
+      "community": "Hindu temple",
+      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
+      "source_url": "https://www.sharadaseva.org/events/pushpa",
+      "registration_url": "https://www.sharadaseva.org/events/pushpa",
+      "address": "1633 S Main St, Milpitas, CA 95035",
+      "geocode_precision": "street address"
+    },
+    {
       "id": "526c848e9858ba",
       "title": "Member-Only Hour",
       "description": "Member-Only Hour January 3, 2027 On the first Sunday of every month, enjoy The Tech with just your fellow members. Explore your favorite exhibits and discover something new, all in a more relaxed and intimate setting. It's our way of saying thank you for your continued support!",
@@ -5082,6 +4995,27 @@
       "community": "Museum & science",
       "source_name": "Chabot Space & Science Center",
       "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2027-01-03/",
+      "registration_url": null
+    },
+    {
+      "id": "a8bb2b37a995de",
+      "title": "Co-Lab Activation: Tape Mural",
+      "description": "Collaborate with friends, family members, or other visitors to create a massive tape mural in inspired by Sol LeWitt and Ellsworth Kelly.",
+      "start": "2027-01-03T11:00:00-08:00",
+      "end": "2027-01-03T14:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/co-lab-activation-tape-mural/",
       "registration_url": null
     },
     {
@@ -5588,6 +5522,27 @@
       "registration_url": "https://www.hayward-ca.gov/discover/events/middle-school-mayhem-and-laugh-out-loud-misadventures-online-conversation-jeff"
     },
     {
+      "id": "223785b5ae80fb",
+      "title": "New Year Reset: Gallery Drawing, Meditation, Awe Walk + Book Swap",
+      "description": "Inspired by “Namjooning,” RM’s practice of slowing down and savoring art, and the \"RM x SFMOMA\" exhibition, this program invites you to start the new year with an artful reset.",
+      "start": "2027-01-07T17:00:00-08:00",
+      "end": "2027-01-07T20:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/new-year-reset-gallery-drawing-meditation-awe-walk-book-swap/",
+      "registration_url": null
+    },
+    {
       "id": "a77cf2da31f077",
       "title": "Adult Mental Health First Aid",
       "description": "Category: Community Events & Outreach Workshops & Seminars Adult Mental Health First Aid January 8, 2027 | 9:00am",
@@ -6023,6 +5978,69 @@
       "registration_url": "https://www.openspace.org/events/guided-activities/ride-redwoods-7"
     },
     {
+      "id": "d8e9f0bde25f83",
+      "title": "Family Studio: Let’s Build!",
+      "description": "Enjoy art making activities every Sunday of every month — fun and creativity for the whole family!",
+      "start": "2027-01-10T11:00:00-08:00",
+      "end": "2027-01-10T14:00:00-08:00",
+      "time_known": true,
+      "venue": "Virtual",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/family-studio-lets-build-1-10/",
+      "registration_url": null
+    },
+    {
+      "id": "9d46d383817d5c",
+      "title": "January Member Mornings",
+      "description": "On January 11 and 25, SFMOMA members can enjoy a morning member lounge with coffee, sweet treats, and conversation with fellow art lovers.",
+      "start": "2027-01-11T10:00:00-08:00",
+      "end": "2027-01-25T12:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/january-member-mornings/",
+      "registration_url": null
+    },
+    {
+      "id": "138dc7d6e3f6d9",
+      "title": "Lunchtime Listening Session: Amos Yang Quartet",
+      "description": "Spend your lunch break listening to the Amos Yang Quartet play music inspired by the \"RM x SFMOMA\" exhibition.",
+      "start": "2027-01-11T12:00:00-08:00",
+      "end": "2027-01-25T14:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/lunchtime-listening-session-amos-yang-quartet/",
+      "registration_url": null
+    },
+    {
       "id": "02deba73e010f9",
       "title": "Color Play: A Free 6-Week Family Painting & Printmaking Series for Kids 3-5",
       "description": "Category: Recreation Color Play: A Free 6-Week Family Painting & Printmaking Series for Kids 3-5 January 12, 2027 | 1:00pm",
@@ -6212,6 +6230,27 @@
       "registration_url": "https://events.sonomalibrary.org/event/virtual-author-talk-time-truth-and-yesteryear-caro-claire-burke-123860"
     },
     {
+      "id": "932f17ca5da3b0",
+      "title": "SF Cinematheque: This Isn’t What it Appears",
+      "description": "A scintillating snapshot of contemporary avant-garde film work by Korean artists, concentrating on works completed in the last five years.",
+      "start": "2027-01-14T18:00:00-08:00",
+      "end": "2027-01-14T20:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/sf-cinematheque-this-isnt-what-it-appears/",
+      "registration_url": null
+    },
+    {
       "id": "d8d99b1ac58a10",
       "title": "Astrophotography 101: Capturing the Deep Sky",
       "description": "<p>Come Curious and Leave Ready to Photograph the Universe! Have you ever looked at a glowing nebula or a spiral galaxy in a Hubble or James Webb image and wondered […]</p>\\n",
@@ -6295,25 +6334,6 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDUyNg=="
     },
     {
-      "id": "5f346cd260b07a",
-      "title": "GCA Bay Area Kite Festival 2027",
-      "description": "GCA Bay Area Kite Festival 2027 | GCA Bay Area Home Events Get Involved Volunteer Donations Advertisers Rent Premises Membership Community Resources Gallery About GCA Election 2020 Login Sign Up Home Events Get Involved Volunteer Donations Advertisers Rent Premises Membership Community Resources Gallery About GCA Election 2020 Login Sign Up Gujarati Cultural Association of Bay Area Presents GCA Bay Area Kite Festival 2027 Kite Festival is celebrated in almost all parts of India. As spring approaches, kites fill the sky in celebration. * This event is weather dependent and park availability. The event may be rescheduled depending on weather and park conditions. Food Pack : Undhiyu, Poori, Sweet, Farsan Important Information: All Sales are FINAL. All tickets are NON-REFUNDABLE and NON-TRANSFERABLE. The person in whose name the ticket is issued must also be present at the door with a valid ",
-      "start": "2027-01-16T10:30:00-08:00",
-      "end": null,
-      "venue": "1110 Stevenson Blvd. Fremont, CA 94538",
-      "city": "Gujarati",
-      "region": "Bay Area",
-      "category": "Community",
-      "min_age": null,
-      "max_age": null,
-      "price": "$25.00",
-      "community": "Indian community",
-      "source_name": "Gujarati Cultural Association of Bay Area (GCA)",
-      "source_url": "https://www.gcabayarea.org/events/01m96nt5ebcw0vm3gx0jbbh6ma",
-      "registration_url": "https://www.gcabayarea.org/events/01m96nt5ebcw0vm3gx0jbbh6ma",
-      "address": "1110 Stevenson Blvd, Gujarati, CA"
-    },
-    {
       "id": "d067d59b842bbb",
       "title": "Music Hour at the Union City Library",
       "description": "<p>Join us on the 3rd Saturday of every month for an hour of music at the library. Local musicians of all ages with various musical specializations will perform outside between the library and city hall. </p> <p>Members of the Eternity Band and their special guests organized today's performances.<br></p> <p>This is a drop-in program with limited seats. Please stop by and support our local musicians.</p> <hr> <figure><img class=\"wave5icon\" tabindex=\"0\" role=\"button\" alt=\"FEATURES: Figure\" style=\"border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: middle; cursor: pointer; width: 44px; height: 44px; z-index: 1000; position: relative; display: none;\" data-image=\"pp7g1qsyf0ic\"></figure> <figure><img class=\"wave5icon\" tabindex=\"0\" role=\"button\" alt=\"ARIA: ARIA tabindex\" style=\"border-width: medium; border-style: none; border-color: currentc",
@@ -6376,6 +6396,48 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDcwOQ=="
     },
     {
+      "id": "d4608dff761070",
+      "title": "Kite Making with Mariel Paat",
+      "description": "Join artist and educator Mariel Paat on an exploration of kite making with rice and tea paper, inspired by Jacob Hashimoto's new installation.",
+      "start": "2027-01-17T11:00:00-08:00",
+      "end": "2027-01-17T14:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/kite-making-with-mariel-paat-1-17/",
+      "registration_url": null
+    },
+    {
+      "id": "60920dbdde2f67",
+      "title": "Special Council Infrastructure & Airport Committee Meeting: Jan. 14, 2027",
+      "description": "Sun, 01/17/2027 / 05:30 pm - 07:00 pm Special Council Infrastructure & Airport Committee Meeting: Jan. 14, 2027 Hybrid Participation",
+      "start": "2027-01-17T17:30:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Hayward",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "City events",
+      "source_name": "Hayward Community Events",
+      "source_url": "https://www.hayward-ca.gov/discover/events/special-council-infrastructure-airport-committee-meeting-jan-14-2027",
+      "registration_url": "https://www.hayward-ca.gov/discover/events/special-council-infrastructure-airport-committee-meeting-jan-14-2027"
+    },
+    {
       "id": "bcb5c05596b445",
       "title": "Open Martin Luther King, Jr. Day",
       "description": "",
@@ -6394,6 +6456,90 @@
       "community": "Museum & science",
       "source_name": "CuriOdyssey Events",
       "source_url": "https://curiodyssey.org/event/open-martin-luther-king-jr-day/2027-01-18/",
+      "registration_url": null
+    },
+    {
+      "id": "5d301d3ef42630",
+      "title": "FOG Design+Art Preview Gala",
+      "description": "",
+      "start": "2027-01-20T16:00:00-08:00",
+      "end": "2027-01-20T22:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/fog-design-and-art-preview-gala/",
+      "registration_url": null
+    },
+    {
+      "id": "e6f966a2ed4fe3",
+      "title": "Member PreviewsPonte City: Mikhael Subotzky and Patrick Waterhouse",
+      "description": "",
+      "start": "2027-01-21T10:00:00-08:00",
+      "end": "2027-01-23T12:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/member-previewsponte-city-mikhael-subotzky-and-patrick-waterhouse/",
+      "registration_url": null
+    },
+    {
+      "id": "8fd17bb883b93e",
+      "title": "FOG Design+Art Fair",
+      "description": "",
+      "start": "2027-01-21T11:00:00-08:00",
+      "end": "2027-01-24T17:00:00-08:00",
+      "time_known": true,
+      "venue": "Festival Pavilion, Fort Mason Center for Arts & Culture",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/fog-design-and-art-fair/",
+      "registration_url": null
+    },
+    {
+      "id": "1461a08fe21836",
+      "title": "Ponte City: Mikhael Subotzky and Patrick Waterhouse, with Lindokuhle Sobekwa",
+      "description": "Hear artists Mikhael Subotzky, Patrick Waterhouse, and Lindokuhle Sobekwa will share insights into their into their work and practice and the \"Ponte City\" exhibition.",
+      "start": "2027-01-21T18:00:00-08:00",
+      "end": "2027-01-21T20:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/ponte-city-mikhael-subotzky-and-patrick-waterhouse-with-lindokuhle-sobekwa/",
       "registration_url": null
     },
     {
@@ -6584,6 +6730,48 @@
       "registration_url": "https://aclibrary.bibliocommons.com/events/6b21cf93d1d542002cce222e"
     },
     {
+      "id": "8d9e981b138026",
+      "title": "(Re)Source: An Activation in the Halprin Lineage",
+      "description": "Conceived and directed by Daria Halprin and Ruthanna Hopper, (Re)Source: An Activation in the Halprin Lineage is a day of performance and conversation that reimagines works from Anna Halprin’s groundbreaking practice.",
+      "start": "2027-01-23T11:00:00-08:00",
+      "end": "2027-01-23T15:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/resource-an-activation-in-the-halprin-lineage/",
+      "registration_url": null
+    },
+    {
+      "id": "7e2c05a44d4861",
+      "title": "Family Studio at FOG: Kite Making with SCRAP + Crochet Jam",
+      "description": "SFMOMA brings two days of family art making to FOG Design+Art Fair, inspired by artworks on view at the museum.",
+      "start": "2027-01-23T12:00:00-08:00",
+      "end": "2027-01-24T14:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/family-studio-at-fog-kite-making-with-scrap-crochet-jam/",
+      "registration_url": null
+    },
+    {
       "id": "a4c0eafe12c3ae",
       "title": "Cosmic Camp-in: Space Rocks",
       "description": "<p>Spend the Night Under the Stars Designed for families, scouts, and curious explorers, this unforgettable overnight adventure blends hands-on science, live astronomy, and classic Camp-in fun. This event is available […]</p>\\n",
@@ -6624,6 +6812,48 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDcxNg==",
       "registration_url": "https://akj.org/programdetail.php?q=NDcxNg=="
+    },
+    {
+      "id": "5afefa0d9a66c9",
+      "title": "Works on Paper Book Club: Confessions of an Art Addict",
+      "description": "For the January Works on Paper Book Club, Abby Bridge, reference librarian at the SFMOMA library, has selected \"Confessions of an Art Addict\" by Peggy Guggenheim.",
+      "start": "2027-01-28T18:00:00-08:00",
+      "end": "2027-01-28T19:30:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/works-on-paper-book-club-confessions-of-an-art-addict/",
+      "registration_url": null
+    },
+    {
+      "id": "463c1e4272637c",
+      "title": "Girls Garage + Seven Sisters: Reclaiming the Blueprint",
+      "description": "Hear from builders, educators, and community leaders featured in the \"Building Outlaws\" exhibition on the importance of hands-on learning, sharing skills across generations, and challenging traditional ideas about who gets to shape the built environment.",
+      "start": "2027-01-28T18:00:00-08:00",
+      "end": "2027-01-28T20:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/girls-garage-seven-sisters-reclaiming-the-blueprint/",
+      "registration_url": null
     },
     {
       "id": "10456ac8b0ec6c",
@@ -6708,6 +6938,27 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDUyNA=="
     },
     {
+      "id": "2d913c56383b09",
+      "title": "Between Two Worlds: Photography’s Unfixed Future — A Half-Day Salon",
+      "description": "This half-day salon explores where we stand in contemporary photography and proposes ideas about what comes next, in conversation with leading artists from across the US.",
+      "start": "2027-01-30T13:00:00-08:00",
+      "end": "2027-01-30T18:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/between-two-worlds-photographys-unfixed-future-a-half-day-salon/",
+      "registration_url": null
+    },
+    {
       "id": "80207300956563",
       "title": "Raensabaayee Keertan",
       "description": "Raensabaayee Keertan Siri Guru Singh Sabha Gurdwara Nottingham 26 Nottingham Rd, New Basford, Nottingham NG7 7AE Nottingham (East Midlands) 2027-01-30, Saturday To 2027-01-31, Sunday 7:00 PM to 4:00 AM",
@@ -6727,6 +6978,27 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDcyMg==",
       "registration_url": "https://akj.org/programdetail.php?q=NDcyMg=="
+    },
+    {
+      "id": "d2ae2f5b2db8d9",
+      "title": "Family Studio: Dots on Dots",
+      "description": "Enjoy art making activities every Sunday of every month — fun and creativity for the whole family!",
+      "start": "2027-01-31T11:00:00-08:00",
+      "end": "2027-01-31T14:00:00-08:00",
+      "time_known": true,
+      "venue": "Virtual",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/family-studio-dots-on-dots/",
+      "registration_url": null
     },
     {
       "id": "adab21bd613b8f",
@@ -6812,6 +7084,27 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDUyMw=="
     },
     {
+      "id": "2ea60371a332c5",
+      "title": "Member Last LooksRM x SFMOMA",
+      "description": "",
+      "start": "2027-02-06T10:00:00-08:00",
+      "end": "2027-02-07T12:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/member-last-looksrm-x-sfmoma/",
+      "registration_url": null
+    },
+    {
       "id": "5dd095d9d04e86",
       "title": "Early Closure at 12:30 PM for Sensory Sunday",
       "description": "<p>Registration is required to attend Sensory Sunday.</p>\\n",
@@ -6830,6 +7123,27 @@
       "community": "Museum & science",
       "source_name": "CuriOdyssey Events",
       "source_url": "https://curiodyssey.org/event/early-closure-at-1230-pm-for-sensory-sunday/2027-02-07/",
+      "registration_url": null
+    },
+    {
+      "id": "52e4d13f775134",
+      "title": "Krazy Kites with SCRAP",
+      "description": "This is your chance to make the wackiest kite you can imagine! Our friends at SCRAP will provide all the materials to make your Krazy Kite dreams come true.",
+      "start": "2027-02-07T11:00:00-08:00",
+      "end": "2027-02-07T14:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/krazy-kites-with-scrap-2-7/",
       "registration_url": null
     },
     {
@@ -6934,6 +7248,27 @@
       "community": "Museum & science",
       "source_name": "Chabot Space & Science Center",
       "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-space-rocks-4/",
+      "registration_url": null
+    },
+    {
+      "id": "dd9e6584e42c31",
+      "title": "Free Second Sundays",
+      "description": "Bay Area residents can enjoy free general admission to SFMOMA on the second Sunday of every month starting February 2027.",
+      "start": "2027-02-14T10:00:00-08:00",
+      "end": "2028-12-10T17:00:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/free-second-sundays/",
       "registration_url": null
     },
     {
@@ -7042,6 +7377,27 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDcxOQ=="
     },
     {
+      "id": "a077f57f219a57",
+      "title": "Works on Paper Book Club: Quantum Listening",
+      "description": "For the February Works on Paper Book Club, Maya Manvi, Manager of Educator Engagement, has selected \"Quantum Listening\" Pauline Oliveros.",
+      "start": "2027-02-25T18:00:00-08:00",
+      "end": "2027-02-25T19:30:00-08:00",
+      "time_known": true,
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & arts",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/works-on-paper-book-club-quantum-listening/",
+      "registration_url": null
+    },
+    {
       "id": "f82579ed9f221d",
       "title": "Cosmic Camp-in: Mars Lander Challenge",
       "description": "<p>Spend the night under the stars Designed for families, scouts, and curious explorers, this unforgettable overnight adventure blends hands-on science, live astronomy, and classic Camp-in fun. This event is available […]</p>\\n",
@@ -7060,6 +7416,27 @@
       "community": "Museum & science",
       "source_name": "Chabot Space & Science Center",
       "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-mars-lander-challenge-3/",
+      "registration_url": null
+    },
+    {
+      "id": "29638c192247f9",
+      "title": "End of winter hours",
+      "description": "",
+      "start": "2027-02-28T09:30:00-08:00",
+      "end": "2027-02-28T16:30:00-08:00",
+      "time_known": true,
+      "venue": "",
+      "city": "",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & science",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/end-of-winter-hours/",
       "registration_url": null
     },
     {
@@ -7913,7 +8290,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.99,
+      "duration_seconds": 1.12,
       "error": "404 Client Error: Not Found for url: https://www.510families.com/calendar.ics"
     },
     {
@@ -7925,7 +8302,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.39,
       "error": null
     },
     {
@@ -7937,7 +8314,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.39,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7946,11 +8323,11 @@
       "url": "https://gateway.bibliocommons.com/v2/libraries/sjpl/rss/events?size=200",
       "region": "South Bay",
       "community": "Library",
-      "found": 7,
+      "found": 8,
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.61,
+      "duration_seconds": 0.5,
       "error": null
     },
     {
@@ -7958,11 +8335,11 @@
       "url": "https://gateway.bibliocommons.com/v2/libraries/sccl/rss/events?size=200",
       "region": "South Bay",
       "community": "Library",
-      "found": 14,
+      "found": 15,
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.64,
+      "duration_seconds": 0.46,
       "error": null
     },
     {
@@ -7974,7 +8351,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.08,
+      "duration_seconds": 0.21,
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -7986,7 +8363,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 2.57,
+      "duration_seconds": 0.58,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -7999,7 +8376,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.54,
+      "duration_seconds": 0.42,
       "error": null
     },
     {
@@ -8011,7 +8388,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "libcal_html",
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.18,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8024,7 +8401,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.24,
       "error": null
     },
     {
@@ -8036,7 +8413,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.53,
+      "duration_seconds": 0.31,
       "error": "404 Client Error: Not Found for url: https://www.ssfca.gov/departments/library/events"
     },
     {
@@ -8048,7 +8425,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8061,7 +8438,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 3.49,
+      "duration_seconds": 2.72,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8074,7 +8451,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.69,
+      "duration_seconds": 1.57,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8087,7 +8464,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.71,
+      "duration_seconds": 0.59,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8100,7 +8477,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.58,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8113,7 +8490,7 @@
       "status": "http_error",
       "http_status": 405,
       "parser": null,
-      "duration_seconds": 0.13,
+      "duration_seconds": 0.11,
       "error": "405 Client Error: Not Allowed for url: https://www.exploratorium.edu/visit/calendar"
     },
     {
@@ -8125,7 +8502,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.62,
+      "duration_seconds": 0.72,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8138,7 +8515,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.56,
+      "duration_seconds": 0.46,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8151,7 +8528,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.66,
+      "duration_seconds": 0.36,
       "error": null
     },
     {
@@ -8163,7 +8540,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.42,
       "error": null
     },
     {
@@ -8171,11 +8548,11 @@
       "url": "https://gateway.bibliocommons.com/v2/libraries/oaklandlibrary/rss/events?size=200",
       "region": "East Bay",
       "community": "Library",
-      "found": 8,
+      "found": 9,
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.48,
       "error": null
     },
     {
@@ -8187,7 +8564,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.45,
+      "duration_seconds": 1.22,
       "error": "Communico/LibNet calendar shell did not expose event records; a public RSS/iCalendar feed may need to be enabled.",
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8200,7 +8577,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "civicplus_rss",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.57,
       "error": null
     },
     {
@@ -8208,15 +8585,12 @@
       "url": "https://www.gcabayarea.org/events",
       "region": "Bay Area",
       "community": "Indian community",
-      "found": 1,
-      "status": "ok",
-      "http_status": 200,
-      "parser": "community_event_details",
-      "duration_seconds": 0.62,
-      "error": null,
-      "content_type": "text/html; charset=utf-8",
-      "detail_links_discovered": 1,
-      "detail_pages_with_events": 1
+      "found": 0,
+      "status": "http_error",
+      "http_status": 503,
+      "parser": null,
+      "duration_seconds": 3.3,
+      "error": "503 Server Error: Service Unavailable for url: https://www.gcabayarea.org/events"
     },
     {
       "name": "India Community Center – Events",
@@ -8227,7 +8601,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.77,
+      "duration_seconds": 0.26,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8240,7 +8614,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.37,
       "error": "BATA page returned a small JavaScript shell with no event links; no public feed/API was exposed to the collector.",
       "content_type": "text/html; charset=utf-8",
       "html_bytes": 4043,
@@ -8259,7 +8633,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.05,
+      "duration_seconds": 0.16,
       "error": "403 Client Error: Forbidden for url: https://www.baps.org/Global-Network/North-America/SanJose/Upcoming-Events.aspx"
     },
     {
@@ -8271,7 +8645,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.12,
       "error": null,
       "content_type": "text/html;charset=iso-8859-1"
     },
@@ -8284,7 +8658,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.14,
+      "duration_seconds": 2.68,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8297,7 +8671,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.73,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html"
     },
@@ -8310,7 +8684,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8323,7 +8697,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.23,
+      "duration_seconds": 3.26,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8336,7 +8710,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.09,
       "error": null,
       "content_type": "text/html;charset=utf-8"
     },
@@ -8349,7 +8723,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.22,
       "error": null,
       "content_type": "text/html"
     },
@@ -8362,7 +8736,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 2.45,
+      "duration_seconds": 1.89,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8375,7 +8749,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.59,
+      "duration_seconds": 0.54,
       "error": null
     },
     {
@@ -8387,7 +8761,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html"
     },
@@ -8400,7 +8774,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.3,
       "error": null,
       "content_type": "text/html;charset=ISO-8859-1"
     },
@@ -8413,7 +8787,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.28,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8426,7 +8800,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.15,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8439,7 +8813,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.15,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8452,7 +8826,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 2.02,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8465,7 +8839,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.69,
+      "duration_seconds": 1.39,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8478,7 +8852,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.35,
+      "duration_seconds": 0.14,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8491,7 +8865,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.17,
+      "duration_seconds": 1.0,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8504,7 +8878,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.53,
+      "duration_seconds": 1.37,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8517,7 +8891,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.3,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8530,7 +8904,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.25,
+      "duration_seconds": 0.31,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8543,7 +8917,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.56,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8552,11 +8926,11 @@
       "url": "https://chabotspace.org/events/",
       "region": "East Bay",
       "community": "Museum & science",
-      "found": 34,
+      "found": 33,
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 1.62,
+      "duration_seconds": 1.14,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8569,7 +8943,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.09,
+      "duration_seconds": 0.14,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8582,7 +8956,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.47,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8591,11 +8965,11 @@
       "url": "https://www.gilroygardens.org/calendar-hours/",
       "region": "South Bay",
       "community": "Attraction",
-      "found": 9,
+      "found": 8,
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.71,
+      "duration_seconds": 0.98,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8608,7 +8982,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.19,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8621,7 +8995,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.45,
       "error": "404 Client Error: Not Found for url: https://www.mocha.org/events"
     },
     {
@@ -8633,7 +9007,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.79,
       "error": "404 Client Error: Not Found for url: https://creativity.org/events/"
     },
     {
@@ -8645,7 +9019,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.05,
+      "duration_seconds": 0.13,
       "error": "403 Client Error: Forbidden for url: https://museumca.org/events/"
     },
     {
@@ -8657,7 +9031,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.08,
+      "duration_seconds": 0.13,
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -8665,11 +9039,11 @@
       "url": "https://www.sfmoma.org/events/",
       "region": "San Francisco",
       "community": "Museum & arts",
-      "found": 1,
+      "found": 21,
       "status": "ok",
       "http_status": 200,
-      "parser": "html_cards",
-      "duration_seconds": 0.17,
+      "parser": "detail_pages",
+      "duration_seconds": 2.48,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8682,7 +9056,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.15,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8695,7 +9069,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.3,
+      "duration_seconds": 0.23,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8708,7 +9082,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.05,
+      "duration_seconds": 0.22,
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -8720,7 +9094,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.78,
+      "duration_seconds": 0.25,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8733,7 +9107,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.09,
       "error": "403 Client Error: Forbidden for url: https://www.parks.marincounty.gov/events"
     },
     {
@@ -8745,7 +9119,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.02,
+      "duration_seconds": 1.26,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8758,7 +9132,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.63,
+      "duration_seconds": 1.44,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8771,7 +9145,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.46,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8784,7 +9158,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.2,
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -8796,7 +9170,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.89,
+      "duration_seconds": 0.65,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8809,7 +9183,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.18,
+      "duration_seconds": 0.49,
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -8821,7 +9195,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.25,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8834,7 +9208,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.64,
+      "duration_seconds": 1.06,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8847,7 +9221,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.03,
+      "duration_seconds": 0.06,
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -8859,7 +9233,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.36,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8872,7 +9246,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.07,
+      "duration_seconds": 0.15,
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -8884,7 +9258,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.23,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8897,7 +9271,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 5.03,
+      "duration_seconds": 5.1,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8910,7 +9284,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.21,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8923,7 +9297,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.26,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8936,7 +9310,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.27,
+      "duration_seconds": 1.45,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8949,7 +9323,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.91,
+      "duration_seconds": 6.24,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8962,7 +9336,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.88,
+      "duration_seconds": 13.02,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -8975,7 +9349,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.72,
+      "duration_seconds": 2.56,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -8988,7 +9362,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.09,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html"
     },
@@ -8997,11 +9371,11 @@
       "url": "https://www.temple.org/",
       "region": "East Bay",
       "community": "Hindu temple",
-      "found": 9,
+      "found": 8,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.93,
+      "duration_seconds": 0.95,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9014,7 +9388,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.22,
       "error": null,
       "content_type": "text/html"
     },
@@ -9027,7 +9401,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 4.69,
+      "duration_seconds": 5.27,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9040,7 +9414,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.21,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9053,19 +9427,19 @@
       "status": "http_error",
       "http_status": null,
       "parser": null,
-      "duration_seconds": 0.07,
-      "error": "HTTPSConnectionPool(host='www.chinmayamission.org', port=443): Max retries exceeded with url: /centers/sanjose (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "duration_seconds": 0.08,
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "name": "Akhand Kirtani Jatha Bay Area Programs",
       "url": "https://akj.org/programs-list-view.php",
       "region": "Bay Area",
       "community": "Sikh community",
-      "found": 37,
+      "found": 36,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.39,
+      "duration_seconds": 0.23,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9078,7 +9452,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 4.34,
+      "duration_seconds": 3.45,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 9,
@@ -9093,7 +9467,7 @@
       "status": "parse_error",
       "http_status": 200,
       "parser": null,
-      "duration_seconds": 0.58,
+      "duration_seconds": 0.44,
       "error": "'int' object is not iterable",
       "content_type": "text/html;charset=utf-8"
     },
@@ -9106,7 +9480,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.52,
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter.",
       "content_type": "text/html; charset=utf-8"
     },
@@ -9119,7 +9493,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.22,
       "error": "403 Client Error: Forbidden for url: https://www.homedepot.com/c/kids-workshop"
     },
     {
@@ -9131,19 +9505,19 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.06,
+      "duration_seconds": 0.12,
       "error": "403 Client Error: Forbidden for url: https://www.lowes.com/diy-projects-and-ideas/workshops"
     }
   ],
   "health": {
     "status": "degraded",
     "sources_total": 96,
-    "sources_with_events": 43,
+    "sources_with_events": 42,
     "sources_zero_events": 31,
-    "sources_with_errors": 19,
+    "sources_with_errors": 20,
     "sources_dynamic": 3,
     "zero_event_ratio": 0.354,
-    "events_total": 380
+    "events_total": 398
   },
   "notes": "Only dated, linked event records are published. Zero-event sources require adapter review; confirm details with organizers."
 }
