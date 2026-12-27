@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:19:43.825105+00:00",
+  "generated_at": "2026-12-27T17:45:31.262769+00:00",
   "events": [
     {
       "id": "60ccf9be86aec1",
@@ -981,27 +981,6 @@
       "registration_url": "https://smcl.bibliocommons.com/events/6b19cea6bc2a2300335616f6"
     },
     {
-      "id": "8f1f23c3c87d2a",
-      "title": "Fremont",
-      "description": "Fremont Adult Tabletop Gamers Dec 27th | 1:00pm - 4:00pm Fremont",
-      "start": "2026-12-27T13:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Fremont",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "Fremont Library",
-      "source_url": "https://aclibrary.org/locations/FRM",
-      "registration_url": "https://aclibrary.org/locations/FRM"
-    },
-    {
       "id": "98de4c7cc58d49",
       "title": "STEM Fun: Builders Club",
       "description": "<p>Let's build! </p><p>Test your engineering skills and build a Marble Run structure. You can race your friends to see whose marble can make it through the course the fastest. You can also engineer awesome structures with our Picasso Tiles. Build custom walls, patterns, and creative scenes while boosting fine motor skills, visual learning, and open-ended imagination.</p> <p>Don't miss out on this chance to celebrate the joys of play while connecting with other families in the community. It's a wonderful way to learn through play and create lasting memories together!</p><p>Free. Recommended for ages 5 and up. Requires adult supervision. No registration required.</p>",
@@ -1373,48 +1352,6 @@
       "registration_url": "https://sfpl.org/quickview/106410"
     },
     {
-      "id": "09b314b0d0e9cc",
-      "title": "Storytime: For Babies",
-      "description": "Monday, 12/28/2026, 10:30 - 11:00 Storytime: For Babies",
-      "start": "2026-12-28T00:00:00",
-      "end": null,
-      "time_known": false,
-      "venue": "",
-      "city": "",
-      "region": "San Francisco",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2026/12/28/storytime-babies-2",
-      "registration_url": "https://sfpl.org/events/2026/12/28/storytime-babies-2"
-    },
-    {
-      "id": "71023a6e7552b8",
-      "title": "Quick View",
-      "description": "Monday, 12/28/2026, 10:30 - 11:00 Storytime: For Babies Babies, Toddlers or Preschoolers Storytime for Babies Quick View Sunset",
-      "start": "2026-12-28T00:00:00",
-      "end": null,
-      "time_known": false,
-      "venue": "",
-      "city": "",
-      "region": "San Francisco",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/170885",
-      "registration_url": "https://sfpl.org/quickview/170885"
-    },
-    {
       "id": "712fb16260f25a",
       "title": "Storytime: For Babies",
       "description": "Monday, 12/28/2026, 10:30 - 11:00 Storytime: For Babies",
@@ -1455,6 +1392,48 @@
       "source_name": "San Francisco Public Library Events",
       "source_url": "https://sfpl.org/quickview/139144",
       "registration_url": "https://sfpl.org/quickview/139144"
+    },
+    {
+      "id": "09b314b0d0e9cc",
+      "title": "Storytime: For Babies",
+      "description": "Monday, 12/28/2026, 10:30 - 11:00 Storytime: For Babies",
+      "start": "2026-12-28T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-babies-2",
+      "registration_url": "https://sfpl.org/events/2026/12/28/storytime-babies-2"
+    },
+    {
+      "id": "71023a6e7552b8",
+      "title": "Quick View",
+      "description": "Monday, 12/28/2026, 10:30 - 11:00 Storytime: For Babies Babies, Toddlers or Preschoolers Storytime for Babies Quick View Sunset",
+      "start": "2026-12-28T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "",
+      "region": "San Francisco",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Library",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/170885",
+      "registration_url": "https://sfpl.org/quickview/170885"
     },
     {
       "id": "742d03d2be3bed",
@@ -1769,27 +1748,6 @@
       "registration_url": "https://sunnyvale.libcal.com/event/17868982"
     },
     {
-      "id": "d641c2a67aee5f",
-      "title": "City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027",
-      "description": "Mon, 12/28/2026 / 12:00 am - 11:59 pm City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027 Hayward City Hall",
-      "start": "2026-12-28T00:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Hayward",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "City events",
-      "source_name": "Hayward Community Events",
-      "source_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-3",
-      "registration_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-3"
-    },
-    {
       "id": "181a876a6f3414",
       "title": "Krishna Sashti",
       "description": "28 Dec 2026 ; 12:00AM Krishna Sashti",
@@ -2014,27 +1972,6 @@
       "registration_url": "https://smcl.bibliocommons.com/events/6a67c9d1cca66c2f00a66843"
     },
     {
-      "id": "efb430b9d3f9a0",
-      "title": "Newark",
-      "description": "Monday English Conversations at Newark Library Dec 28th | 12:00pm - 1:30pm Newark",
-      "start": "2026-12-28T12:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Newark",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "Newark Library",
-      "source_url": "https://aclibrary.org/locations/NWK",
-      "registration_url": "https://aclibrary.org/locations/NWK"
-    },
-    {
       "id": "197a7aa1777ed5",
       "title": "Build It Day",
       "description": "<p>Join us at the Castro Valley Library for Build It Day! Children and their families are invited for an afternoon of Lego® bricks, puzzles, and more! Drop in any time during the time frame to complete the activities at your own pace.</p> <hr> <p>Library staff may take photos, videos, or audio recordings at our events. Please tell us if you do not wish to be photographed, video-recorded, or audio-recorded. We will always respect your requests!<br><br>An ASL (American Sign Language) interpreter or closed captioning can be provided for this program if requested at least seven (7) days in advance. For assistance, please<a href=\"https://aclibrary.bibliocommons.com/locations\"> contact your library</a> or <a href=\"mailto:accessibility@aclibrary.org\" data-cke-saved-href=\"mailto:accessibility@aclibrary.org\">accessibility@aclibrary.org</a>.</p>",
@@ -2053,27 +1990,6 @@
       "source_name": "Alameda County Library – All Events",
       "source_url": "https://aclibrary.bibliocommons.com/events/6afcbe34e14c170074ff48b6",
       "registration_url": "https://aclibrary.bibliocommons.com/events/6afcbe34e14c170074ff48b6"
-    },
-    {
-      "id": "5cada4537dc3c1",
-      "title": "Castro Valley",
-      "description": "Build It Day Dec 28th | 1:00pm - 3:00pm Castro Valley",
-      "start": "2026-12-28T13:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Castro Valley",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "Castro Valley Library",
-      "source_url": "https://aclibrary.org/locations/CSV",
-      "registration_url": "https://aclibrary.org/locations/CSV"
     },
     {
       "id": "b7ea2f5d4c13ed",
@@ -2404,7 +2320,7 @@
     {
       "id": "9c329dfd37be43",
       "title": "Monday Rudrabhishekam",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Monday Rudrabhishekam Select a date below at 7:00 PM Select Seva Date Mon, Dec 28, 2026 Mon, Jan 4, 2027 Mon, Jan 11, 2027 Mon, Jan 18, 2027 Mon, Jan 25, 2027 Mon, Feb 1, 2027 Mon, Feb 8, 2027 Mon, Feb 15, 2027 Or sponsor every Monday Rudrabhishekam",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Monday Rudrabhishekam | Sri Sharadamba Temple (SEVA) Monday Rudrabhishekam Select a date below at 7:00 PM Select Seva Date Mon, Dec 28, 2026 Mon, Jan 4, 2027 Mon, Jan 11, 2027 Mon, Jan 18, 2027 Mon, Jan 25, 2027 Mon, Feb 1, 2027 Mon, Feb 8, 2027 Mon",
       "start": "2026-12-28T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -2483,27 +2399,6 @@
       "source_name": "Contra Costa County Library Events",
       "source_url": "https://ccclib.bibliocommons.com/events/6aff8a8dd164f314d93cddff",
       "registration_url": "https://ccclib.bibliocommons.com/events/6aff8a8dd164f314d93cddff"
-    },
-    {
-      "id": "01b75137bffe03",
-      "title": "City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027",
-      "description": "Tue, 12/29/2026 / 12:00 am - 11:59 pm City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027 Hayward City Hall",
-      "start": "2026-12-29T00:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Hayward",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "City events",
-      "source_name": "Hayward Community Events",
-      "source_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-4",
-      "registration_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-4"
     },
     {
       "id": "6c42f117331e94",
@@ -2629,27 +2524,6 @@
       "source_name": "Marin County Free Library Events",
       "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b00c3b604009d003389ff16",
       "registration_url": "https://marinlibrary.bibliocommons.com/v2/events/6b00c3b604009d003389ff16"
-    },
-    {
-      "id": "6b263fde7539d4",
-      "title": "Novato",
-      "description": "Family Playdate Dec 29th | 10:00am - 11:00am Novato",
-      "start": "2026-12-29T10:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Novato",
-      "region": "North Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "Novato Library",
-      "source_url": "https://marinlibrary.org/locations/MN",
-      "registration_url": "https://marinlibrary.org/locations/MN"
     },
     {
       "id": "15d93af4b008b0",
@@ -3179,27 +3053,6 @@
       "registration_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff8ff"
     },
     {
-      "id": "874b29f0b55140",
-      "title": "City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027",
-      "description": "Wed, 12/30/2026 / 12:00 am - 11:59 pm City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027 Hayward City Hall",
-      "start": "2026-12-30T00:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Hayward",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "City events",
-      "source_name": "Hayward Community Events",
-      "source_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-5",
-      "registration_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-5"
-    },
-    {
       "id": "6d0789aca33509",
       "title": "Krishna Ashtami",
       "description": "30 Dec 2026 ; 12:00AM Krishna Ashtami",
@@ -3508,27 +3361,6 @@
       "registration_url": "https://sccl.bibliocommons.com/events/6b2d8608a2cc91003a58d141"
     },
     {
-      "id": "5e571fe2314d7b",
-      "title": "San Lorenzo",
-      "description": "Let's Celebrate Kwanzaa Dec 30th | 2:00pm - 4:00pm San Lorenzo",
-      "start": "2026-12-30T14:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "San Lorenzo",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Library",
-      "source_name": "San Lorenzo Library",
-      "source_url": "https://aclibrary.org/locations/SLZ",
-      "registration_url": "https://aclibrary.org/locations/SLZ"
-    },
-    {
       "id": "b2405f922c0482",
       "title": "Wednesday Kids' Club!",
       "description": "Wednesday Kids' Club! Wednesday, December 30 on December 30, 2026 , 2:30pm – 3:30pm 2:30pm to 3:30pm View all dates View all dates for: Wednesday Kids' Club! Fairfax Event location: Fairfax Join us every Wednesday afternoon for a different kids' activity! 1st & 3rd Wednesdays: LEGO Club 2nd Wednesday: Board Games 4th & 5th Wednesday: Crafts ADA Accommodation Request | Solicitud de Adaptación ADA Community and Social Events Find more events in: Community and Social Events Crafts and Making Find more events in: Crafts and Making Families Find more events in: Families Kids (5-9 yrs) Find more events in: Kids (5-9 yrs) Tweens (9-12 yrs) Find more events in: Tweens (9-12 yrs)",
@@ -3632,27 +3464,6 @@
       "source_name": "Midpeninsula Regional Open Space",
       "source_url": "https://www.openspace.org/events/volunteer-projects/skyline-ridge-open-space-preserve-trail-maintenance-fir-knoll-trail",
       "registration_url": "https://www.openspace.org/events/volunteer-projects/skyline-ridge-open-space-preserve-trail-maintenance-fir-knoll-trail"
-    },
-    {
-      "id": "3deacd440d0e2b",
-      "title": "City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027",
-      "description": "Thu, 12/31/2026 / 12:00 am - 11:59 pm City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027 Hayward City Hall",
-      "start": "2026-12-31T00:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Hayward",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "City events",
-      "source_name": "Hayward Community Events",
-      "source_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-6",
-      "registration_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-6"
     },
     {
       "id": "74c7a00db3987d",
@@ -4118,27 +3929,6 @@
       "registration_url": null
     },
     {
-      "id": "1497b14d65536a",
-      "title": "City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027",
-      "description": "Fri, 01/01/2027 / 12:00 am - 11:59 pm City Hall & Nonessential Services Closure: Monday, Dec. 21, 2026 - Friday, Jan. 1, 2027 Hayward City Hall",
-      "start": "2027-01-01T00:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Hayward",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "City events",
-      "source_name": "Hayward Community Events",
-      "source_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-7",
-      "registration_url": "https://www.hayward-ca.gov/discover/events/city-hall-nonessential-services-closure-monday-dec-21-2026-friday-jan-1-2027-7"
-    },
-    {
       "id": "bfb55b9aaa3cdd",
       "title": "New Year's Day Celebrations",
       "description": "01 Jan 2027 ; 12:00AM New Year's Day Celebrations",
@@ -4396,7 +4186,7 @@
     {
       "id": "4807cc374ba4ea",
       "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-01-02, Saturday 3:00 AM to 9:00 AM",
+      "description": "Simran and Aasaa Dee Vaar Keertan Shukrana Smagam Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-01-02, Saturday 3:00 AM to 9:00 AM",
       "start": "2027-01-02T03:00:00-08:00",
       "end": null,
       "time_known": true,
@@ -4501,7 +4291,7 @@
     {
       "id": "f7dc87785cb14c",
       "title": "Pushpa Seva",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva | Sri Sharadamba Temple (SEVA) Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Jan 2, 2027 Sat, Jan 9, 2027 Sat, Jan 16, 2027 Sat, Jan 2",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Jan 2, 2027 Sat, Jan 9, 2027 Sat, Jan 16, 2027 Sat, Jan 23, 2027 Sat, Jan 30, 2027 Sat, Feb 6, 2027 ",
       "start": "2027-01-02T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -4860,7 +4650,7 @@
     {
       "id": "63dca3059e0c7f",
       "title": "Pradosham - Rudraabhishekam",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam | Sri Sharadamba Temple (SEVA) Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Jan 4, 2027 Tue, Jan 19, 2027 Wed, Feb 3, 2027 Thu, Feb 18, 2027 Fri, Mar 5, 2027 Fri, Mar 19, 2027 Sat, Apr",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Jan 4, 2027 Tue, Jan 19, 2027 Wed, Feb 3, 2027 Thu, Feb 18, 2027 Fri, Mar 5, 2027 Fri, Mar 19, 2027 Sat, Apr 3, 2027 Sat, Apr 17, 2027 Or sponsor every Pradosham - Rud",
       "start": "2027-01-04T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -5483,7 +5273,7 @@
     {
       "id": "74320f827401a4",
       "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-01-09, Saturday 3:00 AM to 9:00 AM",
+      "description": "Simran and Aasaa Dee Vaar Keertan In loving memory of Bhai Jeevan Singh jee Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-01-09, Saturday 3:00 AM to 9:00 AM",
       "start": "2027-01-09T03:00:00-08:00",
       "end": null,
       "time_known": true,
@@ -6628,7 +6418,7 @@
     {
       "id": "0ad1567c6ae55a",
       "title": "Sankashti Chaturthi",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Sankashti Chaturthi | Sri Sharadamba Temple (SEVA) Sankashti Chaturthi Select a date below at 05:30 PM This auspicious day, observed on the fourth day after the full moon, is dedicated to Lord Ganesha, remover of obstacles. Devotees perform abhishek",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Sankashti Chaturthi Select a date below at 05:30 PM This auspicious day, observed on the fourth day after the full moon, is dedicated to Lord Ganesha, remover of obstacles. Devotees perform abhishekam, prayers, and fasting, seeking relief from diffi",
       "start": "2027-01-24T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -6854,6 +6644,27 @@
       "source_name": "SFMOMA",
       "source_url": "https://www.sfmoma.org/event/family-studio-dots-on-dots/",
       "registration_url": null
+    },
+    {
+      "id": "adab21bd613b8f",
+      "title": "Back to top",
+      "description": "HOME / Recreation & Parks / Events Events Santa Claus Events Santa comes to Alameda! Learn More & Register For Santa Events! Santa Visits, Saturday December 19 through Monday December 21, 2026. Alameda Elk's Hoop Shoot Contest A free contest for youth ages 8 to 12. Learn More About The Contest District Final: Sunday, December 20, 2026, 1 PM Family Snowball Dance Party For kids ages 5 to 12 and their favorite adult! Let It Glow! Dance the evening away at the O' Club! Learn More & Register Friday, February 5, 2027. Contact Us Phone 510-747-7529 Email arpd@alamedaca.gov Back to top",
+      "start": "2027-02-05T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "Alameda",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "City events",
+      "source_name": "Alameda Recreation & Parks Events",
+      "source_url": "https://www.alamedaca.gov/Departments/Recreation-Parks/ARPD-Events#body-top",
+      "registration_url": "https://www.alamedaca.gov/Departments/Recreation-Parks/ARPD-Events#body-top"
     },
     {
       "id": "39a61bac89a055",
@@ -7086,6 +6897,27 @@
       "registration_url": null
     },
     {
+      "id": "3a4ac4e98b9bb5",
+      "title": "Raensabaayee Keertan",
+      "description": "Raensabaayee Keertan Gurpurab Guru Har Rai Saheb Jee Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 2, 3, 4) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-02-13, Saturday To 2027-02-14, Sunday 7:00 PM to 3:00 AM",
+      "start": "2027-02-13T19:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4OQ==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDc4OQ=="
+    },
+    {
       "id": "dd9e6584e42c31",
       "title": "Free Second Sundays",
       "description": "Bay Area residents can enjoy free general admission to SFMOMA on the second Sunday of every month starting February 2027.",
@@ -7128,27 +6960,6 @@
       "registration_url": null
     },
     {
-      "id": "173ceaaa260062",
-      "title": "Simran and Aasaa Dee Vaar Keertan",
-      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (Ontario) 2027-02-20, Saturday 3:00 AM to 9:00 AM",
-      "start": "2027-02-20T03:00:00-08:00",
-      "end": null,
-      "time_known": true,
-      "venue": "",
-      "city": "Bay Area",
-      "region": "Bay Area",
-      "lat": null,
-      "lon": null,
-      "category": "Other",
-      "min_age": null,
-      "max_age": null,
-      "price": "",
-      "community": "Sikh community",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDcwOA==",
-      "registration_url": "https://akj.org/programdetail.php?q=NDcwOA=="
-    },
-    {
       "id": "0380479d2568c1",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-02-20, Saturday 3:00 AM to 9:00 AM",
@@ -7168,6 +6979,27 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDc4NQ==",
       "registration_url": "https://akj.org/programdetail.php?q=NDc4NQ=="
+    },
+    {
+      "id": "173ceaaa260062",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (Ontario) 2027-02-20, Saturday 3:00 AM to 9:00 AM",
+      "start": "2027-02-20T03:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcwOA==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDcwOA=="
     },
     {
       "id": "9946e7d435b63b",
@@ -7567,6 +7399,27 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDc4MA==",
       "registration_url": "https://akj.org/programdetail.php?q=NDc4MA=="
+    },
+    {
+      "id": "6db9c4161a15d4",
+      "title": "Akhand Keertan",
+      "description": "Akhand Keertan Holla Mohalla & Sadhadyal Conference Gurdwara Dashmesh Darbar 4555 Ebenezer Rd, Brampton Toronto (ON) 2027-03-27, Saturday To 2027-03-28, Sunday 5:00 PM to 3:00 AM",
+      "start": "2027-03-27T17:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5MA==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDc5MA=="
     },
     {
       "id": "9f5a2e27689422",
@@ -8241,6 +8094,27 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDc3MA=="
     },
     {
+      "id": "6d04a558b0d379",
+      "title": "Raensabaayee Keertan",
+      "description": "Raensabaayee Keertan Commemorating June 1984 Shaheeds Bhai Jaswant Singh Khalra Khalsa School 255 Queen St East, Brampton Toronto (ON) 2027-06-05, Saturday To 2027-06-06, Sunday 7:00 PM to 1:15 AM",
+      "start": "2027-06-05T19:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5MQ==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDc5MQ=="
+    },
+    {
       "id": "26aa06eda94ba0",
       "title": "Akhand Keertan Smaagam",
       "description": "Akhand Keertan Smaagam Salt Lake City Utah (Sandy) 2027-06-11, Friday To 2027-06-13, Sunday 6:00 AM to 4:00 AM",
@@ -8365,6 +8239,27 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDcyNw==",
       "registration_url": "https://akj.org/programdetail.php?q=NDcyNw=="
+    },
+    {
+      "id": "e36f7307e9da1a",
+      "title": "Annual Akhand Keertan Smaagam",
+      "description": "Annual Akhand Keertan Smaagam In Loving memory of Bhai Randhir Singh Jee & Rangle Sajjan Various Gurudwara Saahebs Across the GTA Toronto (ON) 2027-06-25, Friday To 2027-07-04, Sunday 5:00 AM to 3:00 AM",
+      "start": "2027-06-25T05:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5Mg==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDc5Mg=="
     },
     {
       "id": "23f03c1d86aee6",
@@ -8640,6 +8535,27 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDc1Nw=="
     },
     {
+      "id": "23f376e4c131e0",
+      "title": "Raensabaayee Keertan",
+      "description": "Raensabaayee Keertan Commemorating Guru Granth Saheb Jee & Shaheedi of Bhai Jaswant Singh Jee Bhai Jaswant Singh Khalra Khalsa School 255 Queen Street East, Brampton Toronto (ON) 2027-09-04, Saturday To 2027-09-05, Sunday 7:00 PM to 1:30 AM",
+      "start": "2027-09-04T19:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5Mw==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDc5Mw=="
+    },
+    {
       "id": "aca7a0e4fd21c7",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-09-11, Saturday 3:00 AM to 9:00 AM",
@@ -8764,6 +8680,27 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDc1Mg==",
       "registration_url": "https://akj.org/programdetail.php?q=NDc1Mg=="
+    },
+    {
+      "id": "4f828273860870",
+      "title": "Raensabaayee Keertan",
+      "description": "Raensabaayee Keertan Sri Guru Singh Sabha Malton 728O Airport Road, Mississauga, ON Toronto (ON) 2027-10-09, Saturday To 2027-10-10, Sunday 8:00 PM to 1:30 AM",
+      "start": "2027-10-09T20:00:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5NA==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDc5NA=="
     },
     {
       "id": "e87ffb9a97e1fd",
@@ -8999,7 +8936,7 @@
     {
       "id": "8a2c73dd4e40bf",
       "title": "Akhand Keertan Smaagam",
-      "description": "Akhand Keertan Smaagam Kitchener Toronto (ON) 2027-12-03, Friday To 2027-12-05, Sunday 7:00 PM to 3:00 AM",
+      "description": "Akhand Keertan Smaagam Commemorating Guru Teg Bahadur Saheb Jee's Shahdeedi Kitchener Toronto (ON) 2027-12-03, Friday To 2027-12-05, Sunday 7:00 PM to 3:00 AM",
       "start": "2027-12-03T19:00:00-08:00",
       "end": null,
       "time_known": true,
@@ -9102,6 +9039,27 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDc0Mg=="
     },
     {
+      "id": "0db08d608e4537",
+      "title": "Annual Akhand Keertan Smaagam",
+      "description": "Annual Akhand Keertan Smaagam In Loving Memory of Maataa Gujar Kaur Jee, Chaar Saahebzaade and other Shaheed Soormey Various Gurudwara Saahebs Across the GTA Toronto (ON) 2027-12-19, Sunday To 2027-12-26, Sunday 3:00 AM to 4:00 AM",
+      "start": "2027-12-19T03:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5NQ==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDc5NQ=="
+    },
+    {
       "id": "e414ea74257935",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-12-25, Saturday 3:00 AM to 9:00 AM",
@@ -9121,6 +9079,27 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDc0MQ==",
       "registration_url": "https://akj.org/programdetail.php?q=NDc0MQ=="
+    },
+    {
+      "id": "aa04d562e822ff",
+      "title": "Raensabaayee Keertan",
+      "description": "Raensabaayee Keertan Toronto Sikh Education Centre 13230 Centreville Creek, Caledon Toronto (ON) 2027-12-31, Friday To 2028-01-01, Saturday 8:00 PM to 3:00 AM",
+      "start": "2027-12-31T20:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Bay Area",
+      "region": "Bay Area",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Sikh community",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5Ng==",
+      "registration_url": "https://akj.org/programdetail.php?q=NDc5Ng=="
     },
     {
       "id": "dd0f5514379420",
@@ -9273,15 +9252,16 @@
   "source_status": [
     {
       "name": "510 Families",
-      "url": "https://www.510families.com/calendar/",
+      "url": "https://www.510families.com/calendar/rss/",
       "region": "East Bay",
       "community": "Family events",
       "found": 0,
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.1,
-      "error": "403 Client Error: Forbidden for url: https://www.510families.com/calendar/"
+      "duration_seconds": 0.09,
+      "error": "403 Client Error: Forbidden for url: https://www.510families.com/calendar/rss/",
+      "content_type": "text/html; charset=UTF-8"
     },
     {
       "name": "Contra Costa County Library Events",
@@ -9292,7 +9272,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.69,
+      "duration_seconds": 0.43,
       "error": null
     },
     {
@@ -9304,7 +9284,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.68,
+      "duration_seconds": 0.65,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9317,7 +9297,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.63,
+      "duration_seconds": 0.62,
       "error": null
     },
     {
@@ -9329,7 +9309,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.72,
+      "duration_seconds": 0.43,
       "error": null
     },
     {
@@ -9341,7 +9321,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.46,
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -9353,7 +9333,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.52,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9366,7 +9346,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.46,
       "error": null
     },
     {
@@ -9378,7 +9358,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "libcal_html",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9391,7 +9371,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.35,
       "error": null
     },
     {
@@ -9403,7 +9383,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.59,
+      "duration_seconds": 0.83,
       "error": "404 Client Error: Not Found for url: https://www.ssfca.gov/departments/library/events"
     },
     {
@@ -9415,7 +9395,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.25,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9428,7 +9408,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 4.69,
+      "duration_seconds": 3.86,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9441,7 +9421,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.7,
+      "duration_seconds": 1.54,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9454,7 +9434,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.47,
+      "duration_seconds": 0.54,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9467,7 +9447,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.32,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9480,7 +9460,7 @@
       "status": "http_error",
       "http_status": 405,
       "parser": null,
-      "duration_seconds": 0.11,
+      "duration_seconds": 0.13,
       "error": "405 Client Error: Not Allowed for url: https://www.exploratorium.edu/visit/calendar"
     },
     {
@@ -9518,7 +9498,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.65,
+      "duration_seconds": 0.63,
       "error": null
     },
     {
@@ -9530,7 +9510,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.73,
+      "duration_seconds": 0.74,
       "error": null
     },
     {
@@ -9542,7 +9522,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.59,
+      "duration_seconds": 0.63,
       "error": null
     },
     {
@@ -9554,7 +9534,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.92,
       "error": "Communico/LibNet calendar shell did not expose event records; a public RSS/iCalendar feed may need to be enabled.",
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9567,7 +9547,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "civicplus_rss",
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.53,
       "error": null
     },
     {
@@ -9579,7 +9559,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 0.62,
+      "duration_seconds": 3.93,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 1,
@@ -9594,7 +9574,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.38,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9607,7 +9587,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.31,
       "error": "BATA page returned a small JavaScript shell with no event links; no public feed/API was exposed to the collector.",
       "content_type": "text/html; charset=utf-8",
       "html_bytes": 4043,
@@ -9638,7 +9618,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.4,
       "error": null,
       "content_type": "text/html;charset=iso-8859-1"
     },
@@ -9651,7 +9631,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 3.79,
+      "duration_seconds": 1.3,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9664,7 +9644,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.39,
       "error": null,
       "content_type": "text/html"
     },
@@ -9677,7 +9657,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.22,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9690,7 +9670,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.05,
+      "duration_seconds": 1.43,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9716,7 +9696,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html"
     },
@@ -9729,7 +9709,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 2.9,
+      "duration_seconds": 2.37,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9742,7 +9722,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.59,
       "error": null
     },
     {
@@ -9754,7 +9734,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.23,
       "error": null,
       "content_type": "text/html"
     },
@@ -9767,7 +9747,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html;charset=ISO-8859-1"
     },
@@ -9780,7 +9760,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.36,
+      "duration_seconds": 0.38,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9793,7 +9773,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.2,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9806,7 +9786,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.34,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9815,11 +9795,11 @@
       "url": "https://aclibrary.org/locations/frm/",
       "region": "East Bay",
       "community": "Library",
-      "found": 3,
+      "found": 2,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.1,
+      "duration_seconds": 1.13,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9828,11 +9808,11 @@
       "url": "https://aclibrary.org/locations/NWK/",
       "region": "East Bay",
       "community": "Library",
-      "found": 2,
+      "found": 1,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.47,
+      "duration_seconds": 1.08,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9841,11 +9821,11 @@
       "url": "https://aclibrary.org/locations/slz/",
       "region": "East Bay",
       "community": "Library",
-      "found": 3,
+      "found": 2,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.19,
+      "duration_seconds": 1.33,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9854,11 +9834,11 @@
       "url": "https://aclibrary.org/locations/csv/",
       "region": "East Bay",
       "community": "Library",
-      "found": 3,
+      "found": 2,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.02,
+      "duration_seconds": 0.33,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9871,7 +9851,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.22,
+      "duration_seconds": 1.1,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9884,7 +9864,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.64,
+      "duration_seconds": 0.34,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9893,11 +9873,11 @@
       "url": "https://marinlibrary.org/locations/MN/",
       "region": "North Bay",
       "community": "Library",
-      "found": 4,
+      "found": 3,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.39,
+      "duration_seconds": 1.56,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9910,7 +9890,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.67,
+      "duration_seconds": 0.32,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9923,7 +9903,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.26,
+      "duration_seconds": 1.15,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9936,7 +9916,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.21,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9962,7 +9942,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.87,
+      "duration_seconds": 0.81,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9975,7 +9955,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.31,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9988,7 +9968,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.6,
+      "duration_seconds": 0.47,
       "error": "404 Client Error: Not Found for url: https://www.mocha.org/events"
     },
     {
@@ -10000,7 +9980,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.53,
+      "duration_seconds": 1.16,
       "error": "404 Client Error: Not Found for url: https://creativity.org/events/"
     },
     {
@@ -10012,7 +9992,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.08,
       "error": "403 Client Error: Forbidden for url: https://museumca.org/events/"
     },
     {
@@ -10024,7 +10004,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.14,
+      "duration_seconds": 0.15,
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -10036,7 +10016,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 3.77,
+      "duration_seconds": 1.61,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10049,7 +10029,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.2,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10062,7 +10042,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.23,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10075,7 +10055,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.17,
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -10087,7 +10067,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10100,7 +10080,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.11,
       "error": "403 Client Error: Forbidden for url: https://www.parks.marincounty.gov/events"
     },
     {
@@ -10112,7 +10092,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.26,
+      "duration_seconds": 0.63,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10125,7 +10105,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.87,
+      "duration_seconds": 1.34,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10138,7 +10118,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.44,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10151,7 +10131,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.3,
+      "duration_seconds": 0.28,
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -10163,7 +10143,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.66,
+      "duration_seconds": 0.57,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10176,7 +10156,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.46,
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -10184,11 +10164,11 @@
       "url": "https://www.hayward-ca.gov/discover/events",
       "region": "East Bay",
       "community": "City events",
-      "found": 10,
+      "found": 5,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.46,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10201,7 +10181,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.52,
+      "duration_seconds": 1.31,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10214,7 +10194,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.14,
+      "duration_seconds": 0.06,
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -10222,12 +10202,13 @@
       "url": "https://www.alamedaca.gov/Departments/Recreation-Parks/ARPD-Events",
       "region": "East Bay",
       "community": "City events",
-      "found": 0,
-      "status": "http_error",
-      "http_status": null,
-      "parser": null,
-      "duration_seconds": 30.26,
-      "error": "HTTPSConnectionPool(host='www.alamedaca.gov', port=443): Read timed out. (read timeout=30)"
+      "found": 1,
+      "status": "ok",
+      "http_status": 200,
+      "parser": "html_cards",
+      "duration_seconds": 0.62,
+      "error": null,
+      "content_type": "text/html; charset=utf-8"
     },
     {
       "name": "San Jose Parks & Recreation Events",
@@ -10238,7 +10219,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.22,
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -10250,7 +10231,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.22,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10263,7 +10244,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 5.27,
+      "duration_seconds": 5.35,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10276,7 +10257,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.21,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10289,7 +10270,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.51,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10302,7 +10283,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.08,
+      "duration_seconds": 1.46,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10315,7 +10296,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 6.15,
+      "duration_seconds": 6.54,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10328,7 +10309,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 7.64,
+      "duration_seconds": 1.44,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10341,7 +10322,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 2.33,
+      "duration_seconds": 0.95,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10354,7 +10335,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.19,
       "error": null,
       "content_type": "text/html"
     },
@@ -10367,7 +10348,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.66,
+      "duration_seconds": 0.77,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10380,7 +10361,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.25,
       "error": null,
       "content_type": "text/html"
     },
@@ -10393,7 +10374,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 4.96,
+      "duration_seconds": 5.28,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10406,7 +10387,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.31,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10416,22 +10397,23 @@
       "region": "South Bay",
       "community": "Hindu community",
       "found": 0,
-      "status": "http_error",
-      "http_status": null,
-      "parser": null,
-      "duration_seconds": 0.24,
-      "error": "HTTPSConnectionPool(host='www.chinmayamission.org', port=443): Max retries exceeded with url: /centers/sanjose (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "status": "zero_events",
+      "http_status": 200,
+      "parser": "none",
+      "duration_seconds": 0.35,
+      "error": null,
+      "content_type": "text/html"
     },
     {
       "name": "Akhand Kirtani Jatha Bay Area Programs",
       "url": "https://akj.org/programs-list-view.php",
       "region": "Bay Area",
       "community": "Sikh community",
-      "found": 91,
+      "found": 99,
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.34,
+      "duration_seconds": 0.31,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10444,7 +10426,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 3.57,
+      "duration_seconds": 4.02,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 9,
@@ -10459,7 +10441,7 @@
       "status": "parse_error",
       "http_status": 200,
       "parser": null,
-      "duration_seconds": 0.53,
+      "duration_seconds": 5.28,
       "error": "'int' object is not iterable",
       "content_type": "text/html;charset=utf-8"
     },
@@ -10472,7 +10454,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.43,
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter.",
       "content_type": "text/html; charset=utf-8"
     },
@@ -10485,7 +10467,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.33,
       "error": "403 Client Error: Forbidden for url: https://www.homedepot.com/c/kids-workshop"
     },
     {
@@ -10504,12 +10486,12 @@
   "health": {
     "status": "degraded",
     "sources_total": 96,
-    "sources_with_events": 40,
-    "sources_zero_events": 33,
-    "sources_with_errors": 20,
+    "sources_with_events": 41,
+    "sources_zero_events": 34,
+    "sources_with_errors": 18,
     "sources_dynamic": 3,
-    "zero_event_ratio": 0.375,
-    "events_total": 445
+    "zero_event_ratio": 0.385,
+    "events_total": 444
   },
   "notes": "Only dated, linked event records are published. Zero-event sources require adapter review; confirm details with organizers."
 }
