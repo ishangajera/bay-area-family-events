@@ -118,5 +118,30 @@
     "lat": 37.4324266,
     "lon": -121.9070434,
     "display_name": "Milpitas Public Library, 160, North Main Street, Milpitas, Santa Clara County, California, 95035, United States"
+  },
+  "40155 blacow rd, fremont, ca": {
+    "lat": 37.5274813,
+    "lon": -121.9821409,
+    "display_name": "Sri Siddhi Vinayaka Temple & Shirdi Sai Krupa, 40155, Blacow Road, Irvington District, Fremont, Alameda County, California, 94538, United States"
+  },
+  "362 south milpitas blvd, milpitas, ca": {
+    "lat": 37.4268805,
+    "lon": -121.8955122,
+    "display_name": "362, South Milpitas Boulevard, Milpitas, Santa Clara County, California, 95035, United States"
+  },
+  "5004 n first st, san jose, ca": {
+    "lat": 37.3774515,
+    "lon": -121.9214901,
+    "display_name": "North 1st Street, North San Jose, San Jose, Santa Clara County, California, 95031, United States"
+  },
+  "1430 california circle, milpitas, ca": {
+    "lat": 37.4511058,
+    "lon": -121.919805,
+    "display_name": "California Circle, Milpitas, Santa Clara County, California, 95035, United States"
+  },
+  "3711 suter st, oakland, ca": {
+    "lat": 37.7886026,
+    "lon": -122.204844,
+    "display_name": "3711, Suter Street, Laurel, East Oakland, Oakland, Alameda County, California, 94619, United States"
   }
 }
