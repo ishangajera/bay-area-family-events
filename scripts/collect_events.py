@@ -947,12 +947,12 @@ def main():
     seeded = sum(s["status"] == "seeded" for s in statuses)
     healthy = automated_healthy + seeded
     zero_ratio = (zero + dynamic) / total if total else 1
-    health = "healthy" if total and healthy / total >= .65 and errors / total < .15 else ("degraded" if total and healthy else "critical")
+    health = "healthy" if total and healthy == total and errors == 0 else ("degraded" if total and healthy else "critical")
     no_event_sources = [{"name": s["name"], "url": s["url"], "status": s["status"],
         "found": s["found"], "http_status": s.get("http_status"), "parser": s.get("parser"),
         "error": s.get("error")} for s in statuses if s["found"] == 0]
     output = {"generated_at": datetime.now(timezone.utc).isoformat(), "events": events,
-        "source_status": statuses, "health": {"status": health, "sources_total": total,
+        "source_status": statuses, "health": {"status": health, "coverage_complete": bool(total and healthy == total), "sources_total": total,
         "sources_with_events": healthy, "sources_automated_with_events": automated_healthy, "sources_seeded_fallback": seeded, "sources_without_events": len(no_event_sources),
         "sources_zero_events": zero, "sources_with_errors": errors, "sources_dynamic": dynamic,
         "coverage_percent": round(100 * healthy / total, 1) if total else 0,
