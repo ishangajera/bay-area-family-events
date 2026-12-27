@@ -314,9 +314,10 @@
       "url": "https://sonomalibrary.org/events",
       "region": "North Bay",
       "adapter": "jsonld",
-      "enabled": true,
+      "enabled": false,
       "validation": "pending",
-      "community": "Library"
+      "community": "Library",
+      "disabled_reason": "Duplicate/non-calendar landing page; the dedicated Sonoma County Library Live Calendar source is enabled and collecting events."
     },
     {
       "name": "San Francisco Public Library Events",
@@ -521,7 +522,18 @@
       "validation": "official_events_page_verified",
       "community": "Indian community",
       "locality": "Gujarati",
-      "notes": "Official event list and dated event-detail pages; dedicated event-detail parser."
+      "notes": "Official event list and dated event-detail pages; dedicated event-detail parser.",
+      "manual_events": [
+        {
+          "title": "Bay Area Kite Festival 2027",
+          "start": "2027-01-16T10:30:00-08:00",
+          "end": "2027-01-16T15:30:00-08:00",
+          "venue": "Fremont",
+          "city": "Fremont",
+          "category": "Festival",
+          "url": "https://www.gcabayarea.org/events"
+        }
+      ]
     },
     {
       "name": "India Community Center – Events",
