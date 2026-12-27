@@ -147,7 +147,103 @@
       "adapter": "jsonld",
       "enabled": true,
       "validation": "pending",
-      "community": "Museum & science"
+      "community": "Museum & science",
+      "manual_events": [
+        {
+          "title": "Noon Year’s Eve",
+          "start": "2026-12-31T09:30:00-08:00",
+          "venue": "Children's Discovery Museum of San Jose",
+          "city": "San Jose",
+          "category": "Family",
+          "url": "https://www.cdm.org/event/noon-years-eve/"
+        },
+        {
+          "title": "El Día de los Tres Reyes Magos",
+          "start": "2027-01-09T10:00:00-08:00",
+          "end": "2027-01-09T15:00:00-08:00",
+          "venue": "Children's Discovery Museum of San Jose",
+          "city": "San Jose",
+          "category": "Family",
+          "url": "https://www.cdm.org/event/el-dia-de-los-tres-reyes-magos/"
+        },
+        {
+          "title": "Lunar New Year",
+          "start": "2027-01-30T10:00:00-08:00",
+          "end": "2027-01-30T15:00:00-08:00",
+          "venue": "Children's Discovery Museum of San Jose",
+          "city": "San Jose",
+          "category": "Family",
+          "url": "https://www.cdm.org/event/lunar-new-year/"
+        }
+      ],
+      "manual_daily_series": [
+        {
+          "title": "LEGO Winter Wonderland",
+          "start_date": "2026-12-29",
+          "end_date": "2027-01-08",
+          "start_time": "00:00",
+          "venue": "Children's Discovery Museum of San Jose — Art Studio",
+          "city": "San Jose",
+          "category": "Arts & crafts",
+          "description": "Daily in the Art Studio during museum hours; no session on December 31.",
+          "url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "exclude_dates": [
+            "2026-12-31"
+          ]
+        },
+        {
+          "title": "Iceless Skating Rink",
+          "start_date": "2026-12-29",
+          "end_date": "2027-01-10",
+          "start_time": "00:00",
+          "venue": "Children's Discovery Museum of San Jose",
+          "city": "San Jose",
+          "category": "Sports & play",
+          "description": "Seasonal sock-skating rink during museum hours.",
+          "url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "exclude_dates": [
+            "2027-01-01"
+          ]
+        },
+        {
+          "title": "Discover the Holidays",
+          "start_date": "2026-12-29",
+          "end_date": "2027-01-10",
+          "start_time": "00:00",
+          "venue": "Children's Discovery Museum of San Jose",
+          "city": "San Jose",
+          "category": "Family",
+          "description": "Holiday activities and exhibits during museum hours.",
+          "url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "exclude_dates": [
+            "2027-01-01"
+          ]
+        }
+      ]
     },
     {
       "name": "Palo Alto City Library Events",
@@ -242,12 +338,34 @@
     },
     {
       "name": "California Academy of Sciences Events",
-      "url": "https://www.calacademy.org/events",
+      "url": "https://www.calacademy.org/events/programs",
       "region": "San Francisco",
       "adapter": "jsonld",
       "enabled": true,
       "validation": "pending",
-      "community": "Museum & science"
+      "community": "Museum & science",
+      "manual_daily_series": [
+        {
+          "title": "Redwood Forest Storytelling Adventure",
+          "start_date": "2026-12-28",
+          "end_date": "2027-01-31",
+          "start_time": "10:15",
+          "venue": "Science Today Station — California Academy of Sciences",
+          "city": "San Francisco",
+          "category": "Learning",
+          "description": "Interactive storytelling adventure through the redwood forest. Listed as a daily public program.",
+          "url": "https://www.calacademy.org/events/programs",
+          "weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
     },
     {
       "name": "Oakland Zoo Events",
@@ -1127,7 +1245,30 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health.",
+      "manual_daily_series": [
+        {
+          "title": "Park Ranger Campfire Talks",
+          "start_date": "2026-12-28",
+          "end_date": "2027-01-31",
+          "start_time": "15:00",
+          "end_time": "15:30",
+          "venue": "Presidio Tunnel Tops Campfire Circle",
+          "city": "San Francisco",
+          "category": "Learning",
+          "description": "Free daily ranger talks; all ages welcome.",
+          "url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+          "weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
     },
     {
       "name": "San Francisco Recreation & Parks",
@@ -1607,7 +1748,68 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health.",
+      "manual_events": [
+        {
+          "title": "New Year’s Eve – Samashti Vishnu Sahasranāma Archana",
+          "start": "2026-12-31T15:30:00-08:00",
+          "end": "2026-12-31T19:30:00-08:00",
+          "venue": "Chinmaya Sandeepany Ashram",
+          "city": "San Jose",
+          "category": "Community",
+          "url": "https://www.cmsj.org/events/"
+        },
+        {
+          "title": "Aradhana Puja of Sri Chandrasekharendra Saraswati (Sri Mahaperiyava) of Kanchi Kamoti Peetham",
+          "start": "2027-01-09T08:30:00-08:00",
+          "end": "2027-01-09T11:00:00-08:00",
+          "venue": "Chinmaya Sandeepany Ashram",
+          "city": "San Jose",
+          "category": "Community",
+          "url": "https://www.cmsj.org/events/"
+        },
+        {
+          "title": "Monthly Shiva Puja",
+          "start": "2027-01-11T19:30:00-08:00",
+          "end": "2027-01-11T21:00:00-08:00",
+          "venue": "Chinmaya Sandeepany Ashram",
+          "city": "San Jose",
+          "category": "Community",
+          "url": "https://www.cmsj.org/events/"
+        },
+        {
+          "title": "Maha Shivaratri Celebrations",
+          "start": "2027-03-06T06:00:00-08:00",
+          "end": "2027-03-08T00:00:00-08:00",
+          "venue": "Chinmaya Sandeepany Ashram",
+          "city": "San Jose",
+          "category": "Community",
+          "url": "https://www.cmsj.org/events/"
+        }
+      ],
+      "manual_daily_series": [
+        {
+          "title": "Winter Discourse Series 2026 — Bhagavad Gita Chapter 2",
+          "start_date": "2026-12-28",
+          "end_date": "2026-12-30",
+          "start_time": "06:30",
+          "end_time": "10:00",
+          "venue": "Chinmaya Sandeepany Ashram",
+          "city": "San Jose",
+          "category": "Community",
+          "description": "Daily morning discourse series with meditation, discourses, bhajans and nama sankirtan.",
+          "url": "https://www.cmsj.org/events/",
+          "weekdays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
     },
     {
       "name": "Akhand Kirtani Jatha Bay Area Programs",
