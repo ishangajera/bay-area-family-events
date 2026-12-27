@@ -2,12 +2,13 @@
   "sources": [
     {
       "name": "510 Families",
-      "url": "https://www.510families.com/calendar/",
+      "url": "https://www.510families.com/calendar/rss/",
       "region": "East Bay",
-      "adapter": "510families_calendar",
+      "adapter": "510families_events_rss_probe",
       "enabled": true,
-      "validation": "calendar_page_adapter",
-      "community": "Family events"
+      "validation": "testing_events_manager_rss_endpoint",
+      "community": "Family events",
+      "feed_url": "https://www.510families.com/calendar/rss/"
     },
     {
       "name": "Contra Costa County Library Events",
