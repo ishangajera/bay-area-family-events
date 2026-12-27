@@ -650,6 +650,61 @@ def build_manual_fallback_events(source):
             day += timedelta(days=1)
     return out
 
+
+def merge_verified_fallback_events(automated, verified):
+    """Supplement partial live extraction with source-verified entries without duplicating sessions."""
+    merged = list(automated)
+
+    def identity(event):
+        title = re.sub(r"[^a-z0-9]+", " ", clean(event.get("title")).lower()).strip()
+        try:
+            start = date_parser.parse(str(event.get("start")))
+            day = start.date().isoformat()
+            has_time = bool(event.get("time_known", start.time() != datetime.min.time()))
+            clock = start.strftime("%H:%M") if has_time else ""
+        except (ValueError, TypeError, OverflowError):
+            return title, "", "", ""
+        venue = re.sub(r"[^a-z0-9]+", " ", clean(event.get("venue")).lower()).strip()
+        return title, day, clock, venue
+
+    for candidate in verified:
+        title, day, clock, venue = identity(candidate)
+        duplicate_index = None
+        for index, current in enumerate(merged):
+            c_title, c_day, c_clock, c_venue = identity(current)
+            if title != c_title or day != c_day:
+                continue
+            if venue and c_venue and venue != c_venue:
+                continue
+            # Keep genuinely separate timed sessions. If either record lacks a time,
+            # treat it as the same event and retain the verified time where available.
+            if clock and c_clock and clock != c_clock:
+                continue
+            duplicate_index = index
+            break
+
+        if duplicate_index is None:
+            merged.append(candidate)
+            continue
+
+        current = merged[duplicate_index]
+        combined = dict(candidate)
+        combined.update(current)  # preserve the live event's specific detail URL
+        for field in ("venue", "city", "description", "price", "min_age", "max_age"):
+            if not combined.get(field) and candidate.get(field):
+                combined[field] = candidate[field]
+        if (not current.get("time_known")) and candidate.get("time_known"):
+            combined["start"] = candidate["start"]
+            combined["time_known"] = True
+        if (not current.get("end")) and candidate.get("end"):
+            combined["end"] = candidate["end"]
+        if (not current.get("category") or current.get("category") == "Other") and candidate.get("category"):
+            combined["category"] = candidate["category"]
+        if len(clean(candidate.get("description"))) > len(clean(current.get("description"))):
+            combined["description"] = candidate["description"]
+        merged[duplicate_index] = combined
+    return merged
+
 def collect(source):
     started = time.time()
     events = []
@@ -764,6 +819,17 @@ def collect(source):
             if not events and source.get("adapter") not in ("gca_events", "bata_events", "seva_events"):
                 details = collect_detail_pages(source, soup)
                 if details: events, parser_used = details, "detail_pages"
+        # Always merge configured, source-verified entries with live results. A live
+        # parser returning one event must not suppress other verified events from the
+        # same publisher's calendar.
+        if events:
+            verified = build_manual_fallback_events(source)
+            if verified:
+                before = len(events)
+                events = merge_verified_fallback_events(events, verified)
+                status["verified_fallback_events_configured"] = len(verified)
+                status["verified_fallback_events_added"] = max(0, len(events) - before)
+                status["coverage_mode"] = "automated_plus_verified_fallback"
         status["found"] = len(events)
         status["parser"] = parser_used if events else "none"
         status["status"] = "ok" if events else "zero_events"
