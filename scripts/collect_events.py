@@ -36,7 +36,7 @@ def event_records(obj):
         for x in obj: yield from event_records(x)
     elif isinstance(obj, dict):
         typ = obj.get("@type", [])
-        if isinstance(typ, str): typ = [typ]
+        if not isinstance(typ, (list, tuple, set)): typ = [typ]
         if any(str(t).lower() == "event" for t in typ):
             yield obj
         for value in obj.values():
@@ -550,20 +550,29 @@ def collect(source):
         "http_status": None, "parser": None, "duration_seconds": 0, "error": None}
     try:
         if source.get("adapter") == "510families_events_rss_probe":
-            feed_url = source.get("feed_url") or "https://www.510families.com/calendar/rss/"
-            response = SESSION.get(feed_url, timeout=30)
-            status["url"] = feed_url
-            status["http_status"] = response.status_code
-            status["content_type"] = response.headers.get("content-type", "")
-            response.raise_for_status()
-            xml = response.text
-            status["feed_bytes"] = len(response.content)
-            status["feed_item_count"] = len(re.findall(r"<item\\b", xml, re.I))
-            status["feed_root"] = re.search(r"<\\s*([A-Za-z0-9:_-]+)", xml).group(1) if re.search(r"<\\s*([A-Za-z0-9:_-]+)", xml) else "unknown"
-            first_item = re.search(r"<item\\b[\\s\\S]*?</item\\s*>", xml, re.I)
-            status["feed_first_item_sample"] = first_item.group(0)[:2400] if first_item else xml[:2400]
+            feed_urls = source.get("feed_urls") or [
+                "https://www.510families.com/calendar/rss/",
+                "https://www.510families.com/events/feed/",
+                "https://www.510families.com/feed/",
+            ]
+            status["feed_probes"] = []
             events = []
             parser_used = "510families_events_rss_probe"
+            for feed_url in feed_urls:
+                try:
+                    response = SESSION.get(feed_url, timeout=20)
+                    probe = {"url": feed_url, "http_status": response.status_code,
+                        "content_type": response.headers.get("content-type", ""),
+                        "bytes": len(response.content)}
+                    status["feed_probes"].append(probe)
+                    if response.ok:
+                        xml = response.text
+                        probe["root"] = re.search(r"<\\s*([A-Za-z0-9:_-]+)", xml).group(1) if re.search(r"<\\s*([A-Za-z0-9:_-]+)", xml) else "unknown"
+                        probe["item_count"] = len(re.findall(r"<item\\b", xml, re.I))
+                        first_item = re.search(r"<item\\b[\\s\\S]*?</item\\s*>", xml, re.I)
+                        probe["first_item_sample"] = first_item.group(0)[:1800] if first_item else xml[:1800]
+                except requests.RequestException as exc:
+                    status["feed_probes"].append({"url": feed_url, "error": str(exc)[:180]})
         elif source.get("adapter") == "bibliocommons_rss":
             library_id = source.get("library_id")
             feed_params = ["size=200"]
