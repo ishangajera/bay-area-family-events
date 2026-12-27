@@ -764,7 +764,7 @@
     },
     {
       "name": "Children's Creativity Museum",
-      "url": "https://creativity.org/events/",
+      "url": "https://creativity.org/",
       "region": "San Francisco",
       "adapter": "auto",
       "enabled": true,
