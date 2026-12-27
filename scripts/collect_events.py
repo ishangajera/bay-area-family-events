@@ -565,12 +565,11 @@ def collect(source):
                         "content_type": response.headers.get("content-type", ""),
                         "bytes": len(response.content)}
                     status["feed_probes"].append(probe)
-                    if response.ok:
-                        xml = response.text
-                        probe["root"] = re.search(r"<\\s*([A-Za-z0-9:_-]+)", xml).group(1) if re.search(r"<\\s*([A-Za-z0-9:_-]+)", xml) else "unknown"
-                        probe["item_count"] = len(re.findall(r"<item\\b", xml, re.I))
-                        first_item = re.search(r"<item\\b[\\s\\S]*?</item\\s*>", xml, re.I)
-                        probe["first_item_sample"] = first_item.group(0)[:1800] if first_item else xml[:1800]
+                    xml = response.text
+                    probe["root"] = re.search(r"<\s*([A-Za-z0-9:_-]+)", xml).group(1) if re.search(r"<\s*([A-Za-z0-9:_-]+)", xml) else "unknown"
+                    probe["item_count"] = len(re.findall(r"<item\b", xml, re.I))
+                    first_item = re.search(r"<item\b[\s\S]*?</item\s*>", xml, re.I)
+                    probe["first_item_sample"] = first_item.group(0)[:1800] if first_item else xml[:1800]
                 except requests.RequestException as exc:
                     status["feed_probes"].append({"url": feed_url, "error": str(exc)[:180]})
         elif source.get("adapter") == "bibliocommons_rss":
