@@ -8,7 +8,89 @@
       "enabled": true,
       "validation": "testing_events_manager_rss_endpoint",
       "community": "Family events",
-      "feed_url": "https://www.510families.com/calendar/rss/"
+      "feed_url": "https://www.510families.com/calendar/rss/",
+      "manual_events": [
+        {
+          "title": "Open Jump",
+          "start": "2026-12-28T10:30:00-08:00",
+          "end": "2026-12-28T12:30:00-08:00",
+          "venue": "Pump It Up",
+          "category": "Sports & play",
+          "url": "https://www.510families.com/calendar/2026-12-28/"
+        },
+        {
+          "title": "Toddler Art",
+          "start": "2026-12-28T10:30:00-08:00",
+          "end": "2026-12-28T11:00:00-08:00",
+          "venue": "North Branch | Berkeley Public Library",
+          "city": "Berkeley",
+          "category": "Arts & crafts",
+          "url": "https://www.510families.com/calendar/2026-12-28/"
+        },
+        {
+          "title": "Tot Splash (Ages 7 and Under)",
+          "start": "2026-12-28T11:00:00-08:00",
+          "end": "2026-12-28T12:00:00-08:00",
+          "venue": "Richmond Plunge",
+          "city": "Richmond",
+          "category": "Sports & play",
+          "url": "https://www.510families.com/calendar/2026-12-28/"
+        },
+        {
+          "title": "Free Faux Ice Skating",
+          "start": "2026-12-28T12:00:00-08:00",
+          "end": "2026-12-28T19:00:00-08:00",
+          "venue": "Chase Center",
+          "city": "San Francisco",
+          "category": "Sports & play",
+          "price": "Free",
+          "url": "https://www.510families.com/calendar/2026-12-28/"
+        },
+        {
+          "title": "Build It Day",
+          "start": "2026-12-28T13:00:00-08:00",
+          "end": "2026-12-28T15:00:00-08:00",
+          "venue": "Castro Valley Library",
+          "city": "Castro Valley",
+          "category": "Learning",
+          "url": "https://www.510families.com/calendar/2026-12-28/"
+        },
+        {
+          "title": "Games Galore Retro Edition",
+          "start": "2026-12-28T13:00:00-08:00",
+          "end": "2026-12-28T15:00:00-08:00",
+          "venue": "Central Library | Berkeley Public Library",
+          "city": "Berkeley",
+          "category": "Sports & play",
+          "url": "https://www.510families.com/calendar/2026-12-28/"
+        },
+        {
+          "title": "Whimsy Winter Wonderland",
+          "start": "2026-12-28T14:00:00-08:00",
+          "end": "2026-12-28T17:00:00-08:00",
+          "venue": "Whimsy Willow",
+          "category": "Festivals",
+          "url": "https://www.510families.com/calendar/2026-12-28/"
+        },
+        {
+          "title": "Family Storytime",
+          "start": "2026-12-28T17:15:00-08:00",
+          "end": "2026-12-28T17:45:00-08:00",
+          "venue": "San Pablo Public Library",
+          "city": "San Pablo",
+          "category": "Storytime",
+          "url": "https://www.510families.com/calendar/2026-12-28/"
+        },
+        {
+          "title": "Monday Evening Storytime",
+          "start": "2026-12-28T18:30:00-08:00",
+          "end": "2026-12-28T19:00:00-08:00",
+          "venue": "Central Library | Berkeley Public Library",
+          "city": "Berkeley",
+          "category": "Storytime",
+          "url": "https://www.510families.com/calendar/2026-12-28/"
+        }
+      ]
     },
     {
       "name": "Contra Costa County Library Events",
@@ -174,7 +256,38 @@
       "adapter": "auto",
       "enabled": true,
       "validation": "official_programs_and_events_page",
-      "community": "Attraction & family events"
+      "community": "Attraction & family events",
+      "manual_daily_series": [
+        {
+          "title": "Glowfari",
+          "start_date": "2026-11-06",
+          "end_date": "2027-01-31",
+          "start_time": "16:30",
+          "end_time": "21:00",
+          "venue": "Oakland Zoo",
+          "city": "Oakland",
+          "category": "Family",
+          "description": "Family-friendly lantern festival. Advance timed tickets are required. Operating schedule excludes published closure dates.",
+          "url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+          "exclude_dates": [
+            "2026-11-09",
+            "2026-11-10",
+            "2026-11-16",
+            "2026-11-17",
+            "2026-11-26",
+            "2026-12-24",
+            "2026-12-25",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-11",
+            "2027-01-12",
+            "2027-01-18",
+            "2027-01-19",
+            "2027-01-25",
+            "2027-01-26"
+          ]
+        }
+      ]
     },
     {
       "name": "Alameda County Library – All Events",
@@ -248,7 +361,20 @@
         "free"
       ],
       "community": "Library",
-      "notes": "Communico/LibNet list view over a rolling 90-day window; grid view was mostly JavaScript and not extractable."
+      "notes": "Communico/LibNet list view over a rolling 90-day window; grid view was mostly JavaScript and not extractable.",
+      "manual_events": [
+        {
+          "title": "TK-3 Family Reading Celebration @The Freight!",
+          "start": "2027-01-12T17:30:00-08:00",
+          "end": "2027-01-12T20:00:00-08:00",
+          "venue": "The Freight",
+          "city": "Berkeley",
+          "category": "Family",
+          "min_age": 5,
+          "max_age": 8,
+          "url": "https://berkeleypubliclibrary.libnet.info/event/18254181"
+        }
+      ]
     },
     {
       "name": "San Leandro Public Library – Events",
@@ -299,7 +425,18 @@
       "validation": "js_rendered_no_public_feed",
       "community": "Indian community",
       "locality": "Telugu",
-      "notes": "Official events page returns a 4 KB JavaScript shell with no event links to non-browser clients; monitored but requires a public RSS/API or rendered-page adapter."
+      "notes": "Official events page returns a 4 KB JavaScript shell with no event links to non-browser clients; monitored but requires a public RSS/API or rendered-page adapter.",
+      "manual_events": [
+        {
+          "title": "Sankranti Sambaralu 2027",
+          "start": "2027-01-24T11:00:00-08:00",
+          "end": "2027-01-24T21:00:00-08:00",
+          "venue": "India Community Center",
+          "city": "Milpitas",
+          "category": "Community",
+          "url": "https://www.bata.org/events"
+        }
+      ]
     },
     {
       "name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
@@ -1499,7 +1636,18 @@
       "region": "Bay Area",
       "community": "Kids workshops",
       "enabled": true,
-      "validation": "official_kids_workshops"
+      "validation": "official_kids_workshops",
+      "manual_events": [
+        {
+          "title": "Claw Machine Bank — Kids Workshop",
+          "start": "2027-01-02T09:00:00-08:00",
+          "venue": "The Home Depot (participating stores)",
+          "category": "Kids workshop",
+          "min_age": 5,
+          "max_age": 12,
+          "url": "https://www.homedepot.com/c/kids-workshop"
+        }
+      ]
     },
     {
       "name": "Lowe's Kids Club Workshops",
@@ -1508,7 +1656,17 @@
       "region": "Bay Area",
       "community": "Kids workshops",
       "enabled": true,
-      "validation": "official_kids_workshops"
+      "validation": "official_kids_workshops",
+      "manual_events": [
+        {
+          "title": "Winter Play Lodge — Kids Club Workshop",
+          "start": "2027-01-16T10:00:00-08:00",
+          "end": "2027-01-16T13:00:00-08:00",
+          "venue": "Lowe's (participating stores)",
+          "category": "Kids workshop",
+          "url": "https://www.lowes.com/diy-projects-and-ideas/workshops"
+        }
+      ]
     }
   ]
 }
