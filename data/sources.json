@@ -695,7 +695,25 @@
       "validation": "official_upcoming_events_page",
       "community": "Hindu temple",
       "locality": "Swaminarayan",
-      "notes": "Use the official San Jose upcoming-events page rather than the mandir homepage; site may still rate-limit automated requests."
+      "notes": "Use the official San Jose upcoming-events page rather than the mandir homepage; site may still rate-limit automated requests.",
+      "manual_daily_series": [
+        {
+          "title": "Satsang Sabha",
+          "start_date": "2027-01-02",
+          "end_date": "2027-01-31",
+          "start_time": "16:00",
+          "end_time": "18:30",
+          "venue": "BAPS Shri Swaminarayan Mandir, San Jose",
+          "city": "San Jose",
+          "category": "Community",
+          "description": "Weekly spiritual assembly; official BAPS page lists Saturdays and Sundays, 4:00–6:30 PM. Primarily Gujarati and English; all are welcome.",
+          "url": "https://www.baps.org/sanjose/activities/satsang-sabha",
+          "weekdays": [
+            5,
+            6
+          ]
+        }
+      ]
     },
     {
       "name": "Veda Temple – Milpitas",
@@ -1135,7 +1153,54 @@
         "crafts",
         "festival"
       ],
-      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation.",
+      "manual_daily_series": [
+        {
+          "title": "Saturday Science — Drop-in Science Workshop for Families",
+          "start_date": "2027-01-02",
+          "end_date": "2027-01-30",
+          "start_time": "10:30",
+          "end_time": "11:30",
+          "venue": "Randall Museum, 199 Museum Way",
+          "city": "San Francisco",
+          "category": "Learning",
+          "description": "Family drop-in science workshop listed on the museum's official events calendar.",
+          "url": "https://randallmuseum.org/randall-museum-events/",
+          "weekdays": [
+            5
+          ]
+        },
+        {
+          "title": "Meet an Animal Ambassador",
+          "start_date": "2027-01-02",
+          "end_date": "2027-01-30",
+          "start_time": "11:30",
+          "end_time": "12:30",
+          "venue": "Randall Museum, 199 Museum Way",
+          "city": "San Francisco",
+          "category": "Learning",
+          "description": "Free live animal presentation for visitors of all ages; official page lists every Saturday.",
+          "url": "https://randallmuseum.org/meet-an-animal-ambassador/",
+          "weekdays": [
+            5
+          ]
+        },
+        {
+          "title": "Afternoon Art — Saturday Drop-in Art Workshop for Families",
+          "start_date": "2027-01-02",
+          "end_date": "2027-01-30",
+          "start_time": "13:00",
+          "end_time": "16:00",
+          "venue": "Randall Museum, 199 Museum Way",
+          "city": "San Francisco",
+          "category": "Arts & crafts",
+          "description": "Family Saturday drop-in art workshop listed on the museum's official events calendar.",
+          "url": "https://randallmuseum.org/afternoon-art/",
+          "weekdays": [
+            5
+          ]
+        }
+      ]
     },
     {
       "name": "MOCHA Museum of Children's Art",
@@ -1155,7 +1220,57 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health.",
+      "manual_daily_series": [
+        {
+          "title": "MOCHA Open Studio",
+          "start_date": "2027-01-02",
+          "end_date": "2027-01-31",
+          "start_time": "10:00",
+          "end_time": "14:00",
+          "venue": "Museum of Children's Art, 1221 Broadway LL-49",
+          "city": "Oakland",
+          "category": "Arts & crafts",
+          "description": "Open Studio for children ages 0–10; the official page lists Tue–Fri and 1st/3rd Saturdays, and says closure is through the end of 2026.",
+          "url": "https://www.mocha.org/openstudio",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "MOCHA Open Studio",
+          "start_date": "2027-01-02",
+          "end_date": "2027-01-02",
+          "start_time": "10:00",
+          "end_time": "14:00",
+          "venue": "Museum of Children's Art, 1221 Broadway LL-49",
+          "city": "Oakland",
+          "category": "Arts & crafts",
+          "description": "First Saturday Open Studio; official page lists 1st and 3rd Saturdays.",
+          "url": "https://www.mocha.org/openstudio",
+          "weekdays": [
+            5
+          ]
+        },
+        {
+          "title": "MOCHA Open Studio",
+          "start_date": "2027-01-16",
+          "end_date": "2027-01-16",
+          "start_time": "10:00",
+          "end_time": "14:00",
+          "venue": "Museum of Children's Art, 1221 Broadway LL-49",
+          "city": "Oakland",
+          "category": "Arts & crafts",
+          "description": "Third Saturday Open Studio; official page lists 1st and 3rd Saturdays.",
+          "url": "https://www.mocha.org/openstudio",
+          "weekdays": [
+            5
+          ]
+        }
+      ]
     },
     {
       "name": "Children's Creativity Museum",
@@ -1550,7 +1665,18 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health.",
+      "manual_events": [
+        {
+          "title": "MLK Day of Service",
+          "start": "2027-01-18T00:00:00-08:00",
+          "venue": "Multiple project sites across Oakland",
+          "city": "Oakland",
+          "category": "Community",
+          "description": "Official City of Oakland listing. Individual project dates and times vary by site; check the official event page for the project map and registration.",
+          "url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service"
+        }
+      ]
     },
     {
       "name": "San Leandro City Calendar",
