@@ -611,11 +611,12 @@ def build_manual_fallback_events(source):
         start_raw = seed.get("start")
         if day_override:
             start_raw = day_override.isoformat() + "T" + seed.get("start_time", "00:00")
+        end_raw = seed.get("end") or (day_override.isoformat() + "T" + seed["end_time"] if day_override and seed.get("end_time") else None)
         if not start_raw: return
         try:
             start_dt = date_parser.parse(str(start_raw))
             if start_dt.tzinfo is None: start_dt = start_dt.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
-            end_dt = date_parser.parse(str(seed.get("end"))) if seed.get("end") else None
+            end_dt = date_parser.parse(str(end_raw)) if end_raw else None
             if end_dt and end_dt.tzinfo is None: end_dt = end_dt.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
             if (end_dt or start_dt).date() < today: return
         except (ValueError, TypeError, OverflowError): return
@@ -926,7 +927,7 @@ def main():
     total = len(statuses)
     zero = sum(s["status"] == "zero_events" for s in statuses)
     dynamic = sum(s["status"] == "dynamic_content" for s in statuses)
-    errors = sum(s["status"] in ("blocked", "http_error", "parse_error") for s in statuses)
+    errors = sum(s["status"] in ("blocked", "http_error", "parse_error") or s.get("automation_status") in ("blocked", "http_error", "parse_error") for s in statuses)
     automated_healthy = sum(s["status"] == "ok" for s in statuses)
     seeded = sum(s["status"] == "seeded" for s in statuses)
     healthy = automated_healthy + seeded
