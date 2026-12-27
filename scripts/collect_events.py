@@ -783,6 +783,17 @@ def collect(source):
             status["status"] = "dynamic_content"
             status["error"] = "BATA page returned a small JavaScript shell with no event links; no public feed/API was exposed to the collector."
         status["duration_seconds"] = round(time.time() - started, 2)
+        if not events:
+            fallback = build_manual_fallback_events(source)
+            if fallback:
+                status["automation_status"] = status["status"]
+                status["status"] = "seeded"
+                status["found"] = len(fallback)
+                status["parser"] = "manual_verified_fallback"
+                status["coverage_mode"] = "manual_fallback"
+                status["error"] = "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
+                status["duration_seconds"] = round(time.time() - started, 2)
+                return fallback, status
         return events, status
     except requests.RequestException as exc:
         status["status"] = "blocked" if status["http_status"] in (403, 406, 429) else "http_error"
