@@ -471,37 +471,39 @@ def discover_community_event_urls(soup, source, base_url):
 
 
 def parse_510_calendar(soup, source, page_url):
-    """Parse 510 Families' date-grouped calendar, where each event inherits its day heading."""
+    """Parse the live 510 Families Events Manager calendar grouped under day headings."""
     out, seen = [], set()
     current_day = None
-    headings = soup.find_all(["h2", "h3", "h4"])
-    for heading in headings:
+    for heading in soup.find_all(["h2", "h3", "h4"]):
         heading_text = clean(heading.get_text(" ", strip=True))
         day = extract_date(heading_text)
         if day:
             current_day = day
             continue
-        if not current_day or len(heading_text) < 5:
-            continue
         link = heading.find("a", href=True)
-        if not link:
+        if not current_day or not link:
             continue
         title = clean(link.get_text(" ", strip=True))
-        if not title or title.lower() in {"events", "calendar", "view all", "more"}:
+        if len(title) < 4 or title.lower() in {"events", "calendar", "view all", "more"}:
             continue
         href = urljoin(page_url, link["href"])
-        if href in seen:
+        if href in seen or "/quickview/" in urlparse(href).path.lower():
             continue
         seen.add(href)
-        nearby = []
-        node = heading
+
+        # Event Manager places title, time and venue in a card/container, not
+        # necessarily as siblings of the heading. Walk up to the nearest useful card.
+        detail = ""
+        container = heading
         for _ in range(4):
-            node = node.find_next_sibling()
-            if node is None or getattr(node, "name", None) in ("h2", "h3", "h4"):
+            if getattr(container, "parent", None) is None:
                 break
-            if getattr(node, "get_text", None):
-                nearby.append(clean(node.get_text(" ", strip=True)))
-        detail = " ".join(nearby)
+            container = container.parent
+            candidate = clean(container.get_text(" ", strip=True))
+            if len(candidate) > len(title) and len(candidate) <= 1400:
+                detail = candidate
+                if re.search(r"\b\d{1,2}(?::\d{2})?\s*(?:AM|PM)\b", candidate, re.I):
+                    break
         time_match = re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\b", detail, re.I)
         start_value = current_day
         if time_match:
@@ -515,21 +517,24 @@ def parse_510_calendar(soup, source, page_url):
             except (ValueError, TypeError):
                 pass
         venue = ""
-        for sibling in heading.find_next_siblings(limit=4):
-            if getattr(sibling, "name", None) in ("h2", "h3", "h4"):
+        for a in container.find_all("a", href=True):
+            label = clean(a.get_text(" ", strip=True))
+            if label and label != title and not any(w in label.lower() for w in ("register", "tickets", "details", "view all")):
+                venue = label
                 break
-            anchors = sibling.find_all("a", href=True) if getattr(sibling, "find_all", None) else []
-            for a in anchors:
-                label = clean(a.get_text(" ", strip=True))
-                if label and label != title and not any(w in label.lower() for w in ("register", "tickets", "details")):
-                    venue = label
-                    break
-            if venue: break
+        category = "Other"
+        text_for_classification = (title + " " + detail).lower()
+        if re.search(r"story ?time|story time|book read", text_for_classification): category = "Storytime"
+        elif re.search(r"art|craft|weav|paint|make.?and.?take", text_for_classification): category = "Arts & crafts"
+        elif re.search(r"science|stem|robot|build it|museum|planetarium", text_for_classification): category = "Learning"
+        elif re.search(r"skate|splash|jump|hike|sports|play", text_for_classification): category = "Sports & play"
+        elif re.search(r"festival|wonderland|holiday|kwanzaa|christmas", text_for_classification): category = "Festivals"
+        elif re.search(r"music|concert|dance", text_for_classification): category = "Music"
         key = title.lower() + "|" + current_day + "|" + href
         out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
             "description": detail[:900], "start": start_value, "end": None, "time_known": bool(time_match),
             "venue": venue, "city": source.get("locality", ""), "region": source.get("region", "East Bay"),
-            "lat": None, "lon": None, "category": "Other", "min_age": None, "max_age": None,
+            "lat": None, "lon": None, "category": category, "min_age": None, "max_age": None,
             "price": "", "community": source.get("community", ""), "source_name": source["name"],
             "source_url": href, "registration_url": href})
     return out
@@ -540,19 +545,7 @@ def collect(source):
         "community": source.get("community"), "found": 0, "status": "unknown",
         "http_status": None, "parser": None, "duration_seconds": 0, "error": None}
     try:
-        if source.get("adapter") == "510families_calendar":
-            feed_url = "https://www.510families.com/calendar.ics"
-            response = SESSION.get(feed_url, timeout=30)
-            status["url"] = feed_url
-            status["http_status"] = response.status_code
-            response.raise_for_status()
-            status["feed_event_blocks"] = len(re.findall(r"BEGIN:VEVENT", response.text, re.I))
-            if "BEGIN:VCALENDAR" not in response.text:
-                raise ValueError("Expected an Events Manager iCalendar feed at /calendar.ics; response was not VCALENDAR")
-            events = parse_ical_feed(response.text, source, feed_url, include_all=True)
-            parser_used = "events_manager_ical"
-            status["coverage"] = "full_feed"
-        elif source.get("adapter") == "bibliocommons_rss":
+        if source.get("adapter") == "bibliocommons_rss":
             library_id = source.get("library_id")
             feed_params = ["size=200"]
             if source.get("branch_code"): feed_params.append("locations=" + source["branch_code"])
