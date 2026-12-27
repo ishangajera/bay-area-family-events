@@ -656,7 +656,17 @@ def collect(source):
         status["found"] = len(events)
         status["parser"] = parser_used if events else "none"
         status["status"] = "ok" if events else "zero_events"
-        if not events and source.get("adapter") in ("retail_event_cards", "510families_calendar", "510families_events_rss_probe"): 
+        if not events and source.get("adapter") == "510families_events_rss_probe":
+            probes = status.get("feed_probes", [])
+            primary = probes[0] if probes else {}
+            status["http_status"] = primary.get("http_status")
+            if primary.get("http_status") in (403, 406, 429):
+                status["status"] = "blocked"
+                status["error"] = "The official Events Manager RSS route is blocked by the site's access challenge (HTTP 403). The /events/feed/ candidate returned 404; /feed/ is the editorial WordPress feed, not the event calendar. A site-provided public feed or permission change is needed; no access-control workaround is used."
+            else:
+                status["status"] = "dynamic_content"
+                status["error"] = "No verified public event feed was available from the tested official RSS routes."
+        elif not events and source.get("adapter") in ("retail_event_cards", "510families_calendar"):
             status["status"] = "dynamic_content"
             status["error"] = "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter."
         if not events and source.get("adapter") == "libnet":
