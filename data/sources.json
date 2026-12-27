@@ -694,22 +694,66 @@
       "enabled": true,
       "validation": "official_upcoming_events_page",
       "community": "Hindu temple",
-      "locality": "Swaminarayan",
+      "locality": "Milpitas",
       "notes": "Use the official San Jose upcoming-events page rather than the mandir homepage; site may still rate-limit automated requests.",
       "manual_daily_series": [
         {
+          "title": "Bal Gujarati Classes",
+          "start_date": "2027-01-03",
+          "end_date": "2027-01-31",
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "venue": "BAPS Shri Swaminarayan Mandir, 1430 California Circle",
+          "city": "Milpitas",
+          "category": "Learning",
+          "description": "Weekly Sunday children's Gujarati class listed in the official mandir weekly assembly schedule.",
+          "url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+          "weekdays": [
+            6
+          ]
+        },
+        {
+          "title": "Bal Music Classes (Keyboard / Tabla)",
+          "start_date": "2027-01-03",
+          "end_date": "2027-01-31",
+          "start_time": "14:00",
+          "end_time": "14:45",
+          "venue": "BAPS Shri Swaminarayan Mandir, 1430 California Circle",
+          "city": "Milpitas",
+          "category": "Music",
+          "description": "Weekly Sunday children's music class listed in the official mandir weekly assembly schedule.",
+          "url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+          "weekdays": [
+            6
+          ]
+        },
+        {
+          "title": "Bal Sabha",
+          "start_date": "2027-01-03",
+          "end_date": "2027-01-31",
+          "start_time": "16:30",
+          "end_time": "18:00",
+          "venue": "BAPS Shri Swaminarayan Mandir, 1430 California Circle",
+          "city": "Milpitas",
+          "category": "Community",
+          "description": "Weekly Sunday children's assembly listed in the official mandir weekly assembly schedule.",
+          "url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+          "weekdays": [
+            6
+          ]
+        },
+        {
           "title": "Satsang Sabha",
-          "start_date": "2027-01-02",
+          "start_date": "2027-01-03",
           "end_date": "2027-01-31",
           "start_time": "16:00",
           "end_time": "18:30",
-          "venue": "BAPS Shri Swaminarayan Mandir, San Jose",
-          "city": "San Jose",
+          "venue": "BAPS Shri Swaminarayan Mandir, 1430 California Circle",
+          "city": "Milpitas",
           "category": "Community",
-          "description": "Weekly spiritual assembly; official BAPS page lists Saturdays and Sundays, 4:00–6:30 PM. Primarily Gujarati and English; all are welcome.",
-          "url": "https://www.baps.org/sanjose/activities/satsang-sabha",
+          "description": "Weekly Sunday spiritual assembly listed in the official mandir weekly schedule.",
+          "url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
           "weekdays": [
-            5,
             6
           ]
         }
@@ -829,7 +873,22 @@
       "enabled": true,
       "validation": "pending",
       "community": "Sikh gurdwara",
-      "locality": "Milpitas"
+      "locality": "Milpitas",
+      "manual_daily_series": [
+        {
+          "title": "Weekly Samagam",
+          "start_date": "2027-01-02",
+          "end_date": "2027-01-30",
+          "venue": "Gurdwara Sahib Singh Sabha, 362 South Milpitas Blvd",
+          "city": "Milpitas",
+          "category": "Community",
+          "description": "Weekly Saturday Samagam. The official page does not publish a start time; displayed as time not specified.",
+          "url": "https://milpitasgurdwarasahib.com/",
+          "weekdays": [
+            5
+          ]
+        }
+      ]
     },
     {
       "name": "Sikh Gurdwara Sahib – San Jose",
@@ -1649,11 +1708,11 @@
     },
     {
       "name": "Oakland City Events",
-      "url": "https://www.oaklandca.gov/events",
+      "url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service",
       "region": "East Bay",
       "adapter": "auto",
       "enabled": true,
-      "validation": "candidate",
+      "validation": "official_event_page_verified",
       "community": "City events",
       "locality": "Oakland",
       "priority": [
@@ -1668,12 +1727,43 @@
       "notes": "Candidate official calendar; validate URL and event extraction using collection health.",
       "manual_events": [
         {
-          "title": "MLK Day of Service",
-          "start": "2027-01-18T00:00:00-08:00",
-          "venue": "Multiple project sites across Oakland",
+          "title": "MLK Day of Service — North Oakland Senior Center",
+          "start": "2027-01-14T10:00:00-08:00",
+          "end": "2027-01-14T12:00:00-08:00",
+          "venue": "North Oakland Senior Center, 58th St",
           "city": "Oakland",
           "category": "Community",
-          "description": "Official City of Oakland listing. Individual project dates and times vary by site; check the official event page for the project map and registration.",
+          "description": "City-listed volunteer project. Registration and site details are on the official City of Oakland event page.",
+          "url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service"
+        },
+        {
+          "title": "MLK Day of Service — AAMLO",
+          "start": "2027-01-16T10:00:00-08:00",
+          "end": "2027-01-16T13:30:00-08:00",
+          "venue": "African American Museum and Library at Oakland, 14th St & Martin Luther King Jr Way",
+          "city": "Oakland",
+          "category": "Community",
+          "description": "City-listed volunteer project. Oakland Public Library also lists this AAMLO Day of Service event.",
+          "url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service"
+        },
+        {
+          "title": "MLK Day of Service — Bridgeview Trail and Pollinator Garden",
+          "start": "2027-01-17T09:00:00-08:00",
+          "end": "2027-01-17T11:00:00-08:00",
+          "venue": "Bridgeview Dr, Oakland",
+          "city": "Oakland",
+          "category": "Community",
+          "description": "City-listed volunteer project.",
+          "url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service"
+        },
+        {
+          "title": "MLK Day of Service — Allendale Park Community Garden",
+          "start": "2027-01-18T10:00:00-08:00",
+          "end": "2027-01-18T13:00:00-08:00",
+          "venue": "3711 Suter St, Oakland",
+          "city": "Oakland",
+          "category": "Community",
+          "description": "City-listed volunteer project.",
           "url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service"
         }
       ]
@@ -1876,7 +1966,55 @@
         "crafts",
         "festival"
       ],
-      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation.",
+      "manual_events": [
+        {
+          "title": "New Year Eve",
+          "start": "2026-12-31T23:30:00-08:00",
+          "end": "2027-01-01T00:30:00-08:00",
+          "venue": "Sri Siddhi Vinayaka Cultural Center, 40155 Blacow Rd",
+          "city": "Fremont",
+          "category": "Festivals",
+          "description": "New Year Eve temple program, listed on the temple's official daily schedule.",
+          "url": "https://www.svcctemple.org/SVCCTempleFremont/"
+        },
+        {
+          "title": "New Year",
+          "start": "2027-01-01T09:00:00-08:00",
+          "venue": "Sri Siddhi Vinayaka Cultural Center, 40155 Blacow Rd",
+          "city": "Fremont",
+          "category": "Festivals",
+          "description": "New Year temple program, 9 AM onward, listed on the temple's official calendar.",
+          "url": "https://www.svcctemple.org/SVCCTempleFremont/"
+        },
+        {
+          "title": "Sankranti / Pongal / Makara Vilakku",
+          "start": "2027-01-14T09:30:00-08:00",
+          "venue": "Sri Siddhi Vinayaka Cultural Center, 40155 Blacow Rd",
+          "city": "Fremont",
+          "category": "Festivals",
+          "description": "Temple festival observances at 9:30 AM and again from 6:30 PM onward; this entry is the morning session.",
+          "url": "https://www.svcctemple.org/SVCCTempleFremont/"
+        },
+        {
+          "title": "Sankranti / Pongal / Makara Vilakku — Evening",
+          "start": "2027-01-14T18:30:00-08:00",
+          "venue": "Sri Siddhi Vinayaka Cultural Center, 40155 Blacow Rd",
+          "city": "Fremont",
+          "category": "Festivals",
+          "description": "Evening temple festival observances from 6:30 PM onward.",
+          "url": "https://www.svcctemple.org/SVCCTempleFremont/"
+        },
+        {
+          "title": "Thai Poosam",
+          "start": "2027-01-22T18:30:00-08:00",
+          "venue": "Sri Siddhi Vinayaka Cultural Center, 40155 Blacow Rd",
+          "city": "Fremont",
+          "category": "Festivals",
+          "description": "Temple observance from 6:30 PM onward.",
+          "url": "https://www.svcctemple.org/SVCCTempleFremont/"
+        }
+      ]
     },
     {
       "name": "Fremont Hindu Temple",
@@ -1956,7 +2094,37 @@
         "crafts",
         "festival"
       ],
-      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation."
+      "notes": "Official event/calendar page located; successful automated extraction still needs confirmation.",
+      "manual_daily_series": [
+        {
+          "title": "Sri Venkateshwara Suprabhatam",
+          "start_date": "2027-01-02",
+          "end_date": "2027-01-30",
+          "start_time": "08:00",
+          "venue": "Balaji Matha Temple, 5004 N First St",
+          "city": "San Jose",
+          "category": "Community",
+          "description": "Weekly Saturday temple program listed on the official temple schedule.",
+          "url": "https://www.balajitemple.net/",
+          "weekdays": [
+            5
+          ]
+        },
+        {
+          "title": "Pooja and Aarti",
+          "start_date": "2027-01-03",
+          "end_date": "2027-01-31",
+          "start_time": "20:00",
+          "venue": "Balaji Matha Temple, 5004 N First St",
+          "city": "San Jose",
+          "category": "Community",
+          "description": "Weekly Sunday temple program listed on the official temple schedule.",
+          "url": "https://www.balajitemple.net/",
+          "weekdays": [
+            6
+          ]
+        }
+      ]
     },
     {
       "name": "Shirdi Sai Parivaar",
