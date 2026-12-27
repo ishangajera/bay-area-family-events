@@ -143,5 +143,20 @@
     "lat": 37.7886026,
     "lon": -122.204844,
     "display_name": "3711, Suter Street, Laurel, East Oakland, Oakland, Alameda County, California, 94619, United States"
+  },
+  "600 oddstad blvd, pacifica, ca": {
+    "lat": 37.58068,
+    "lon": -122.476224,
+    "display_name": "600, Oddstad Boulevard, Pacifica, San Mateo County, California, 94044, United States"
+  },
+  "20775 cabrillo highway, half moon bay, ca": {
+    "lat": 37.474579,
+    "lon": -122.4376179,
+    "display_name": "Cabrillo Highway North, Half Moon Bay, San Mateo County, California, 94019, United States"
+  },
+  "201 cantera way, san rafael, ca": {
+    "lat": 37.9904029,
+    "lon": -122.4574692,
+    "display_name": "201, Cantera Way, McNears Beach, San Rafael, Marin County, California, 94901, United States"
   }
 }
