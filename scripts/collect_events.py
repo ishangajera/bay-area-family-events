@@ -199,6 +199,64 @@ def parse_event_cards(soup, source, page_url):
             "source_url": href, "registration_url": href})
     return out
 
+def parse_heading_event_cards(soup, source, page_url):
+    """Fallback for server-rendered calendars whose event title is a heading, not a linked card."""
+    out, seen = [], set()
+    ignored = {"events", "upcoming events", "calendar", "special events", "today", "this week",
+               "more events", "view all events", "location", "hours", "contact", "search events"}
+    for heading in soup.find_all(["h2", "h3", "h4"]):
+        title = clean(heading.get_text(" ", strip=True))
+        if len(title) < 5 or len(title) > 180 or title.lower() in ignored:
+            continue
+        node, card_text, event_date = heading, "", None
+        for _ in range(7):
+            if not getattr(node, "parent", None): break
+            node = node.parent
+            candidate = clean(node.get_text(" ", strip=True))
+            if len(candidate) > 2200: break
+            if title.lower() not in candidate.lower(): continue
+            found_date = extract_date(candidate)
+            if found_date:
+                card_text, event_date = candidate, found_date
+                break
+        if not event_date or not card_text: continue
+        try:
+            day = date_parser.parse(event_date).date()
+            if day < datetime.now().date() - timedelta(days=2): continue
+        except (ValueError, TypeError, OverflowError): continue
+        link = heading.find("a", href=True)
+        if not link and node:
+            link = next((a for a in node.find_all("a", href=True)
+                         if len(clean(a.get_text(" ", strip=True))) > 3
+                         and any(x in urlparse(urljoin(page_url, a["href"])).path.lower()
+                                 for x in ("/event", "/program", "/class", "/calendar"))), None)
+        href = urljoin(page_url, link["href"]) if link else page_url
+        if href in seen: continue
+        seen.add(href)
+        tm = re.search(r"\\b(\\d{1,2})(?::(\\d{2}))?\\s*(AM|PM)\\b", card_text, re.I)
+        start_dt = datetime.combine(day, datetime.min.time())
+        if tm:
+            hour, minute = int(tm.group(1)), int(tm.group(2) or 0)
+            if tm.group(3).upper() == "PM" and hour != 12: hour += 12
+            if tm.group(3).upper() == "AM" and hour == 12: hour = 0
+            start_dt = start_dt.replace(hour=hour, minute=minute)
+        start_dt = start_dt.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
+        low = (title + " " + card_text).lower()
+        category = "Other"
+        if re.search(r"story ?time|storytime|reading|children.?s book", low): category = "Storytime"
+        elif re.search(r"craft|art|paint|make|color|colour", low): category = "Arts & crafts"
+        elif re.search(r"science|stem|robot|museum|nature|animal", low): category = "Learning"
+        elif re.search(r"family|kids|children|toddler|preschool", low): category = "Family"
+        key = title.lower() + "|" + start_dt.isoformat() + "|" + href
+        out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:14], "title": title,
+            "description": card_text[:900], "start": start_dt.isoformat(), "end": None,
+            "time_known": bool(tm), "venue": "", "city": source.get("locality", ""),
+            "region": source.get("region", "East Bay"), "lat": None, "lon": None,
+            "category": category, "min_age": None, "max_age": None, "price": "",
+            "community": source.get("community", ""), "source_name": source["name"],
+            "source_url": href, "registration_url": href})
+    return out
+
 def discover_event_links(soup, base_url):
     found = []
     for a in soup.find_all("a", href=True):
@@ -650,6 +708,9 @@ def collect(source):
             if not events:
                 events = parse_event_cards(soup, source, response.url)
                 parser_used = "html_cards"
+            if not events:
+                events = parse_heading_event_cards(soup, source, response.url)
+                if events: parser_used = "heading_date_cards"
             if not events and source.get("adapter") not in ("gca_events", "bata_events", "seva_events"):
                 details = collect_detail_pages(source, soup)
                 if details: events, parser_used = details, "detail_pages"
