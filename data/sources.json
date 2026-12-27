@@ -97,20 +97,20 @@
     },
     {
       "name": "South San Francisco Public Library Events",
-      "url": "https://www.ssf.net/departments/library/events",
+      "url": "https://www.ssfca.gov/Departments/Library/Library-Calendar",
       "region": "Peninsula",
-      "adapter": "jsonld",
+      "adapter": "auto",
       "enabled": true,
-      "validation": "pending",
+      "validation": "official_calendar_url_corrected",
       "community": "Library"
     },
     {
       "name": "Bay Area Discovery Museum Events",
       "url": "https://bayareadiscoverymuseum.org/events/",
       "region": "North Bay",
-      "adapter": "jsonld",
+      "adapter": "auto",
       "enabled": true,
-      "validation": "pending",
+      "validation": "official_events_page",
       "community": "Museum & science"
     },
     {
@@ -169,12 +169,12 @@
     },
     {
       "name": "Oakland Zoo Events",
-      "url": "https://www.oaklandzoo.org/events",
+      "url": "https://www.oaklandzoo.org/programs-and-events/",
       "region": "East Bay",
-      "adapter": "jsonld",
+      "adapter": "auto",
       "enabled": true,
-      "validation": "pending",
-      "community": "Attraction"
+      "validation": "official_programs_and_events_page",
+      "community": "Attraction & family events"
     },
     {
       "name": "Alameda County Library – All Events",
@@ -397,9 +397,9 @@
       "name": "Milpitas Library – Events",
       "url": "https://sccld.org/locations/milpitas/",
       "region": "South Bay",
-      "adapter": "bibliocommons_rss",
+      "adapter": "auto",
       "enabled": true,
-      "validation": "rss_adapter_configured",
+      "validation": "official_branch_upcoming_events_page",
       "community": "Library",
       "locality": "Milpitas",
       "notes": "Santa Clara County Library District branch page with upcoming events",
@@ -744,11 +744,11 @@
     },
     {
       "name": "MOCHA Museum of Children's Art",
-      "url": "https://mocha.org/events/",
+      "url": "https://www.mocha.org/calendar",
       "region": "East Bay",
       "adapter": "auto",
       "enabled": true,
-      "validation": "candidate",
+      "validation": "official_calendar_url_corrected",
       "community": "Museum & arts",
       "locality": "Oakland",
       "priority": [
@@ -1424,11 +1424,11 @@
     },
     {
       "name": "Chinmaya Mission San Jose",
-      "url": "https://www.chinmayamission.org/centers/sanjose",
+      "url": "https://www.cmsj.org/events/",
       "region": "South Bay",
       "adapter": "auto",
       "enabled": true,
-      "validation": "candidate",
+      "validation": "official_events_url_corrected",
       "community": "Hindu community",
       "locality": "San Jose",
       "priority": [
@@ -1485,12 +1485,12 @@
     },
     {
       "name": "Michaels Classes & Events",
-      "url": "https://www.michaels.com/events",
+      "url": "https://www.michaels.com/events-and-services",
       "adapter": "retail_event_cards",
       "region": "Bay Area",
       "community": "Kids crafts & classes",
       "enabled": true,
-      "validation": "official_events_page"
+      "validation": "official_events_and_services_page"
     },
     {
       "name": "The Home Depot Kids Workshops",
