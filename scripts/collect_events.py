@@ -604,7 +604,8 @@ def parse_510_calendar(soup, source, page_url):
 def build_manual_fallback_events(source):
     """Build explicitly configured, source-verified fallback entries when automated extraction fails."""
     out = []
-    today = datetime.now(ZoneInfo("America/Los_Angeles")).date()
+    now_local = datetime.now(ZoneInfo("America/Los_Angeles"))
+    today = now_local.date()
     def add(seed, day_override=None):
         title = clean(seed.get("title"))
         if not title: return
@@ -618,7 +619,9 @@ def build_manual_fallback_events(source):
             if start_dt.tzinfo is None: start_dt = start_dt.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
             end_dt = date_parser.parse(str(end_raw)) if end_raw else None
             if end_dt and end_dt.tzinfo is None: end_dt = end_dt.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
-            if (end_dt or start_dt).date() < today: return
+            if end_dt and end_dt < now_local: return
+            if not end_dt and start_dt.time() != datetime.min.time() and start_dt < now_local: return
+            if not end_dt and start_dt.date() < today: return
         except (ValueError, TypeError, OverflowError): return
         href = seed.get("url") or source.get("url")
         key = "|".join((title.lower(), start_dt.isoformat(), href))
@@ -641,7 +644,8 @@ def build_manual_fallback_events(source):
         closed = set(series.get("exclude_dates", []))
         day = max(today, first)
         while day <= last:
-            if day.isoformat() not in closed:
+            weekdays = series.get("weekdays")
+            if day.isoformat() not in closed and (weekdays is None or day.weekday() in weekdays):
                 add(series, day)
             day += timedelta(days=1)
     return out
