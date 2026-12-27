@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:45:31.262769+00:00",
+  "generated_at": "2026-12-27T17:46:35.631031+00:00",
   "events": [
     {
       "id": "60ccf9be86aec1",
@@ -4650,7 +4650,7 @@
     {
       "id": "63dca3059e0c7f",
       "title": "Pradosham - Rudraabhishekam",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Jan 4, 2027 Tue, Jan 19, 2027 Wed, Feb 3, 2027 Thu, Feb 18, 2027 Fri, Mar 5, 2027 Fri, Mar 19, 2027 Sat, Apr 3, 2027 Sat, Apr 17, 2027 Or sponsor every Pradosham - Rud",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam | Sri Sharadamba Temple (SEVA) Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Jan 4, 2027 Tue, Jan 19, 2027 Wed, Feb 3, 2027 Thu, Feb 18, 2027 Fri, Mar 5, 2027 Fri, Mar 19, 2027 Sat, Apr",
       "start": "2027-01-04T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -6148,7 +6148,7 @@
     {
       "id": "bc06457fa886c1",
       "title": "Poornima - Satyanarayana Pooja",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Poornima - Satyanarayana Pooja | Sri Sharadamba Temple (SEVA) Poornima - Satyanarayana Pooja Select a date below at 06:30 PM | SEVA Temple Milpitas The Satyanarayan Vratam (or Puja) is a popular Hindu religious ritual dedicated to Lord Vishnu in his",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Poornima - Satyanarayana Pooja Select a date below at 06:30 PM | SEVA Temple Milpitas The Satyanarayan Vratam (or Puja) is a popular Hindu religious ritual dedicated to Lord Vishnu in his form as Satyanarayan, the embodiment of \"Truth\" (Satya). Perf",
       "start": "2027-01-21T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -9256,12 +9256,34 @@
       "region": "East Bay",
       "community": "Family events",
       "found": 0,
-      "status": "blocked",
-      "http_status": 403,
-      "parser": null,
-      "duration_seconds": 0.09,
-      "error": "403 Client Error: Forbidden for url: https://www.510families.com/calendar/rss/",
-      "content_type": "text/html; charset=UTF-8"
+      "status": "dynamic_content",
+      "http_status": null,
+      "parser": "none",
+      "duration_seconds": 1.05,
+      "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter.",
+      "feed_probes": [
+        {
+          "url": "https://www.510families.com/calendar/rss/",
+          "http_status": 403,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 5672
+        },
+        {
+          "url": "https://www.510families.com/events/feed/",
+          "http_status": 404,
+          "content_type": "application/rss+xml; charset=UTF-8",
+          "bytes": 312062
+        },
+        {
+          "url": "https://www.510families.com/feed/",
+          "http_status": 200,
+          "content_type": "application/rss+xml; charset=UTF-8",
+          "bytes": 99499,
+          "root": "unknown",
+          "item_count": 0,
+          "first_item_sample": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>510 Families</title>\n\t<atom:link href=\"https://www.510families.com/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://www.510families.com/</link>\n\t<description>Fun With Kids in Oakland and Berkeley</description>\n\t<lastBuildDate>Wed, 23 Dec 2026 18:24:04 +0000</lastBuildDate>\n\t<language>en-US</language>\n\t<sy:updatePeriod>\n\thourly\t</sy:updatePeriod>\n\t<sy:updateFrequency>\n\t1\t</sy:updateFrequency>\n\t<generator>https://wordpress.org/?v=7.2</generator>\n\n<image>\n\t<url>https://www.510families.com/wp-content/uploads/2016/11/cropped-tiny-logo-32x32.jpg</url>\n\t<title>510 Families</title>\n\t<link>https://www.510families.com/</link>\n\t<width>32</width>\n\t<height>32</height>\n</image> \n\t<item>\n\t\t<title>Fun Things To Do in the East Bay this Weekend: Dec. 26 &#8211; 27</title>\n\t\t<link>https://www.510families.com/oakland-weekend-picks-for-kids/</link>\n\t\t\t\t\t<comments>https://www.510families.com/oakland-weekend-picks-for-kids/#respond</comments>\n\t\t\n\t\t<dc:creator><![CDATA[Tiffany Maxwell]]></dc:creator>\n\t\t<pubDate>Wed, 23 Dec 2026 17:00:18 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Sponsored]]></category>\n\t\t<category><![CDATA[Weekend Planner]]></category>\n\t\t<guid isPermaLink=\"false\">https://www.510families.com/?p=225991</guid>\n\n\t\t\t\t\t<description><![CDATA[<p>The weekend again? Every week, Tiffany, mom to three young ones, chooses her favorite activities and events.</p>\n<p>The post <a href=\"https://www.510famil"
+        }
+      ]
     },
     {
       "name": "Contra Costa County Library Events",
@@ -9272,7 +9294,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.64,
       "error": null
     },
     {
@@ -9284,7 +9306,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.65,
+      "duration_seconds": 0.34,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9297,7 +9319,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.62,
+      "duration_seconds": 0.69,
       "error": null
     },
     {
@@ -9309,7 +9331,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.67,
       "error": null
     },
     {
@@ -9321,7 +9343,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.29,
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -9333,7 +9355,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.2,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9346,7 +9368,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.77,
       "error": null
     },
     {
@@ -9358,7 +9380,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "libcal_html",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.41,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9371,7 +9393,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.38,
       "error": null
     },
     {
@@ -9383,7 +9405,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.83,
+      "duration_seconds": 1.18,
       "error": "404 Client Error: Not Found for url: https://www.ssfca.gov/departments/library/events"
     },
     {
@@ -9395,7 +9417,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.21,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9408,7 +9430,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 3.86,
+      "duration_seconds": 3.38,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9421,7 +9443,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.54,
+      "duration_seconds": 1.95,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9434,7 +9456,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.54,
+      "duration_seconds": 0.43,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9447,7 +9469,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.65,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9460,7 +9482,7 @@
       "status": "http_error",
       "http_status": 405,
       "parser": null,
-      "duration_seconds": 0.13,
+      "duration_seconds": 0.15,
       "error": "405 Client Error: Not Allowed for url: https://www.exploratorium.edu/visit/calendar"
     },
     {
@@ -9472,7 +9494,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.62,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9485,7 +9507,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9498,7 +9520,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.63,
+      "duration_seconds": 0.87,
       "error": null
     },
     {
@@ -9510,7 +9532,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.74,
+      "duration_seconds": 0.65,
       "error": null
     },
     {
@@ -9522,7 +9544,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.63,
+      "duration_seconds": 1.02,
       "error": null
     },
     {
@@ -9534,7 +9556,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.92,
+      "duration_seconds": 0.46,
       "error": "Communico/LibNet calendar shell did not expose event records; a public RSS/iCalendar feed may need to be enabled.",
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9547,7 +9569,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "civicplus_rss",
-      "duration_seconds": 0.53,
+      "duration_seconds": 0.35,
       "error": null
     },
     {
@@ -9559,7 +9581,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 3.93,
+      "duration_seconds": 4.25,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 1,
@@ -9574,7 +9596,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.77,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9587,7 +9609,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.54,
       "error": "BATA page returned a small JavaScript shell with no event links; no public feed/API was exposed to the collector.",
       "content_type": "text/html; charset=utf-8",
       "html_bytes": 4043,
@@ -9606,7 +9628,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.11,
+      "duration_seconds": 0.16,
       "error": "403 Client Error: Forbidden for url: https://www.baps.org/Global-Network/North-America/SanJose/Upcoming-Events.aspx"
     },
     {
@@ -9618,7 +9640,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.48,
       "error": null,
       "content_type": "text/html;charset=iso-8859-1"
     },
@@ -9631,7 +9653,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.3,
+      "duration_seconds": 1.29,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9644,7 +9666,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.39,
+      "duration_seconds": 0.7,
       "error": null,
       "content_type": "text/html"
     },
@@ -9657,7 +9679,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.18,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9670,7 +9692,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.43,
+      "duration_seconds": 3.25,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9683,7 +9705,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.17,
       "error": null,
       "content_type": "text/html;charset=utf-8"
     },
@@ -9696,7 +9718,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.25,
       "error": null,
       "content_type": "text/html"
     },
@@ -9709,7 +9731,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 2.37,
+      "duration_seconds": 2.68,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9722,7 +9744,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.59,
+      "duration_seconds": 0.83,
       "error": null
     },
     {
@@ -9734,7 +9756,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.36,
       "error": null,
       "content_type": "text/html"
     },
@@ -9747,7 +9769,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.26,
       "error": null,
       "content_type": "text/html;charset=ISO-8859-1"
     },
@@ -9760,7 +9782,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.32,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9773,7 +9795,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.3,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9786,7 +9808,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.34,
+      "duration_seconds": 0.42,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9799,7 +9821,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.13,
+      "duration_seconds": 1.43,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9812,7 +9834,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.08,
+      "duration_seconds": 1.31,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9825,7 +9847,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.33,
+      "duration_seconds": 1.35,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9838,7 +9860,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.22,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9851,7 +9873,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.1,
+      "duration_seconds": 1.06,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9864,7 +9886,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.34,
+      "duration_seconds": 0.4,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9877,7 +9899,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.56,
+      "duration_seconds": 0.75,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9890,7 +9912,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.32,
+      "duration_seconds": 0.53,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -9903,7 +9925,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 1.15,
+      "duration_seconds": 0.48,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9916,7 +9938,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.21,
+      "duration_seconds": 0.45,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9942,7 +9964,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.81,
+      "duration_seconds": 0.74,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9955,7 +9977,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.35,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -9968,7 +9990,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 0.47,
+      "duration_seconds": 0.42,
       "error": "404 Client Error: Not Found for url: https://www.mocha.org/events"
     },
     {
@@ -9980,7 +10002,7 @@
       "status": "http_error",
       "http_status": 404,
       "parser": null,
-      "duration_seconds": 1.16,
+      "duration_seconds": 0.57,
       "error": "404 Client Error: Not Found for url: https://creativity.org/events/"
     },
     {
@@ -9992,7 +10014,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.08,
+      "duration_seconds": 0.11,
       "error": "403 Client Error: Forbidden for url: https://museumca.org/events/"
     },
     {
@@ -10004,7 +10026,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.26,
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -10016,7 +10038,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 1.61,
+      "duration_seconds": 2.35,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10029,7 +10051,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.31,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10042,7 +10064,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.39,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10067,7 +10089,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.43,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10080,7 +10102,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.11,
+      "duration_seconds": 0.1,
       "error": "403 Client Error: Forbidden for url: https://www.parks.marincounty.gov/events"
     },
     {
@@ -10092,7 +10114,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.63,
+      "duration_seconds": 0.49,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10105,7 +10127,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.34,
+      "duration_seconds": 1.86,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10118,7 +10140,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.44,
+      "duration_seconds": 0.43,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10131,7 +10153,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.27,
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -10143,7 +10165,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.81,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10156,7 +10178,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.27,
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -10168,7 +10190,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.66,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10181,7 +10203,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.31,
+      "duration_seconds": 1.51,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10206,7 +10228,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.62,
+      "duration_seconds": 0.73,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10219,7 +10241,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.16,
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -10231,7 +10253,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.35,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10244,7 +10266,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 5.35,
+      "duration_seconds": 4.99,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10257,7 +10279,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.21,
+      "duration_seconds": 0.36,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10270,7 +10292,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.57,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10283,7 +10305,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.46,
+      "duration_seconds": 1.38,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10296,7 +10318,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 6.54,
+      "duration_seconds": 12.41,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10309,7 +10331,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.44,
+      "duration_seconds": 1.06,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10322,7 +10344,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.95,
+      "duration_seconds": 0.77,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10335,7 +10357,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.19,
+      "duration_seconds": 0.06,
       "error": null,
       "content_type": "text/html"
     },
@@ -10348,7 +10370,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.77,
+      "duration_seconds": 0.87,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10361,7 +10383,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.38,
       "error": null,
       "content_type": "text/html"
     },
@@ -10374,7 +10396,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "detail_pages",
-      "duration_seconds": 5.28,
+      "duration_seconds": 4.73,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10387,7 +10409,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -10397,12 +10419,11 @@
       "region": "South Bay",
       "community": "Hindu community",
       "found": 0,
-      "status": "zero_events",
-      "http_status": 200,
-      "parser": "none",
-      "duration_seconds": 0.35,
-      "error": null,
-      "content_type": "text/html"
+      "status": "http_error",
+      "http_status": null,
+      "parser": null,
+      "duration_seconds": 0.18,
+      "error": "HTTPSConnectionPool(host='www.chinmayamission.org', port=443): Max retries exceeded with url: /centers/sanjose (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
     },
     {
       "name": "Akhand Kirtani Jatha Bay Area Programs",
@@ -10413,7 +10434,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.54,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -10426,7 +10447,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 4.02,
+      "duration_seconds": 3.98,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 9,
@@ -10438,11 +10459,11 @@
       "region": "Bay Area",
       "community": "Kids workshops & family events",
       "found": 0,
-      "status": "parse_error",
+      "status": "dynamic_content",
       "http_status": 200,
-      "parser": null,
-      "duration_seconds": 5.28,
-      "error": "'int' object is not iterable",
+      "parser": "none",
+      "duration_seconds": 0.55,
+      "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter.",
       "content_type": "text/html;charset=utf-8"
     },
     {
@@ -10454,7 +10475,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.55,
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter.",
       "content_type": "text/html; charset=utf-8"
     },
@@ -10467,7 +10488,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.26,
       "error": "403 Client Error: Forbidden for url: https://www.homedepot.com/c/kids-workshop"
     },
     {
@@ -10479,7 +10500,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.18,
       "error": "403 Client Error: Forbidden for url: https://www.lowes.com/diy-projects-and-ideas/workshops"
     }
   ],
@@ -10487,10 +10508,10 @@
     "status": "degraded",
     "sources_total": 96,
     "sources_with_events": 41,
-    "sources_zero_events": 34,
-    "sources_with_errors": 18,
-    "sources_dynamic": 3,
-    "zero_event_ratio": 0.385,
+    "sources_zero_events": 33,
+    "sources_with_errors": 17,
+    "sources_dynamic": 5,
+    "zero_event_ratio": 0.396,
     "events_total": 444
   },
   "notes": "Only dated, linked event records are published. Zero-event sources require adapter review; confirm details with organizers."
