@@ -233,7 +233,7 @@ def parse_heading_event_cards(soup, source, page_url):
         href = urljoin(page_url, link["href"]) if link else page_url
         if href in seen: continue
         seen.add(href)
-        tm = re.search(r"\\b(\\d{1,2})(?::(\\d{2}))?\\s*(AM|PM)\\b", card_text, re.I)
+        tm = re.search(r"\b(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\b", card_text, re.I)
         start_dt = datetime.combine(day, datetime.min.time())
         if tm:
             hour, minute = int(tm.group(1)), int(tm.group(2) or 0)
