@@ -335,7 +335,112 @@
       "adapter": "jsonld",
       "enabled": true,
       "validation": "pending",
-      "community": "Museum & science"
+      "community": "Museum & science",
+      "manual_events": [
+        {
+          "title": "Storytime Science for Kids: Glow",
+          "start": "2027-01-02T12:00:00-08:00",
+          "end": "2027-01-02T13:00:00-08:00",
+          "venue": "Bechtel Gallery 3, Classroom 1606 — Pier 15",
+          "city": "San Francisco",
+          "category": "Storytime",
+          "min_age": 4,
+          "max_age": 8,
+          "description": "Storybook read-aloud followed by a related hands-on activity; recommended for families with young children.",
+          "url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sat"
+        },
+        {
+          "title": "Storytime Science for Kids: Glow",
+          "start": "2027-01-02T14:00:00-08:00",
+          "end": "2027-01-02T15:00:00-08:00",
+          "venue": "Bechtel Gallery 3, Classroom 1606 — Pier 15",
+          "city": "San Francisco",
+          "category": "Storytime",
+          "min_age": 4,
+          "max_age": 8,
+          "url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sat"
+        },
+        {
+          "title": "Storytime Science for Kids: Glow",
+          "start": "2027-01-03T12:00:00-08:00",
+          "end": "2027-01-03T13:00:00-08:00",
+          "venue": "Bechtel Gallery 3, Classroom 1606 — Pier 15",
+          "city": "San Francisco",
+          "category": "Storytime",
+          "min_age": 4,
+          "max_age": 8,
+          "url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sun"
+        },
+        {
+          "title": "Storytime Science for Kids: Glow",
+          "start": "2027-01-03T14:00:00-08:00",
+          "end": "2027-01-03T15:00:00-08:00",
+          "venue": "Bechtel Gallery 3, Classroom 1606 — Pier 15",
+          "city": "San Francisco",
+          "category": "Storytime",
+          "min_age": 4,
+          "max_age": 8,
+          "url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sun"
+        },
+        {
+          "title": "Storytime Science for Kids: Glow",
+          "start": "2027-01-09T12:00:00-08:00",
+          "end": "2027-01-09T13:00:00-08:00",
+          "venue": "Bechtel Gallery 3, Classroom 1606 — Pier 15",
+          "city": "San Francisco",
+          "category": "Storytime",
+          "min_age": 4,
+          "max_age": 8,
+          "url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sat"
+        },
+        {
+          "title": "Storytime Science for Kids: Glow",
+          "start": "2027-01-09T14:00:00-08:00",
+          "end": "2027-01-09T15:00:00-08:00",
+          "venue": "Bechtel Gallery 3, Classroom 1606 — Pier 15",
+          "city": "San Francisco",
+          "category": "Storytime",
+          "min_age": 4,
+          "max_age": 8,
+          "url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sat"
+        },
+        {
+          "title": "Saturday Cinema: Revel in the Light",
+          "start": "2027-01-09T13:00:00-08:00",
+          "end": "2027-01-09T13:30:00-08:00",
+          "venue": "Osher Gallery 1, Kanbar Forum — Pier 15",
+          "city": "San Francisco",
+          "category": "Arts & crafts",
+          "url": "https://www.exploratorium.edu/visit/calendar/saturday-cinema-revel-light"
+        },
+        {
+          "title": "Saturday Cinema: Revel in the Light",
+          "start": "2027-01-09T15:00:00-08:00",
+          "end": "2027-01-09T15:30:00-08:00",
+          "venue": "Osher Gallery 1, Kanbar Forum — Pier 15",
+          "city": "San Francisco",
+          "category": "Arts & crafts",
+          "url": "https://www.exploratorium.edu/visit/calendar/saturday-cinema-revel-light"
+        },
+        {
+          "title": "Exploratorium Girl Scout Day",
+          "start": "2027-01-23T10:00:00-08:00",
+          "end": "2027-01-23T17:00:00-08:00",
+          "venue": "Exploratorium, Pier 15",
+          "city": "San Francisco",
+          "category": "Learning",
+          "url": "https://www.exploratorium.edu/visit/calendar/exploratorium-girl-scout-day"
+        },
+        {
+          "title": "Curious Countdown",
+          "start": "2026-12-31T11:00:00-08:00",
+          "end": "2026-12-31T16:00:00-08:00",
+          "venue": "Exploratorium, Pier 15",
+          "city": "San Francisco",
+          "category": "Family",
+          "url": "https://www.exploratorium.edu/visit/calendar"
+        }
+      ]
     },
     {
       "name": "California Academy of Sciences Events",
@@ -544,7 +649,20 @@
       "validation": "pending",
       "community": "Indian community",
       "locality": "Milpitas",
-      "notes": "Community programs and cultural events"
+      "notes": "Community programs and cultural events",
+      "manual_events": [
+        {
+          "title": "Bay Area Math/Reasoning Champion",
+          "start": "2027-01-24T09:30:00-08:00",
+          "end": "2027-01-24T10:30:00-08:00",
+          "venue": "Fremont, Milpitas & Cupertino",
+          "city": "Bay Area",
+          "category": "Education",
+          "description": "Annual in-person math and reasoning competition for students in Grades 2–6. Official listing: $60.",
+          "price": "$60",
+          "url": "https://www.indiacc.org/bay-area-champion/"
+        }
+      ]
     },
     {
       "name": "Bay Area Telugu Association (BATA) – Events",
@@ -1077,7 +1195,19 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health.",
+      "manual_events": [
+        {
+          "title": "OMCA Architecture Walk and Talk",
+          "start": "2027-01-03T13:00:00-08:00",
+          "end": "2027-01-03T14:00:00-08:00",
+          "venue": "OMCA campus",
+          "city": "Oakland",
+          "category": "Learning",
+          "price": "Free",
+          "url": "https://museumca.org/events/list/"
+        }
+      ]
     },
     {
       "name": "Fine Arts Museums of San Francisco",
