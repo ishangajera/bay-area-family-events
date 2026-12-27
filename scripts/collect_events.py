@@ -145,6 +145,10 @@ def parse_event_cards(soup, source, page_url):
         lower_title = title.lower()
         if len(title) < 5 or len(title) > 180: continue
         if re.search(r"view all dates|find more events in", lower_title): continue
+        # Prevent branch/city headings and operational notices from becoming events.
+        locality = clean(source.get("locality", "")).lower()
+        if locality and lower_title.rstrip(" -|") == locality: continue
+        if re.search(r"\b(?:city hall|nonessential services|office closure|library closure|closed for)\b", lower_title, re.I): continue
         title = re.sub(r"(?i)\s*featured event\.?\s*", " ", title).strip()
         lower_title = title.lower()
         if lower_title in generic_titles or lower_title.startswith(generic_prefixes): continue
@@ -545,7 +549,22 @@ def collect(source):
         "community": source.get("community"), "found": 0, "status": "unknown",
         "http_status": None, "parser": None, "duration_seconds": 0, "error": None}
     try:
-        if source.get("adapter") == "bibliocommons_rss":
+        if source.get("adapter") == "510families_events_rss_probe":
+            feed_url = source.get("feed_url") or "https://www.510families.com/calendar/rss/"
+            response = SESSION.get(feed_url, timeout=30)
+            status["url"] = feed_url
+            status["http_status"] = response.status_code
+            status["content_type"] = response.headers.get("content-type", "")
+            response.raise_for_status()
+            xml = response.text
+            status["feed_bytes"] = len(response.content)
+            status["feed_item_count"] = len(re.findall(r"<item\\b", xml, re.I))
+            status["feed_root"] = re.search(r"<\\s*([A-Za-z0-9:_-]+)", xml).group(1) if re.search(r"<\\s*([A-Za-z0-9:_-]+)", xml) else "unknown"
+            first_item = re.search(r"<item\\b[\\s\\S]*?</item\\s*>", xml, re.I)
+            status["feed_first_item_sample"] = first_item.group(0)[:2400] if first_item else xml[:2400]
+            events = []
+            parser_used = "510families_events_rss_probe"
+        elif source.get("adapter") == "bibliocommons_rss":
             library_id = source.get("library_id")
             feed_params = ["size=200"]
             if source.get("branch_code"): feed_params.append("locations=" + source["branch_code"])
@@ -629,7 +648,7 @@ def collect(source):
         status["found"] = len(events)
         status["parser"] = parser_used if events else "none"
         status["status"] = "ok" if events else "zero_events"
-        if not events and source.get("adapter") in ("retail_event_cards", "510families_calendar"): 
+        if not events and source.get("adapter") in ("retail_event_cards", "510families_calendar", "510families_events_rss_probe"): 
             status["status"] = "dynamic_content"
             status["error"] = "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter."
         if not events and source.get("adapter") == "libnet":
