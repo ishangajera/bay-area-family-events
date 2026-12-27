@@ -1521,7 +1521,59 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health.",
+      "manual_events": [
+        {
+          "title": "Musical Storytime at San Pedro Valley Park",
+          "start": "2027-01-05T10:30:00-08:00",
+          "end": "2027-01-05T11:00:00-08:00",
+          "venue": "San Pedro Valley Park, 600 Oddstad Blvd",
+          "city": "Pacifica",
+          "category": "Storytime",
+          "description": "Outdoor, all-ages storytime with songs and movement. Bring a blanket or seating and sun protection; may be canceled for poor weather or air quality.",
+          "url": "https://www.smcgov.org/parks/musical-storytime-san-pedro-valley-park"
+        },
+        {
+          "title": "Musical Storytime at San Pedro Valley Park",
+          "start": "2027-01-12T10:30:00-08:00",
+          "end": "2027-01-12T11:00:00-08:00",
+          "venue": "San Pedro Valley Park, 600 Oddstad Blvd",
+          "city": "Pacifica",
+          "category": "Storytime",
+          "description": "Outdoor, all-ages storytime with songs and movement. Bring a blanket or seating and sun protection; may be canceled for poor weather or air quality.",
+          "url": "https://www.smcgov.org/parks/musical-storytime-san-pedro-valley-park"
+        },
+        {
+          "title": "Musical Storytime at San Pedro Valley Park",
+          "start": "2027-01-19T10:30:00-08:00",
+          "end": "2027-01-19T11:00:00-08:00",
+          "venue": "San Pedro Valley Park, 600 Oddstad Blvd",
+          "city": "Pacifica",
+          "category": "Storytime",
+          "description": "Outdoor, all-ages storytime with songs and movement. Bring a blanket or seating and sun protection; may be canceled for poor weather or air quality.",
+          "url": "https://www.smcgov.org/parks/musical-storytime-san-pedro-valley-park"
+        },
+        {
+          "title": "Musical Storytime at San Pedro Valley Park",
+          "start": "2027-01-26T10:30:00-08:00",
+          "end": "2027-01-26T11:00:00-08:00",
+          "venue": "San Pedro Valley Park, 600 Oddstad Blvd",
+          "city": "Pacifica",
+          "category": "Storytime",
+          "description": "Outdoor, all-ages storytime with songs and movement. Bring a blanket or seating and sun protection; may be canceled for poor weather or air quality.",
+          "url": "https://www.smcgov.org/parks/musical-storytime-san-pedro-valley-park"
+        },
+        {
+          "title": "MLK Day of Service at Don Horsley Park at Tunitas Creek Beach",
+          "start": "2027-01-18T09:00:00-08:00",
+          "end": "2027-01-18T12:00:00-08:00",
+          "venue": "Don Horsley Park at Tunitas Creek Beach, 20775 Cabrillo Highway South",
+          "city": "Half Moon Bay",
+          "category": "Community",
+          "description": "Family-friendly volunteer stewardship event to remove invasive iceplant. Gloves and snacks provided. Volunteers under 18 must be registered by a parent or guardian; youth under 15 must be accompanied by an adult.",
+          "url": "https://www.smcgov.org/parks/smc-parks-volunteer-stewardship"
+        }
+      ]
     },
     {
       "name": "Marin County Parks",
@@ -1541,7 +1593,44 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health.",
+      "manual_events": [
+        {
+          "title": "Junior Rangers: Nature Investigators",
+          "start": "2027-01-10T10:00:00-08:00",
+          "end": "2027-01-10T12:30:00-08:00",
+          "venue": "Roy's Redwoods Preserve, Nicasio Valley Rd",
+          "city": "San Geronimo",
+          "category": "Learning",
+          "min_age": 7,
+          "max_age": 11,
+          "description": "Hands-on nature investigation with animal tracks, feathers and other wildlife clues. Designed for ages 7–11; a parent or guardian must attend.",
+          "url": "https://www.onetam.org/junior-rangers-nature-investigators"
+        },
+        {
+          "title": "Junior Rangers: Watershed Wonders",
+          "start": "2027-01-17T10:00:00-08:00",
+          "end": "2027-01-17T12:30:00-08:00",
+          "venue": "Roy's Redwoods Preserve, Nicasio Valley Rd",
+          "city": "San Geronimo",
+          "category": "Learning",
+          "min_age": 7,
+          "max_age": 11,
+          "description": "Hands-on watershed exploration with games and a short guided walk. Designed for ages 7–11; a parent or guardian must attend.",
+          "url": "https://www.onetam.org/calendar/junior-rangers-watershed-wonders-1-17-2027"
+        },
+        {
+          "title": "Valentine's Day Arts and Crafts",
+          "start": "2027-02-07T12:00:00-08:00",
+          "end": "2027-02-07T14:00:00-08:00",
+          "venue": "McNears Beach Park, 201 Cantera Way",
+          "city": "San Rafael",
+          "category": "Arts & crafts",
+          "min_age": 5,
+          "description": "Create Valentine's Day crafts with Park Rangers; materials are provided. Appropriate for ages five and older. Registration required.",
+          "url": "https://www.onetam.org/valentines-day-arts-and-crafts"
+        }
+      ]
     },
     {
       "name": "Presidio Public Events",
