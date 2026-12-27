@@ -813,13 +813,19 @@ def main():
     healthy = sum(s["status"] == "ok" for s in statuses)
     zero_ratio = (zero + dynamic) / total if total else 1
     health = "healthy" if total and healthy / total >= .65 and errors / total < .15 else ("degraded" if total and healthy else "critical")
+    no_event_sources = [{"name": s["name"], "url": s["url"], "status": s["status"],
+        "found": s["found"], "http_status": s.get("http_status"), "parser": s.get("parser"),
+        "error": s.get("error")} for s in statuses if s["found"] == 0]
     output = {"generated_at": datetime.now(timezone.utc).isoformat(), "events": events,
         "source_status": statuses, "health": {"status": health, "sources_total": total,
-        "sources_with_events": healthy, "sources_zero_events": zero, "sources_with_errors": errors, "sources_dynamic": dynamic,
+        "sources_with_events": healthy, "sources_without_events": len(no_event_sources),
+        "sources_zero_events": zero, "sources_with_errors": errors, "sources_dynamic": dynamic,
+        "coverage_percent": round(100 * healthy / total, 1) if total else 0,
         "zero_event_ratio": round(zero_ratio, 3), "events_total": len(events)},
-        "notes": "Only dated, linked event records are published. Zero-event sources require adapter review; confirm details with organizers."}
+        "source_coverage_gaps": no_event_sources,
+        "notes": "Every enabled source is audited each run. A source is covered only when at least one dated event is extracted; zero results are not fabricated and require source/feed/parser review. Confirm details with organizers."}
     (ROOT / "data/events.json").write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n")
-    summary = f"Collection health: {health}; {len(events)} events; {healthy}/{total} sources returned events; {zero} returned zero; {dynamic} need a JS/feed adapter; {errors} errored."
+    summary = f"Collection health: {health}; {len(events)} events; {healthy}/{total} sources returned events ({round(100 * healthy / total, 1) if total else 0}% coverage); {len(no_event_sources)} sources returned no events; {zero} were empty, {dynamic} need feed/JS support, {errors} errored."
     print(summary)
     if health == "degraded": print(f"::warning::{summary}")
     if health == "critical":
