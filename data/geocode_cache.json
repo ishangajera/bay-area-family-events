@@ -113,5 +113,10 @@
     "lat": 37.7260363,
     "lon": -122.1540549,
     "display_name": "San Leandro Community Library, 300, Estudillo Avenue, San Leandro, Alameda County, California, 94577, United States"
+  },
+  "160 north main street milpitas, ca 95035": {
+    "lat": 37.4324266,
+    "lon": -121.9070434,
+    "display_name": "Milpitas Public Library, 160, North Main Street, Milpitas, Santa Clara County, California, 95035, United States"
   }
 }
