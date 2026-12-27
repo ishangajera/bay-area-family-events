@@ -458,7 +458,17 @@
       "validation": "official_site_corrected",
       "community": "Hindu temple",
       "locality": "Milpitas",
-      "notes": "Corrected to the Milpitas VEDA temple's official website; vedatemple.org belongs to a temple in Redmond, Washington."
+      "notes": "Corrected to the Milpitas VEDA temple's official website; vedatemple.org belongs to a temple in Redmond, Washington.",
+      "manual_events": [
+        {
+          "title": "Narasimha ABK",
+          "start": "2027-01-01T19:00:00-08:00",
+          "venue": "Sri Satyanarayana Swamy Devasthanam",
+          "city": "Milpitas",
+          "category": "Community",
+          "url": "https://www.siliconvalleytemple.net/calendar2026/veda-2026-full-calendar.pdf"
+        }
+      ]
     },
     {
       "name": "Sri Krishna Balaram Mandir / IHF – Milpitas",
@@ -997,7 +1007,27 @@
         "crafts",
         "festival"
       ],
-      "notes": "Candidate official calendar; validate URL and event extraction using collection health."
+      "notes": "Candidate official calendar; validate URL and event extraction using collection health.",
+      "manual_events": [
+        {
+          "title": "Art in the Park",
+          "start": "2026-12-29T11:00:00-08:00",
+          "end": "2026-12-29T13:00:00-08:00",
+          "venue": "Big Break Regional Shoreline",
+          "city": "Oakley",
+          "category": "Arts & crafts",
+          "url": "https://www.ebparks.org/sites/default/files/RIN-Nov-Dec-2026.pdf?v=20261019"
+        },
+        {
+          "title": "Winging It in Winter",
+          "start": "2026-12-30T11:00:00-08:00",
+          "end": "2026-12-30T13:00:00-08:00",
+          "venue": "Big Break Regional Shoreline",
+          "city": "Oakley",
+          "category": "Learning",
+          "url": "https://www.ebparks.org/sites/default/files/RIN-Nov-Dec-2026.pdf?v=20261019"
+        }
+      ]
     },
     {
       "name": "Midpeninsula Regional Open Space",
