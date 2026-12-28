@@ -158,5 +158,10 @@
     "lat": 37.9904029,
     "lon": -122.4574692,
     "display_name": "201, Cantera Way, McNears Beach, San Rafael, Marin County, California, 94901, United States"
+  },
+  "3009 middlefield road, redwood city, ca 94063": {
+    "lat": 37.4845946,
+    "lon": -122.2278234,
+    "display_name": "Middlefield Road, Redwood Junction, Redwood City, San Mateo County, California, 94063, United States"
   }
 }

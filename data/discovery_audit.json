@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T06:36:58.695406+00:00",
-  "collection_generated_at": "2026-12-28T06:36:58.497970+00:00",
+  "generated_at": "2026-12-28T22:29:24.190344+00:00",
+  "collection_generated_at": "2026-12-28T22:29:23.820059+00:00",
   "summary": {
-    "events_total": 703,
-    "new_events_since_previous_collection": 5,
+    "events_total": 704,
+    "new_events_since_previous_collection": 51,
     "sources_total": 97,
     "event_platform_sources_configured": 2,
     "event_platform_sources_with_events": 0,
     "sources_with_events": 72,
     "sources_without_events": 25,
     "sources_with_errors": 16,
-    "new_discovery_candidates": 0,
-    "candidates_needing_review": 6
+    "new_discovery_candidates": 1,
+    "candidates_needing_review": 7
   },
   "discovery_channels": {
     "official_calendars": {
@@ -35,48 +35,416 @@
     "official_calendars": 72,
     "event_platforms": 0,
     "community_discovery": 0,
-    "editorial_discovery": 6
+    "editorial_discovery": 7
   },
   "new_events": [
     {
-      "key": "200b21cff4b7a5310d1b",
+      "key": "409357369104949b3f3a",
+      "title": "Canceled: Activity: New Year's Reflective Writing",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/activity-new-years-reflective-writing",
+      "region": "San Francisco"
+    },
+    {
+      "key": "ee81bea58ff9be7b3db0",
+      "title": "Family Storytime",
+      "start": "2026-12-28T00:00:00-08:00",
+      "source_name": "South San Francisco Public Library Events",
+      "source_url": "https://www.ssfca.gov/Departments/Library/Library-Calendar",
+      "region": "Peninsula"
+    },
+    {
+      "key": "e0a8cf6a03b2b8029bea",
+      "title": "Cycle Track Open All Day",
+      "start": "2026-12-28T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10798&month=12&year=2026&day=28&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "493ebf33e917d53974bb",
+      "title": "6:15 AM – 7:45 AM (Morning)",
+      "start": "2026-12-28T06:15:00-08:00",
+      "source_name": "Shirdi Sai Parivaar",
+      "source_url": "https://shirdisaiparivaar.org/",
+      "region": "South Bay"
+    },
+    {
+      "key": "3659614bc1648ec02d42",
+      "title": "Offerings",
+      "start": "2026-12-28T06:15:00-08:00",
+      "source_name": "Shirdi Sai Parivaar",
+      "source_url": "https://shirdisaiparivaar.org/event/toy-blanket-drive-2026/",
+      "region": "South Bay"
+    },
+    {
+      "key": "5d427843eba8f96a4681",
+      "title": "Discovering Filoli Tour",
+      "start": "2026-12-28T11:00:00-08:00",
+      "source_name": "Filoli Events",
+      "source_url": "https://filoli.org/whats-on/events/discovering-filoli-tour/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "710d2aa251181069ca1a",
       "title": "Storytime: For Babies",
       "start": "2026-12-29T00:00:00",
       "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2026/12/29/storytime-babies-2",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-babies-1",
       "region": "San Francisco"
     },
     {
-      "key": "c75bc94055620acabf08",
+      "key": "5f33c660898ff8af54ab",
       "title": "Quick View",
       "start": "2026-12-29T00:00:00",
       "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/155481",
+      "source_url": "https://sfpl.org/quickview/136595",
       "region": "San Francisco"
     },
     {
-      "key": "5ab224f7d78460ad2954",
-      "title": "Sree Akhand Paatth Saaheb",
+      "key": "80432246deec56c62915",
+      "title": "Storytime: For Toddlers in Spanish, en Español",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-toddlers-spanish-en-espanol",
+      "region": "San Francisco"
+    },
+    {
+      "key": "6199e98658d4cc9825c9",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/169078",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8b6933eec9c5b154c9fe",
+      "title": "Storytime: For Families",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-families",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1021ca0a99dcfc29dc9b",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/110198",
+      "region": "San Francisco"
+    },
+    {
+      "key": "14d18a2a9f8165c85be1",
+      "title": "Storytime: For Families",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-families-0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "ac306095854195f6ad81",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/175333",
+      "region": "San Francisco"
+    },
+    {
+      "key": "74a693dfee33607a0b04",
+      "title": "Storytime: For Preschoolers",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-preschoolers-2",
+      "region": "San Francisco"
+    },
+    {
+      "key": "24c79ff68042da72fe3f",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/163098",
+      "region": "San Francisco"
+    },
+    {
+      "key": "9973f4e49d199341faa6",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-toddlers-4",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b22c08f4edb0ff80bf53",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/138631",
+      "region": "San Francisco"
+    },
+    {
+      "key": "c1374269cb26d4316143",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-toddlers-8",
+      "region": "San Francisco"
+    },
+    {
+      "key": "0a663cb2d57bd43b61d5",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/154730",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1fb0da6ede61d3129c82",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-toddlers-5",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a8c413fa9d54fb41b95f",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/144606",
+      "region": "San Francisco"
+    },
+    {
+      "key": "349be01c7aaddafdccc9",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-toddlers-11",
+      "region": "San Francisco"
+    },
+    {
+      "key": "16633a3fdcfc738693f7",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/171087",
+      "region": "San Francisco"
+    },
+    {
+      "key": "df884d552c40c0ce6519",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-toddlers-0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "ce7d23f16e019891cf9f",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/170919",
+      "region": "San Francisco"
+    },
+    {
+      "key": "01ef7223be5f3ee317ad",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-toddlers-3",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2d1cd7ae544dc29f1b55",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/135498",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8bcb22e1d3af93f4c2e4",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-toddlers-7",
+      "region": "San Francisco"
+    },
+    {
+      "key": "13c5879d6dba1d657d16",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/154496",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2faa0ae7ded9ee9d439d",
+      "title": "Cycle Track Open All Day",
       "start": "2026-12-29T05:00:00-08:00",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDU4Mg==",
-      "region": "Bay Area"
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10799&month=12&year=2026&day=28&calType=0",
+      "region": "San Francisco"
     },
     {
-      "key": "e280d518ad0b7ba6c1f7",
-      "title": "Akhand Keertan",
-      "start": "2026-12-31T19:00:00-08:00",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDc5OA==",
-      "region": "Bay Area"
+      "key": "ebc3b12c2a17b618cd7a",
+      "title": "Spanish Bilingual Storytime | Hora de Cuentos Bilingue",
+      "start": "2026-12-29T10:30:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6a92096269166f088b95b0df",
+      "region": "Peninsula"
     },
     {
-      "key": "b1ecd045ea1f599e86ed",
-      "title": "New Year Celebrations 2027",
-      "start": "2027-01-01T18:00:00-08:00",
-      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
-      "source_url": "https://www.sharadaseva.org/events/new-year-celebrations-2027",
+      "key": "8aa7437ae7573d541de2",
+      "title": "Noon Year’s Storytime Celebration With Curious George",
+      "start": "2026-12-29T10:30:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6b04921bec8cc5003a261ea9",
+      "region": "Peninsula"
+    },
+    {
+      "key": "9e713bd8bbe77ac0119a",
+      "title": "Signs and Rhymes Storytime With Stay and Play!",
+      "start": "2026-12-29T10:30:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/693c853d6f926136000aa885",
+      "region": "Peninsula"
+    },
+    {
+      "key": "2a5c8574393aa87a3c44",
+      "title": "Baby Bounce Storytime",
+      "start": "2026-12-29T10:30:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6aa04a52c1e2e42c4a9d8c98",
+      "region": "Peninsula"
+    },
+    {
+      "key": "2e2e6d693b750ecb738a",
+      "title": "ON BREAK: Toddler Storytime",
+      "start": "2026-12-29T11:00:00-08:00",
+      "source_name": "Sunnyvale Public Library Events",
+      "source_url": "https://sunnyvale.libcal.com/event/14783931",
       "region": "South Bay"
+    },
+    {
+      "key": "f2d28d18ec16e5561f15",
+      "title": "Noon Year's Eve Storytime Celebration With Cookie Mouse/Hora de Cuentos y Fiesta del Año Nuevo con Cookie Mouse",
+      "start": "2026-12-29T11:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6b04ba0cec8cc5003a262d52",
+      "region": "Peninsula"
+    },
+    {
+      "key": "34f25e0a6cd0a3080c58",
+      "title": "Family Storytime",
+      "start": "2026-12-29T11:15:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6ac82e46fee2d21deb221cb0",
+      "region": "Peninsula"
+    },
+    {
+      "key": "0146e94db8c0eaf52588",
+      "title": "Sewing Basics JR Winter Break",
+      "start": "2026-12-29T12:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6b000b7cd164f314d93cee1b",
+      "region": "Peninsula"
+    },
+    {
+      "key": "854f1dce614889f02b5f",
+      "title": "After School Meals",
+      "start": "2026-12-29T15:00:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6a67d4c59943bdf31ea207b1",
+      "region": "East Bay"
+    },
+    {
+      "key": "538b8632c1c838e196a1",
+      "title": "★ Pre-School Storytime ★",
+      "start": "2026-12-29T15:30:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6acff544ebad220045456de5",
+      "region": "East Bay"
+    },
+    {
+      "key": "ba8f53d171a1b9de0c42",
+      "title": "Pajama Movie: Hoppers",
+      "start": "2026-12-29T16:00:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6b20b0977e8dd0230b8fc346",
+      "region": "East Bay"
+    },
+    {
+      "key": "f0bb50230f8ed3d2ec53",
+      "title": "Winter Stories in Kamishibai",
+      "start": "2026-12-29T18:30:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/6acd5ef6fee2d21deb22d599",
+      "region": "East Bay"
+    },
+    {
+      "key": "4841168578bce779b6a5",
+      "title": "Cycle Track Open All Day",
+      "start": "2026-12-30T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10800&month=12&year=2026&day=28&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "91456774ff28f53f3f95",
+      "title": "Let's Celebrate Kwanzaa",
+      "start": "2026-12-30T14:00:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b02026be6adc81f2ab39aeb",
+      "region": "East Bay"
+    },
+    {
+      "key": "6e7e1eff9e7613e29eb1",
+      "title": "Messy Mayhem Craft Club",
+      "start": "2026-12-30T15:30:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b00c38a8b254c003adace32",
+      "region": "North Bay"
+    },
+    {
+      "key": "cd99be576e8b25d2ee27",
+      "title": "Milpitas Children's Chess Club",
+      "start": "2026-12-30T18:30:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/69fa6349caf93436005a0360",
+      "region": "South Bay"
+    },
+    {
+      "key": "5f71595a267e92d05450",
+      "title": "Gilroy Library Closes at 5pm for New Year's Eve",
+      "start": "2026-12-31T00:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/68fc0123831f063d0053952a",
+      "region": "South Bay"
+    },
+    {
+      "key": "75dc24399b3deaa0189c",
+      "title": "Cupertino Library Closes at 5pm for New Year's Eve",
+      "start": "2026-12-31T00:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/68fbbdcf06078d3600746270",
+      "region": "South Bay"
+    },
+    {
+      "key": "75cb09150f7d9af58643",
+      "title": "Cycle Track Open All Day",
+      "start": "2026-12-31T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=28&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a04903605914b23fdac0",
+      "title": "Senior Fair",
+      "start": "2027-01-16T10:30:00-08:00",
+      "source_name": "Hayward Community Events",
+      "source_url": "https://www.hayward-ca.gov/discover/events/senior-fair",
+      "region": "East Bay"
     }
   ],
   "source_coverage_gaps": [
@@ -313,12 +681,12 @@
       "region": "East Bay",
       "status": "seeded",
       "automation_status": "blocked",
-      "found": 9,
+      "found": 6,
       "previous_found": 9,
-      "event_count_delta": 0,
+      "event_count_delta": -3,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -327,12 +695,12 @@
       "region": "East Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 6,
+      "found": 9,
       "previous_found": 6,
-      "event_count_delta": 0,
+      "event_count_delta": 3,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -346,7 +714,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -355,12 +723,12 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 10,
+      "found": 9,
       "previous_found": 10,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -369,12 +737,12 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 12,
+      "found": 15,
       "previous_found": 12,
-      "event_count_delta": 0,
+      "event_count_delta": 3,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -388,7 +756,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -402,7 +770,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -416,7 +784,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -430,7 +798,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "libcal_html",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -439,12 +807,12 @@
       "region": "Peninsula",
       "status": "ok",
       "automation_status": null,
-      "found": 14,
+      "found": 15,
       "previous_found": 14,
-      "event_count_delta": 0,
+      "event_count_delta": 1,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -458,7 +826,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -472,7 +840,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -486,7 +854,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -495,12 +863,12 @@
       "region": "North Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 16,
+      "found": 15,
       "previous_found": 16,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -514,7 +882,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -528,7 +896,7 @@
       "event_count_delta": 0,
       "http_status": 405,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -537,12 +905,12 @@
       "region": "San Francisco",
       "status": "seeded",
       "automation_status": "zero_events",
-      "found": 35,
+      "found": 34,
       "previous_found": 35,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -552,11 +920,11 @@
       "status": "seeded",
       "automation_status": "zero_events",
       "found": 27,
-      "previous_found": 28,
-      "event_count_delta": -1,
+      "previous_found": 27,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -565,12 +933,12 @@
       "region": "East Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 13,
+      "found": 14,
       "previous_found": 13,
-      "event_count_delta": 0,
+      "event_count_delta": 1,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -584,7 +952,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -593,12 +961,12 @@
       "region": "East Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 9,
+      "found": 8,
       "previous_found": 9,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -612,7 +980,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -626,7 +994,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "civicplus_rss",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -640,7 +1008,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "community_event_details",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -654,7 +1022,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -668,7 +1036,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -682,7 +1050,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -696,7 +1064,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -710,7 +1078,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -724,7 +1092,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -738,7 +1106,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -752,7 +1120,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -766,7 +1134,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -780,7 +1148,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -794,7 +1162,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -808,7 +1176,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -822,7 +1190,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -836,7 +1204,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -850,7 +1218,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -864,7 +1232,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -878,7 +1246,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -892,7 +1260,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -906,7 +1274,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -920,7 +1288,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -934,7 +1302,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -948,7 +1316,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -962,7 +1330,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -976,7 +1344,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -985,12 +1353,12 @@
       "region": "Peninsula",
       "status": "ok",
       "automation_status": null,
-      "found": 6,
+      "found": 7,
       "previous_found": 6,
-      "event_count_delta": 0,
+      "event_count_delta": 1,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -999,12 +1367,12 @@
       "region": "East Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 32,
+      "found": 31,
       "previous_found": 32,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1018,7 +1386,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1032,7 +1400,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1046,7 +1414,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1060,7 +1428,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1074,7 +1442,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1088,7 +1456,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1102,7 +1470,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1116,7 +1484,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -1130,7 +1498,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1144,7 +1512,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1158,7 +1526,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1172,7 +1540,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -1186,7 +1554,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1200,7 +1568,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1214,7 +1582,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1223,12 +1591,12 @@
       "region": "San Francisco",
       "status": "ok",
       "automation_status": null,
-      "found": 5,
+      "found": 4,
       "previous_found": 5,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1242,7 +1610,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1256,7 +1624,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -1270,7 +1638,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1284,7 +1652,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -1293,12 +1661,12 @@
       "region": "East Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 5,
+      "found": 6,
       "previous_found": 5,
-      "event_count_delta": 0,
+      "event_count_delta": 1,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1312,7 +1680,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1326,7 +1694,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -1340,7 +1708,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1354,7 +1722,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -1368,7 +1736,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1382,7 +1750,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1396,7 +1764,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1410,7 +1778,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1424,7 +1792,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1438,7 +1806,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1452,7 +1820,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1466,7 +1834,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1480,7 +1848,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1494,7 +1862,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1508,7 +1876,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1522,7 +1890,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1536,7 +1904,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1545,12 +1913,12 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 8,
+      "found": 7,
       "previous_found": 8,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1560,11 +1928,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 101,
-      "previous_found": 100,
-      "event_count_delta": 1,
+      "previous_found": 101,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1574,11 +1942,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 7,
-      "previous_found": 6,
-      "event_count_delta": 1,
+      "previous_found": 7,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "community_event_details",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1592,7 +1960,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter."
     },
     {
@@ -1606,7 +1974,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "retail_event_cards",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": null
     },
     {
@@ -1620,7 +1988,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1634,7 +2002,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1648,7 +2016,7 @@
       "event_count_delta": 0,
       "http_status": 405,
       "parser": null,
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     },
     {
@@ -1662,7 +2030,7 @@
       "event_count_delta": 0,
       "http_status": 405,
       "parser": null,
-      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "last_checked": "2026-12-28T22:29:23.820059+00:00",
       "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     }
   ],
