@@ -1,0 +1,84 @@
+{
+  "name": "Bay Area Family Events editorial policy",
+  "version": 1,
+  "purpose": "Build an independently curated, source-attributed family calendar across the full Bay Area. This is inspired by the usefulness of local family calendars, not a copy of another publisher's listings or editorial content.",
+  "geography": [
+    "East Bay",
+    "South Bay",
+    "West Bay",
+    "North Bay",
+    "Peninsula",
+    "San Francisco",
+    "Tri-Valley",
+    "Bay Area"
+  ],
+  "audience": {
+    "primary_age_range": [
+      5,
+      6
+    ],
+    "include_all_ages": true,
+    "do_not_exclude_other_child_age_ranges": true
+  },
+  "inclusion": {
+    "must_have": [
+      "A dated event occurrence or a clearly bounded recurring schedule",
+      "A traceable public source URL",
+      "A recognizable event title"
+    ],
+    "preferred": [
+      "Children, families, caregivers or all-ages audience",
+      "Publicly accessible venue or clearly stated eligibility",
+      "Venue or city, when published",
+      "Start/end time when published",
+      "Cost and registration requirements when published"
+    ],
+    "categories": [
+      "Libraries and storytimes",
+      "Arts, crafts and maker activities",
+      "Science, STEM and technology",
+      "Museums, zoos and aquariums",
+      "Parks, nature and outdoor activities",
+      "Festivals and seasonal celebrations",
+      "Cultural, language and community events",
+      "Music, theatre and family performances",
+      "Sports, play and recreation",
+      "Retailer-hosted kids workshops"
+    ],
+    "do_not_silently_exclude": [
+      "Paid events",
+      "Events requiring registration or tickets",
+      "Recurring classes or series",
+      "Events outside the East Bay but inside the Bay Area",
+      "Cultural and faith-community events"
+    ]
+  },
+  "quality_rules": {
+    "official_source_preferred": true,
+    "secondary_editorial_articles_are_discovery_leads_only": true,
+    "never_use_article_publication_date_as_event_date": true,
+    "never_infer_unknown_time_cost_age_or_venue": true,
+    "preserve_multiple_sessions_when_times_differ": true,
+    "deduplicate_only_when_title_date_time_and_venue_match": true,
+    "expired_manual_entries_must_not_be_presented_as_upcoming": true,
+    "label_verified_fallbacks_and_automated_coverage_separately": true
+  },
+  "weekly_picks": {
+    "horizon_days": 14,
+    "limit": 10,
+    "target_age_range": [
+      5,
+      6
+    ],
+    "ranking_weights": {
+      "age_match": 4,
+      "family_or_child_relevance": 3,
+      "free_or_low_cost": 3,
+      "arts_science_library_or_outdoors": 2,
+      "drop_in_or_walk_in": 2,
+      "weekend_occurrence": 2,
+      "has_venue_and_city": 1
+    },
+    "paid_or_registration_required_penalty": 1
+  }
+}
