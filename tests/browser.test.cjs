@@ -28,7 +28,7 @@ test('discovery audit exposes channels and an actionable human review queue',asy
 test('review processor requires verified source and explicit event date before approval',async()=>{const {execFileSync}=require('node:child_process');const fs=require('node:fs');const path=require('node:path');const script=path.join(__dirname,'..','scripts','process_event_review.py');const py=String.raw`import importlib.util
 s=importlib.util.spec_from_file_location("review",r"${script}")
 m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
-f=m.fields_from_body("Candidate ID: abc\\nDecision: approve\\nEvent date (YYYY-MM-DD): 2027-01-10")
+f=m.fields_from_body(chr(10).join(["Candidate ID: abc","Decision: approve","Event date (YYYY-MM-DD): 2027-01-10"]))
 assert f["candidate id"]=="abc" and f["decision"]=="approve"
 try: m.safe_url("not-a-url","Primary event URL")
 except ValueError: pass
