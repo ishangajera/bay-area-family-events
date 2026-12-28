@@ -37,6 +37,19 @@ Each collection run now produces a second, independent discovery audit:
 
 Channel implementation status is intentionally explicit: official calendars are active; public community/editorial signals are captured when available; public Eventbrite search pages are being trialed for East and South Bay using exposed event metadata only. The official Eventbrite API requires authentication, so the collector does not pretend to have API access or use private endpoints. Platform listings are filtered for child/family relevance and still require the organizer's event page as the source of truth. No login, gated endpoint, bot-protection bypass or invented platform coverage is used.
 
+## Human event review and approval
+
+The discovery panel includes a review queue. Each pending lead opens a prefilled GitHub issue titled `Event review: ...`. Reviewers must inspect the lead and the organizer's primary event page.
+
+- To approve: keep `Decision: approve`, then fill the actual event title, explicit event date (YYYY-MM-DD), primary event URL, source publisher, region, and at least a venue or city. Add times only when explicitly published; leave them blank when unknown.
+- To reject: change the decision to `reject`; no event fields are required.
+- The issue workflow validates dates, URLs, region, time and age fields. Invalid submissions remain open and can be corrected by editing the issue.
+- Approved records are stored in `data/approved_events.json` and merged into the next collector run. They carry `verification: human_verified` and retain a link to the discovery lead.
+- Review decisions are preserved in `data/discovery_candidates.json`; the audit never resets approved or rejected candidates to pending.
+- Expired events are not added to the live feed. Unknown times remain unknown; the workflow never invents a time.
+
+The public GitHub Pages app cannot safely write to the repository directly, so the review action is completed through GitHub Issues and a permission-scoped GitHub Actions workflow. No personal access token is embedded in the website.
+
 ## Add a source
 
 Add a source object to `data/sources.json` with a public URL, region, and enabled flag, then commit it. Respect each site's terms, robots.txt, rate limits and attribution requirements. Do not bypass logins, paywalls, bot protections, or access controls. Prefer official APIs, RSS/Atom, iCalendar feeds, or documented embeds where available.
