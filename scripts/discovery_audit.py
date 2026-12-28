@@ -47,7 +47,13 @@ def event_key(event):
 def candidate_from_signal(signal):
     url = str(signal.get("url") or signal.get("source_url") or "").strip()
     title = str(signal.get("title") or "").strip()
-    if not url or not title or urlparse(url).scheme not in ("http", "https"):
+    summary = str(signal.get("summary") or signal.get("description") or "")
+    haystack = (title + " " + summary).lower()
+    # Keep likely family-activity leads; suppress unrelated sponsored profiles,
+    # school spotlights, medical/service posts and camp roundups.
+    relevant = re.search(r"\\b(event|events|weekend|things to do|family|families|kids?|children|activity|activities|play|craft|storytime|museum|science|festival|workshop|ticket|snow play|tubing|hike|nature|outing|concert|show)\\b", haystack)
+    noise = re.search(r"\\b(ear piercing|school spotlight|spotlight on|sleepaway camp|preschool-5th)\\b", haystack)
+    if not url or not title or not relevant or noise or urlparse(url).scheme not in ("http", "https"):
         return None
     source_name = str(signal.get("source_name") or signal.get("publisher") or "Unknown publisher")
     candidate_id = hashlib.sha256((url + "|" + title).encode()).hexdigest()[:20]
@@ -57,7 +63,7 @@ def candidate_from_signal(signal):
         "url": url,
         "publisher": source_name,
         "published": signal.get("published") or signal.get("published_at"),
-        "summary": str(signal.get("summary") or signal.get("description") or "")[:700],
+        "summary": summary[:700],
         "channel": signal.get("channel") or "editorial_discovery",
         "status": "needs_review",
         "review_note": "Discovery lead only. Verify event date, year, venue, organizer and current availability from the primary event page before adding.",
