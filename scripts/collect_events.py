@@ -1004,8 +1004,90 @@ def geocode_events(events):
     cache_path.write_text(json.dumps(cache, indent=2, ensure_ascii=False) + "\n")
     return sum(1 for event in events if event.get("geocode_precision") == "street address")
 
+
+def build_editorial_picks(events, policy):
+    """Create a transparent weekly-style shortlist from verified event records."""
+    settings = policy.get("weekly_picks", {})
+    horizon = int(settings.get("horizon_days", 14))
+    limit = int(settings.get("limit", 10))
+    target_min, target_max = settings.get("target_age_range", [5, 6])
+    weights = settings.get("ranking_weights", {})
+    now = datetime.now(ZoneInfo("America/Los_Angeles"))
+    picks = []
+    family_terms = re.compile(r"\b(family|families|kids?|children|child|toddler|preschool|youth|all ages|caregiver)\b", re.I)
+    hands_on_terms = re.compile(r"\b(art|craft|maker|science|stem|library|story ?time|museum|nature|outdoor|park|zoo|aquarium|festival|cultural|music|theater|theatre|workshop|play)\b", re.I)
+    dropin_terms = re.compile(r"\b(drop.?in|walk.?in|no registration|no reservation|open house|free play)\b", re.I)
+    paid_terms = re.compile(r"\b(registration required|advance registration|required ticket|tickets required|pre.?register)\b", re.I)
+    for event in events:
+        try:
+            start = date_parser.parse(str(event.get("start", "")))
+            if start.tzinfo is None:
+                start = start.replace(tzinfo=ZoneInfo("America/Los_Angeles"))
+        except (ValueError, TypeError, OverflowError):
+            continue
+        days = (start.date() - now.date()).days
+        if days < 0 or days > horizon:
+            continue
+        title = str(event.get("title", ""))
+        description = BeautifulSoup(event.get("description") or "", "html.parser").get_text(" ", strip=True)
+        text_blob = " ".join((title, description, str(event.get("category", "")), str(event.get("community", ""))))
+        score, reasons = 0, []
+        min_age, max_age = event.get("min_age"), event.get("max_age")
+        if min_age is not None or max_age is not None:
+            low = min_age if min_age is not None else 0
+            high = max_age if max_age is not None else 99
+            if low <= target_max and high >= target_min:
+                score += int(weights.get("age_match", 4))
+                reasons.append("Age range includes 5–6")
+        else:
+            score += 1
+            reasons.append("Age guidance not listed")
+        if family_terms.search(text_blob):
+            score += int(weights.get("family_or_child_relevance", 3))
+            reasons.append("Family/child-focused")
+        elif any(term in str(event.get("community", "")).lower() for term in ("library", "museum", "parks", "family", "attraction")):
+            score += 2
+            reasons.append("Family-friendly venue/source")
+        if re.search(r"\bfree\b", str(event.get("price", "")) + " " + description, re.I):
+            score += int(weights.get("free_or_low_cost", 3))
+            reasons.append("Free")
+        else:
+            amount = re.search(r"\$\s*(\d+(?:\.\d{1,2})?)", str(event.get("price", "")))
+            if amount and float(amount.group(1)) <= 10:
+                score += int(weights.get("free_or_low_cost", 3))
+                reasons.append("Low cost (listed at $10 or less)")
+        if hands_on_terms.search(text_blob):
+            score += int(weights.get("arts_science_library_or_outdoors", 2))
+            reasons.append("Learning, creativity or outdoor activity")
+        if dropin_terms.search(text_blob):
+            score += int(weights.get("drop_in_or_walk_in", 2))
+            reasons.append("Drop-in friendly")
+        if start.weekday() >= 4:
+            score += int(weights.get("weekend_occurrence", 2))
+            reasons.append("Weekend")
+        if event.get("venue") and event.get("city"):
+            score += int(weights.get("has_venue_and_city", 1))
+            reasons.append("Venue and city listed")
+        if paid_terms.search(text_blob):
+            score -= int(settings.get("paid_or_registration_required_penalty", 1))
+            reasons.append("Registration/ticket requirement noted")
+        # A pick must have a source link and some family relevance; this prevents
+        # a generic adult listing from winning solely on date or metadata.
+        if not event.get("source_url") or not (family_terms.search(text_blob) or
+                any(term in str(event.get("community", "")).lower() for term in
+                    ("library", "museum", "parks", "family", "attraction", "kids", "temple", "community"))):
+            continue
+        pick = dict(event)
+        pick["editorial_score"] = score
+        pick["editorial_reasons"] = reasons[:4]
+        picks.append(pick)
+    picks.sort(key=lambda item: (-item["editorial_score"], item["start"], item["title"].lower()))
+    return picks[:limit]
+
 def main():
     cfg = json.loads((ROOT / "data/sources.json").read_text())
+    policy_path = ROOT / "data/editorial_policy.json"
+    policy = json.loads(policy_path.read_text()) if policy_path.exists() else {}
     all_events, statuses = [], []
     sources = [source for source in cfg["sources"] if source.get("enabled", True)]
     # Keep a modest concurrency limit: finish a broad source list quickly
@@ -1022,6 +1104,7 @@ def main():
     events = sorted(unique.values(), key=lambda e: e["start"])
     geocoded_count = geocode_events(events)
     print(f"Geocoded {geocoded_count}/{len(events)} events from venue street addresses.")
+    editorial_picks = build_editorial_picks(events, policy)
     total = len(statuses)
     zero = sum(s["status"] == "zero_events" for s in statuses)
     dynamic = sum(s["status"] == "dynamic_content" for s in statuses)
@@ -1039,6 +1122,7 @@ def main():
         for signal in source_status.get("editorial_signals", []):
             editorial_signals.append({"source_name": source_status["name"], **signal})
     output = {"generated_at": datetime.now(timezone.utc).isoformat(), "events": events,
+        "editorial_picks": editorial_picks,
         "editorial_signals": editorial_signals,
         "source_status": statuses, "health": {"status": health, "coverage_complete": bool(total and healthy == total), "sources_total": total,
         "sources_with_events": healthy, "sources_automated_with_events": automated_healthy, "sources_seeded_fallback": seeded, "sources_without_events": len(no_event_sources),
