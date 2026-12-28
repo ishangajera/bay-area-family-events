@@ -733,6 +733,23 @@ def collect(source):
                     probe["item_count"] = len(re.findall(r"<item\b", xml, re.I))
                     first_item = re.search(r"<item\b[\s\S]*?</item\s*>", xml, re.I)
                     probe["first_item_sample"] = first_item.group(0)[:1800] if first_item else xml[:1800]
+                    # The ordinary WordPress feed is editorial, not an event feed.
+                    # Keep its articles as review signals only; never convert publication
+                    # dates into event dates or silently add articles to the event list.
+                    if response.status_code == 200 and feed_url.rstrip("/").endswith("feed"):
+                        editorial = BeautifulSoup(xml, "xml")
+                        signals = []
+                        for item in editorial.find_all("item")[:15]:
+                            article_title = clean(item.find("title").get_text(" ", strip=True) if item.find("title") else "")
+                            article_link = clean(item.find("link").get_text(" ", strip=True) if item.find("link") else "")
+                            pub_date = clean(item.find("pubDate").get_text(" ", strip=True) if item.find("pubDate") else "")
+                            summary = clean(item.find("description").get_text(" ", strip=True) if item.find("description") else "")
+                            if article_title and article_link:
+                                signals.append({"title": article_title, "url": article_link,
+                                    "published": pub_date, "summary": summary[:500],
+                                    "signal_type": "editorial_review_only"})
+                        if signals:
+                            status["editorial_signals"] = signals
                 except requests.RequestException as exc:
                     status["feed_probes"].append({"url": feed_url, "error": str(exc)[:180]})
         elif source.get("adapter") == "bibliocommons_rss":
@@ -1017,7 +1034,12 @@ def main():
     no_event_sources = [{"name": s["name"], "url": s["url"], "status": s["status"],
         "found": s["found"], "http_status": s.get("http_status"), "parser": s.get("parser"),
         "error": s.get("error")} for s in statuses if s["found"] == 0]
+    editorial_signals = []
+    for source_status in statuses:
+        for signal in source_status.get("editorial_signals", []):
+            editorial_signals.append({"source_name": source_status["name"], **signal})
     output = {"generated_at": datetime.now(timezone.utc).isoformat(), "events": events,
+        "editorial_signals": editorial_signals,
         "source_status": statuses, "health": {"status": health, "coverage_complete": bool(total and healthy == total), "sources_total": total,
         "sources_with_events": healthy, "sources_automated_with_events": automated_healthy, "sources_seeded_fallback": seeded, "sources_without_events": len(no_event_sources),
         "sources_zero_events": zero, "sources_with_errors": errors, "sources_dynamic": dynamic,
