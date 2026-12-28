@@ -709,7 +709,7 @@ def collect(source):
     started = time.time()
     events = []
     status = {"name": source["name"], "url": source["url"], "region": source.get("region"),
-        "community": source.get("community"), "found": 0, "status": "unknown",
+        "community": source.get("community"), "discovery_channel": source.get("discovery_channel", "official_calendars"), "found": 0, "status": "unknown",
         "http_status": None, "parser": None, "duration_seconds": 0, "error": None}
     try:
         if source.get("adapter") == "510families_events_rss_probe":
@@ -801,6 +801,12 @@ def collect(source):
                 status["html_has_event_16"] = "/events/16" in response.text
             events = parse_jsonld(soup, source, response.url)
             parser_used = "jsonld"
+            if source.get("adapter") == "eventbrite_search":
+                family_terms = re.compile(r"\\b(kids?|children|child|family|families|youth|toddler|preschool|storytime|craft|art|science|stem|robot|museum|zoo|aquarium|animal|maker|workshop|play|festival|music|dance|theatre|theater)\\b", re.I)
+                adult_terms = re.compile(r"\\b(speed dating|singles|nightclub|bar crawl|adult only|18\\+|21\\+)\\b", re.I)
+                events = [event for event in events if family_terms.search(event.get("title", "") + " " + event.get("description", ""))
+                          and not adult_terms.search(event.get("title", "") + " " + event.get("description", ""))]
+                parser_used = "eventbrite_jsonld"
             if source.get("adapter") == "510families_calendar":
                 events = parse_510_calendar(soup, source, response.url) or events
                 parser_used = "510families_calendar"
