@@ -144,9 +144,10 @@ def main():
     candidates = reviewed[-500:] + pending[-1000:]
     candidates.sort(key=lambda x: (x.get("status") != "needs_review", x.get("first_seen", "")))
 
+    platform_sources = [x for x in statuses if x.get("discovery_channel") == "event_platforms"]
     channel_counts = {
-        "official_calendars": sum(1 for x in statuses if x.get("found", 0) and x.get("status") in ("ok", "seeded")),
-        "event_platforms": 0,
+        "official_calendars": sum(1 for x in statuses if x.get("discovery_channel") != "event_platforms" and x.get("found", 0) and x.get("status") in ("ok", "seeded")),
+        "event_platforms": sum(1 for x in platform_sources if x.get("found", 0) and x.get("status") in ("ok", "seeded")),
         "community_discovery": sum(1 for x in accepted_candidates_this_run if x.get("channel") == "community_discovery"),
         "editorial_discovery": sum(1 for x in accepted_candidates_this_run if x.get("channel") != "community_discovery"),
     }
@@ -158,6 +159,8 @@ def main():
             "events_total": len(current_events),
             "new_events_since_previous_collection": len(new_events),
             "sources_total": len(statuses),
+            "event_platform_sources_configured": len(platform_sources),
+            "event_platform_sources_with_events": channel_counts["event_platforms"],
             "sources_with_events": (current.get("health") or {}).get("sources_with_events", 0),
             "sources_without_events": len(gaps),
             "sources_with_errors": (current.get("health") or {}).get("sources_with_errors", 0),
@@ -166,7 +169,7 @@ def main():
         },
         "discovery_channels": {
             "official_calendars": {"status": "active", "description": "Configured organizer, library, museum, park, city and community calendars; source-by-source results are below."},
-            "event_platforms": {"status": "not_configured", "description": "No platform API credentials or verified public event-search adapter is configured yet. Do not scrape private or gated endpoints."},
+            "event_platforms": {"status": ("active" if channel_counts["event_platforms"] else ("configured_no_events" if platform_sources else "not_configured")), "description": "Public Eventbrite search pages are trialed for East and South Bay. Listings are accepted only when explicit event metadata is exposed and child/family relevance checks pass; organizer detail pages remain authoritative." if platform_sources else "No public event-platform adapter is configured yet."},
             "community_discovery": {"status": "signals_when_available", "description": "Public community announcements are retained as review leads only when a configured source exposes them."},
             "editorial_discovery": {"status": "signals_when_available", "description": "Public editorial RSS/articles are leads only; publication dates are never used as event dates."},
         },
