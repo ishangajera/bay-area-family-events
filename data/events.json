@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:05:28.388182+00:00",
+  "generated_at": "2026-12-28T01:05:55.770417+00:00",
   "events": [
     {
       "id": "1aadd7700c9cee",
@@ -1361,6 +1361,27 @@
       "registration_url": "https://sunnyvale.libcal.com/event/17868982"
     },
     {
+      "id": "181a876a6f3414",
+      "title": "Krishna Sashti",
+      "description": "28 Dec 2026 ; 12:00AM Krishna Sashti",
+      "start": "2026-12-28T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2560/-/krishna-sashti.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2560/-/krishna-sashti.html"
+    },
+    {
       "id": "834d173185a064",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 28, 2026, 5:00 AM Cycle Track Open All Day 2026-12-28T05:00:00 Event Location San Francisco CA 94612 More Details",
@@ -2678,6 +2699,27 @@
       "registration_url": "https://sunnyvale.libcal.com/event/17868983"
     },
     {
+      "id": "6c42f117331e94",
+      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "description": "29 Dec 2026 ; 12:00AM Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "start": "2026-12-29T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2561/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2561/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html"
+    },
+    {
       "id": "219b51a6429326",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 29, 2026, 5:00 AM Cycle Track Open All Day 2026-12-29T05:00:00 Event Location San Francisco CA 94612 More Details",
@@ -3581,6 +3623,27 @@
       "registration_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/"
     },
     {
+      "id": "6d0789aca33509",
+      "title": "Krishna Ashtami",
+      "description": "30 Dec 2026 ; 12:00AM Krishna Ashtami",
+      "start": "2026-12-30T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2562/-/krishna-ashtami.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2562/-/krishna-ashtami.html"
+    },
+    {
       "id": "9fae2468d576e6",
       "title": "Cycle Track Open All Day",
       "description": "Cycle Track Open All Day December 30, 2026, 5:00 AM Cycle Track Open All Day 2026-12-30T05:00:00 Event Location San Francisco CA 94612 More Details",
@@ -4202,6 +4265,27 @@
       "registration_url": "https://bayareadiscoverymuseum.org/events/noon-years-eve/"
     },
     {
+      "id": "74c7a00db3987d",
+      "title": "Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "description": "31 Dec 2026 ; 12:00AM Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "start": "2026-12-31T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2563/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2563/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html"
+    },
+    {
       "id": "428030b5634b3b",
       "title": "Akhand Keertan Smaagam",
       "description": "Akhand Keertan Smaagam Manteca 1821 Coit St. Manteca, CA 94337 Bay Area (California) 2026-12-31, Thursday To 2027-01-03, Sunday 4:00 AM to 4:00 AM",
@@ -4261,6 +4345,27 @@
       "source_name": "San Francisco Recreation & Parks",
       "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=27&calType=0",
       "registration_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=27&calType=0"
+    },
+    {
+      "id": "c9cf06d8238356",
+      "title": "Special Event",
+      "description": "Special Event Noon Year’s Eve Thursday, December 31 Doors open 9:30 am Discover",
+      "start": "2026-12-31T09:30:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & science",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/noon-years-eve/",
+      "registration_url": "https://www.cdm.org/event/noon-years-eve/"
     },
     {
       "id": "181cb0e5b2132b",
@@ -4794,6 +4899,27 @@
       "registration_url": null
     },
     {
+      "id": "bfb55b9aaa3cdd",
+      "title": "New Year's Day Celebrations",
+      "description": "01 Jan 2027 ; 12:00AM New Year's Day Celebrations",
+      "start": "2027-01-01T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2564/-/new-year-s-day-celebrations.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2564/-/new-year-s-day-celebrations.html"
+    },
+    {
       "id": "6b2668feda2d95",
       "title": "Balaji Abhishekam",
       "description": "Fri, Jan 1 Friday, January 1 · 15 events 8 AM Balaji Abhishekam Balaji Matha Temple , San Jose Abhishekam Vishnu Verified 8 AM Sri Venkateshwara Suprabhatam Seva & Vishnu Stotram Balaji Matha Temple , San Jose Puja Vishnu Verified 11 AM Siva S t u t hi, Satsang by N.Swamiji Balaji Matha Temple , San Jose Cultural program Shiva Verified 6 PM Rudrabhisheka Shiva Puja Balaji Matha Temple , San Jose Puja Shiva Verified 6:30 PM Durga, Lalitha Stotram, Santoshi, Saraswati Pooja Balaji Matha Temple , San Jose Puja Devi Verified 6:30 PM Sri Satyanarayana Puja Balaji Matha Temple , San Jose Puja Vishnu Verified 7 PM Hanuman Chalisa, Hanuman Pooja, Shirdi Sai Baba Pooja Balaji Matha Temple , San Jose Puja Hanuman Verified 7 PM Meditation Balaji Matha Temple , San Jose Class Verified 7 PM Pooja and Aarti Balaji Matha Temple , San Jose Puja Verified 7 PM Sri Ganesha Abhishekha Balaji Matha Temple , ",
@@ -5202,6 +5328,27 @@
       "geocode_precision": "street address"
     },
     {
+      "id": "c8cab546c2a5cc",
+      "title": "Health & Well Being Puja & Krishna Ashtami, Temple Pradhakshina & Medical Camp",
+      "description": "02 Jan 2027 ; 12:00AM Health & Well Being Puja & Krishna Ashtami, Temple Pradhakshina & Medical Camp",
+      "start": "2027-01-02T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2565/-/health-well-being-puja-krishna-ashtami,-temple-pradhakshina-medical-camp.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2565/-/health-well-being-puja-krishna-ashtami,-temple-pradhakshina-medical-camp.html"
+    },
+    {
       "id": "e1869960c26ebd",
       "title": "Annual Akhand Keertan Smaagam",
       "description": "Annual Akhand Keertan Smaagam Gurudwara Sri Guru Singh Sabha, Model Town Opp: Post Office, Ludhiana Gurudwara Sri Guru Singh Sabha, Model Town Opp: Post Office, Ludhiana Ludhiana (PB) 2027-01-02, Saturday To 2027-01-06, Wednesday 2:00 AM to 5:00 AM",
@@ -5563,7 +5710,7 @@
     {
       "id": "f7dc87785cb14c",
       "title": "Pushpa Seva",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva | Sri Sharadamba Temple (SEVA) Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Jan 2, 2027 Sat, Jan 9, 2027 Sat, Jan 16, 2027 Sat, Jan 2",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pushpa Seva Select a date below at 6:00 PM | Main Temple Sponsor flowers for temple deity worship. One day (Saturday) or full week. Select Date Sat, Jan 2, 2027 Sat, Jan 9, 2027 Sat, Jan 16, 2027 Sat, Jan 23, 2027 Sat, Jan 30, 2027 Sat, Feb 6, 2027 ",
       "start": "2027-01-02T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -5665,6 +5812,27 @@
       "source_name": "Children's Discovery Museum of San Jose Calendar",
       "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
       "registration_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/"
+    },
+    {
+      "id": "a61ed8be764338",
+      "title": "Ganesha, Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "description": "03 Jan 2027 ; 12:00AM Ganesha, Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "start": "2027-01-03T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2566/-/ganesha,-shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2566/-/ganesha,-shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html"
     },
     {
       "id": "94ce619ec3616c",
@@ -6054,6 +6222,27 @@
       "geocode_precision": "street address"
     },
     {
+      "id": "69522970c70f59",
+      "title": "Pradhosham",
+      "description": "04 Jan 2027 ; 12:00AM Pradhosham",
+      "start": "2027-01-04T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2567/-/pradhosham.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2567/-/pradhosham.html"
+    },
+    {
       "id": "4c780696228183",
       "title": "Pradosham Siva Abhishekam",
       "description": "Mon, Jan 4 Monday, January 4 · 1 event 5:30 AM Pradosham Siva Abhishekam Balaji Matha Temple , San Jose Abhishekam Shiva Verified",
@@ -6351,6 +6540,27 @@
       "registration_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/"
     },
     {
+      "id": "110368971be668",
+      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "description": "05 Jan 2027 ; 12:00AM Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "start": "2027-01-05T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2568/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2568/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html"
+    },
+    {
       "id": "faa246e1313aa3",
       "title": "MOCHA Open Studio",
       "description": "Open Studio for children ages 0–10; the official page lists Tue–Fri and 1st/3rd Saturdays, and says closure is through the end of 2026.",
@@ -6621,6 +6831,27 @@
       "source_name": "Children's Discovery Museum of San Jose Calendar",
       "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
       "registration_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/"
+    },
+    {
+      "id": "dd6f8844ec9207",
+      "title": "Hanuman Jayanthi & Amavasai",
+      "description": "06 Jan 2027 ; 12:00AM Hanuman Jayanthi & Amavasai",
+      "start": "2027-01-06T00:00:00-08:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2569/-/hanuman-jayanthi-amavasai.html",
+      "registration_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2569/-/hanuman-jayanthi-amavasai.html"
     },
     {
       "id": "1ba0a5065a7405",
@@ -7588,9 +7819,9 @@
       "registration_url": "https://www.openspace.org/events/guided-activities/touch-grass-phone-free-immersion-0"
     },
     {
-      "id": "d79d2b19728a63",
+      "id": "f1e72bd863c8df",
       "title": "El Día de los Tres Reyes Magos",
-      "description": "",
+      "description": "El Día de los Tres Reyes Magos El Día de los Tres Reyes Magos Saturday, January 9 Three King’s Day honors the Epiphany and is celebrated in Latino communities around the world. Discover",
       "start": "2027-01-09T10:00:00-08:00",
       "end": "2027-01-09T15:00:00-08:00",
       "time_known": true,
@@ -10138,7 +10369,7 @@
     {
       "id": "bc06457fa886c1",
       "title": "Poornima - Satyanarayana Pooja",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Poornima - Satyanarayana Pooja | Sri Sharadamba Temple (SEVA) Poornima - Satyanarayana Pooja Select a date below at 06:30 PM | SEVA Temple Milpitas The Satyanarayan Vratam (or Puja) is a popular Hindu religious ritual dedicated to Lord Vishnu in his",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Poornima - Satyanarayana Pooja Select a date below at 06:30 PM | SEVA Temple Milpitas The Satyanarayan Vratam (or Puja) is a popular Hindu religious ritual dedicated to Lord Vishnu in his form as Satyanarayan, the embodiment of \"Truth\" (Satya). Perf",
       "start": "2027-01-21T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -10346,6 +10577,27 @@
       "registration_url": "https://www.svcctemple.org/SVCCTempleFremont/",
       "address": "40155 Blacow Rd, Fremont, CA",
       "geocode_precision": "street address"
+    },
+    {
+      "id": "52e9295f47a820",
+      "title": "Temple is seeking a part-time Temple Operations Associate – Apply Here",
+      "description": "Thaipoosam Walk 2027 – Registration is now open. Register at https://walk.temple.org Temple is seeking a part-time Temple Operations Associate – Apply Here REVISED THAIPUSAM WALK 2027 - Sat, January 23, 2027- Registration is Now Open (Our printed calendar lists as Sunday, Jan 17 2027, Please update revised Walk date in your calendar) 2027 Temple Calendars are available to purchase at the temple! 2027 Temple Calendars - Mailing Orders can be placed now! Private Puja Request Facility Rental Request Car Puja - Weekdays Only morning 11 AM - 12 PM Weekends - Only between 11.30 AM - 4.30 PM Tonsure / Mundan Puja Information",
+      "start": "2027-01-23T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "Concord",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/images/phocagallery/CSMTJob-Opening.pdf",
+      "registration_url": "https://www.temple.org/images/phocagallery/CSMTJob-Opening.pdf"
     },
     {
       "id": "b25148a5060ea8",
@@ -11477,9 +11729,9 @@
       "geocode_precision": "street address"
     },
     {
-      "id": "73ca99035af62b",
+      "id": "9508aa5c0248ba",
       "title": "Lunar New Year",
-      "description": "",
+      "description": "Lunar New Year Lunar New Year Saturday, January 30 Created in partnership with the Museum’s Chinese and Vietnamese Cultural Advisors, this celebration ushers in a new year with lively performances and hands-on activities. Discover",
       "start": "2027-01-30T10:00:00-08:00",
       "end": "2027-01-30T15:00:00-08:00",
       "time_known": true,
@@ -12496,6 +12748,48 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDcxMw=="
     },
     {
+      "id": "8fc2eb16ef582a",
+      "title": "Nowruz around the World",
+      "description": "Nowruz around the World Nowruz around the World Saturday, March 27 Welcome spring, new beginnings, and the renewal of nature with this ancient holiday observed by more than 300 million people worldwide. Discover",
+      "start": "2027-03-27T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & science",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/nowruz/",
+      "registration_url": "https://www.cdm.org/event/nowruz/"
+    },
+    {
+      "id": "8bb609f5df7d32",
+      "title": "All Celebrations",
+      "description": "Upcoming Celebrations El Día de los Tres Reyes Magos El Día de los Tres Reyes Magos Saturday, January 9 Three King’s Day honors the Epiphany and is celebrated in Latino communities around the world. Discover Lunar New Year Lunar New Year Saturday, January 30 Created in partnership with the Museum’s Chinese and Vietnamese Cultural Advisors, this celebration ushers in a new year with lively performances and hands-on activities. Discover Nowruz around the World Nowruz around the World Saturday, March 27 Welcome spring, new beginnings, and the renewal of nature with this ancient holiday observed by more than 300 million people worldwide. Discover All Celebrations",
+      "start": "2027-03-27T00:00:00",
+      "end": null,
+      "time_known": false,
+      "venue": "",
+      "city": "",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Other",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Museum & science",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/celebrate/",
+      "registration_url": "https://www.cdm.org/celebrate/"
+    },
+    {
       "id": "9c7a74697dba74",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "description": "Simran and Aasaa Dee Vaar Keertan Gurdwara Ontario Khalsa Darbar Dixie Road (Hall 5) 7080 Dixie Rd, Mississauga, ON L5S 1B7 Toronto (ON) 2027-03-27, Saturday 3:00 AM to 9:00 AM",
@@ -12914,6 +13208,27 @@
       "source_name": "Chabot Space & Science Center",
       "source_url": "https://chabotspace.org/calendar/sci-fi-night-forbidden-planet-1956/",
       "registration_url": null
+    },
+    {
+      "id": "f19555fca04825",
+      "title": "Baba Shri Ram Navami Celebration April 10 th Sunday, 2022",
+      "description": "Jal Sal Ram, âGurur Brahma Gurur Vishnu Gurur Devo Maheshwaraâ Beloved Sai Devotees, âOm Shri Sai Nathay Namahâ Baba Shri Ram Navami Celebration April 10 th Sunday, 2022 Let's all come together and be part of Baba Shri Ram Navami Celebration, Temple is open for everyone for Baba Darshan, No appointment needed. Only walk-in. This is a Personal invitation to all devotees of Bay Area and Beyond to come and participate in this Event. Everyone must read Temple guidelines at www.shirdisaidarbar.org Devotees can watch Live all temple activities by going to the website: www.shirdisaidarbar.org Baba Ram Navami day, as this is one of the Main festival of Shirdi Sai Baba. Temple will be accepting Prasad from everyone, Devotees can bring whatever they wish to offer to Baba. Temple will be distributing Prasad also as a to go box, as no eating inside and outside the temple premises is allowed.",
+      "start": "2027-04-10T19:30:00-07:00",
+      "end": null,
+      "time_known": true,
+      "venue": "",
+      "city": "Sunnyvale",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Arts & crafts",
+      "min_age": null,
+      "max_age": null,
+      "price": "",
+      "community": "Hindu temple",
+      "source_name": "Bay Area Hindu Temple – Sunnyvale",
+      "source_url": "https://bayareahindutemple.org/upcoming-events.html",
+      "registration_url": "https://bayareahindutemple.org/upcoming-events.html"
     },
     {
       "id": "3acb417c3fd9b3",
@@ -14814,23 +15129,23 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 1.23,
+      "duration_seconds": 1.44,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "feed_probes": [
         {
           "url": "https://www.510families.com/calendar/rss/",
           "http_status": 403,
           "content_type": "text/html; charset=UTF-8",
-          "bytes": 5671,
+          "bytes": 5673,
           "root": "html",
           "item_count": 0,
-          "first_item_sample": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-r64E1ATGZ5aRDw50K3nYF3&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tM"
+          "first_item_sample": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-qGFfyppquo315Ry08JjDOX&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tM"
         },
         {
           "url": "https://www.510families.com/events/feed/",
           "http_status": 404,
           "content_type": "application/rss+xml; charset=UTF-8",
-          "bytes": 312188,
+          "bytes": 312028,
           "root": "html",
           "item_count": 0,
           "first_item_sample": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n<meta charset=\"UTF-8\">\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventListener(\"DOMContentLoaded\",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>\"function\"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn(\"The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1.\"),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener(\"gform_main_scripts_loaded\",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener(\"gform/theme/scripts_loaded\",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener(\"DOMContentLoaded\",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook(\"action\",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook(\"filter\",o,r,e,t)},doAction:function(o){gform.doHook(\"action\",o,arguments)},applyFilters:function(o){return gform.doHook(\"filter\",o,arguments)},removeAction:function(o,r){gform.removeHook(\"action\",o,r)},removeFilter:function(o,r,e){gform.removeHook(\"filter\",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+\"_\"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks"
@@ -14930,7 +15245,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.68,
       "error": null
     },
     {
@@ -14943,7 +15258,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.31,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -14957,7 +15272,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.68,
       "error": null
     },
     {
@@ -14970,7 +15285,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.56,
+      "duration_seconds": 0.6,
       "error": null
     },
     {
@@ -14983,7 +15298,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.4,
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -14992,15 +15307,16 @@
       "region": "South Bay",
       "community": "Museum & science",
       "discovery_channel": "official_calendars",
-      "found": 34,
-      "status": "seeded",
+      "found": 37,
+      "status": "ok",
       "http_status": 200,
-      "parser": "manual_verified_fallback",
-      "duration_seconds": 0.42,
-      "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
-      "content_type": "text/html",
-      "automation_status": "zero_events",
-      "coverage_mode": "manual_fallback"
+      "parser": "html_cards",
+      "duration_seconds": 0.52,
+      "error": null,
+      "content_type": "text/html; charset=utf-8",
+      "verified_fallback_events_configured": 34,
+      "verified_fallback_events_added": 32,
+      "coverage_mode": "automated_plus_verified_fallback"
     },
     {
       "name": "Palo Alto City Library Events",
@@ -15012,7 +15328,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.65,
+      "duration_seconds": 0.77,
       "error": null
     },
     {
@@ -15025,7 +15341,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "libcal_html",
-      "duration_seconds": 0.41,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15039,7 +15355,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.39,
       "error": null
     },
     {
@@ -15052,7 +15368,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 1.1,
+      "duration_seconds": 0.34,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15066,7 +15382,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.4,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15080,7 +15396,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 2.98,
+      "duration_seconds": 3.82,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15094,7 +15410,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.71,
+      "duration_seconds": 2.65,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15108,7 +15424,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.44,
+      "duration_seconds": 0.36,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15122,9 +15438,9 @@
       "status": "seeded",
       "http_status": 405,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.13,
+      "duration_seconds": 0.14,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
-      "automation_status": "http_error",
+      "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
     },
     {
@@ -15137,7 +15453,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.41,
+      "duration_seconds": 0.36,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15153,7 +15469,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.21,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "zero_events",
@@ -15169,7 +15485,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.39,
       "error": null
     },
     {
@@ -15182,7 +15498,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.34,
+      "duration_seconds": 0.41,
       "error": null
     },
     {
@@ -15195,7 +15511,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.36,
       "error": null
     },
     {
@@ -15208,7 +15524,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.49,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "dynamic_content",
@@ -15224,7 +15540,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "civicplus_rss",
-      "duration_seconds": 0.58,
+      "duration_seconds": 0.31,
       "error": null
     },
     {
@@ -15237,7 +15553,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 0.66,
+      "duration_seconds": 0.8,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 1,
@@ -15256,7 +15572,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.55,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "zero_events",
@@ -15272,7 +15588,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.16,
+      "duration_seconds": 0.19,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "html_bytes": 4043,
@@ -15294,7 +15610,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.15,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -15309,7 +15625,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.45,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html;charset=iso-8859-1",
       "automation_status": "zero_events",
@@ -15325,9 +15641,9 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.28,
+      "duration_seconds": 1.67,
       "error": null,
-      "content_type": "text/html; charset=utf-8"
+      "content_type": "text/html; charset=UTF-8"
     },
     {
       "name": "Bay Area Hindu Temple – Sunnyvale",
@@ -15335,11 +15651,11 @@
       "region": "South Bay",
       "community": "Hindu temple",
       "discovery_channel": "official_calendars",
-      "found": 0,
-      "status": "zero_events",
+      "found": 1,
+      "status": "ok",
       "http_status": 200,
-      "parser": "none",
-      "duration_seconds": 0.22,
+      "parser": "heading_date_cards",
+      "duration_seconds": 1.19,
       "error": null,
       "content_type": "text/html"
     },
@@ -15353,7 +15669,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.96,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15367,7 +15683,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.02,
+      "duration_seconds": 1.03,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15381,7 +15697,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.32,
       "error": null,
       "content_type": "text/html;charset=utf-8"
     },
@@ -15409,7 +15725,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 0.53,
+      "duration_seconds": 2.44,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15423,7 +15739,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.83,
+      "duration_seconds": 0.69,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15437,7 +15753,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.32,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html",
       "automation_status": "zero_events",
@@ -15481,7 +15797,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.38,
+      "duration_seconds": 0.28,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15495,7 +15811,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.39,
+      "duration_seconds": 0.34,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15509,7 +15825,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.49,
+      "duration_seconds": 0.56,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15523,7 +15839,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.18,
+      "duration_seconds": 0.57,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15537,7 +15853,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.44,
+      "duration_seconds": 1.46,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15551,7 +15867,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.53,
+      "duration_seconds": 1.41,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15565,7 +15881,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.36,
+      "duration_seconds": 1.36,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15579,7 +15895,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.26,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15593,7 +15909,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.87,
+      "duration_seconds": 1.61,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15607,7 +15923,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.46,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15621,7 +15937,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.3,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15635,7 +15951,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.24,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15649,7 +15965,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.26,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15663,7 +15979,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 1.68,
+      "duration_seconds": 0.8,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15677,7 +15993,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.23,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "zero_events",
@@ -15693,7 +16009,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.34,
+      "duration_seconds": 0.29,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "zero_events",
@@ -15709,7 +16025,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.15,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15723,7 +16039,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.16,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -15738,7 +16054,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.14,
+      "duration_seconds": 0.19,
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -15751,7 +16067,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 0.21,
+      "duration_seconds": 0.18,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15765,7 +16081,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.25,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15781,7 +16097,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15795,7 +16111,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.31,
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -15808,7 +16124,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.41,
+      "duration_seconds": 0.32,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15824,7 +16140,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.1,
+      "duration_seconds": 0.14,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -15839,7 +16155,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.47,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15855,7 +16171,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.47,
+      "duration_seconds": 1.34,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15869,7 +16185,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.32,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15883,7 +16199,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.27,
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -15896,7 +16212,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.77,
+      "duration_seconds": 0.45,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15910,7 +16226,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.6,
+      "duration_seconds": 0.47,
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -15923,7 +16239,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.45,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15937,7 +16253,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 1.01,
+      "duration_seconds": 0.65,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15953,7 +16269,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.08,
+      "duration_seconds": 0.16,
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -15966,7 +16282,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.82,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15980,7 +16296,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.44,
+      "duration_seconds": 0.34,
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -15993,7 +16309,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 0.39,
+      "duration_seconds": 0.42,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -16007,7 +16323,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 5.23,
+      "duration_seconds": 5.27,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16021,7 +16337,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.39,
+      "duration_seconds": 0.23,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -16035,7 +16351,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.55,
+      "duration_seconds": 0.39,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -16049,9 +16365,9 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.35,
+      "duration_seconds": 1.32,
       "error": null,
-      "content_type": "text/html; charset=utf-8"
+      "content_type": "text/html; charset=UTF-8"
     },
     {
       "name": "Jain Center of Northern California",
@@ -16063,7 +16379,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.2,
+      "duration_seconds": 0.52,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16077,7 +16393,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 1.06,
+      "duration_seconds": 1.54,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -16093,7 +16409,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.7,
+      "duration_seconds": 0.95,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16107,7 +16423,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 2.51,
+      "duration_seconds": 0.16,
       "error": null,
       "content_type": "text/html"
     },
@@ -16117,11 +16433,11 @@
       "region": "East Bay",
       "community": "Hindu temple",
       "discovery_channel": "official_calendars",
-      "found": 0,
-      "status": "zero_events",
+      "found": 11,
+      "status": "ok",
       "http_status": 200,
-      "parser": "none",
-      "duration_seconds": 0.26,
+      "parser": "html_cards",
+      "duration_seconds": 0.86,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -16135,7 +16451,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.24,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html",
       "automation_status": "zero_events",
@@ -16151,7 +16467,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 2.39,
+      "duration_seconds": 2.34,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16165,7 +16481,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -16179,7 +16495,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.35,
+      "duration_seconds": 0.43,
       "error": null,
       "content_type": "text/html; charset=UTF-8",
       "verified_fallback_events_configured": 7,
@@ -16196,7 +16512,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.4,
+      "duration_seconds": 0.38,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16210,7 +16526,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 3.78,
+      "duration_seconds": 3.74,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 9,
@@ -16226,7 +16542,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.61,
+      "duration_seconds": 0.56,
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter.",
       "content_type": "text/html;charset=utf-8"
     },
@@ -16240,7 +16556,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "retail_event_cards",
-      "duration_seconds": 0.41,
+      "duration_seconds": 0.72,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -16254,7 +16570,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.48,
+      "duration_seconds": 0.3,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -16269,7 +16585,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.18,
+      "duration_seconds": 0.24,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -16281,11 +16597,11 @@
       "community": "Event platform",
       "discovery_channel": "event_platforms",
       "found": 0,
-      "status": "http_error",
+      "status": "blocked",
       "http_status": 405,
       "parser": null,
-      "duration_seconds": 0.24,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ca--oakland/family-and-education/"
+      "duration_seconds": 0.23,
+      "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     },
     {
       "name": "Eventbrite – South Bay Children Activities",
@@ -16294,27 +16610,27 @@
       "community": "Event platform",
       "discovery_channel": "event_platforms",
       "found": 0,
-      "status": "http_error",
+      "status": "blocked",
       "http_status": 405,
       "parser": null,
-      "duration_seconds": 0.1,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ca--san-jose/children-activities/"
+      "duration_seconds": 0.07,
+      "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     }
   ],
   "health": {
     "status": "degraded",
     "coverage_complete": false,
     "sources_total": 97,
-    "sources_with_events": 70,
-    "sources_automated_with_events": 47,
-    "sources_seeded_fallback": 23,
-    "sources_without_events": 27,
-    "sources_zero_events": 17,
+    "sources_with_events": 72,
+    "sources_automated_with_events": 50,
+    "sources_seeded_fallback": 22,
+    "sources_without_events": 25,
+    "sources_zero_events": 15,
     "sources_with_errors": 16,
     "sources_dynamic": 1,
-    "coverage_percent": 72.2,
-    "zero_event_ratio": 0.186,
-    "events_total": 687
+    "coverage_percent": 74.2,
+    "zero_event_ratio": 0.165,
+    "events_total": 702
   },
   "source_coverage_gaps": [
     {
@@ -16329,15 +16645,6 @@
     {
       "name": "Sri Krishna Balaram Mandir / IHF – Milpitas",
       "url": "https://www.ihfusa.org/",
-      "status": "zero_events",
-      "found": 0,
-      "http_status": 200,
-      "parser": "none",
-      "error": null
-    },
-    {
-      "name": "Bay Area Hindu Temple – Sunnyvale",
-      "url": "https://bayareahindutemple.org/upcoming-events.html",
       "status": "zero_events",
       "found": 0,
       "http_status": 200,
@@ -16516,15 +16823,6 @@
       "error": null
     },
     {
-      "name": "Shiva Murugan Temple",
-      "url": "https://www.temple.org/",
-      "status": "zero_events",
-      "found": 0,
-      "http_status": 200,
-      "parser": "none",
-      "error": null
-    },
-    {
       "name": "The Sikh Center / Gurdwara Sahib",
       "url": "https://thesikhcenter.com/",
       "status": "zero_events",
@@ -16545,20 +16843,20 @@
     {
       "name": "Eventbrite – East Bay Family & Kids Events",
       "url": "https://www.eventbrite.com/d/ca--oakland/family-and-education/",
-      "status": "http_error",
+      "status": "blocked",
       "found": 0,
       "http_status": 405,
       "parser": null,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ca--oakland/family-and-education/"
+      "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     },
     {
       "name": "Eventbrite – South Bay Children Activities",
       "url": "https://www.eventbrite.com/d/ca--san-jose/children-activities/",
-      "status": "http_error",
+      "status": "blocked",
       "found": 0,
       "http_status": 405,
       "parser": null,
-      "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.com/d/ca--san-jose/children-activities/"
+      "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     }
   ],
   "notes": "Every enabled source is audited each run. A source is covered only when at least one dated event is extracted; zero results are not fabricated and require source/feed/parser review. Confirm details with organizers."
