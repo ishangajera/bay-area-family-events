@@ -29,3 +29,18 @@
 .discovery-channel b{font-size:.92rem}
 .discovery-channel small,.discovery-note{color:var(--muted,#667085);line-height:1.45}
 .discovery-note{margin:14px 0 0;font-size:.86rem}
+
+/* Human discovery review queue */
+.review-queue{margin-top:22px;padding-top:20px;border-top:1px solid var(--line,#e5e7eb)}
+.review-queue-head,.review-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.review-queue-head h3{margin:3px 0 6px;font-size:1.15rem}
+.review-queue-head p:not(.eyebrow){margin:0;max-width:720px;color:var(--muted,#667085);font-size:.9rem;line-height:1.5}
+.review-card{padding:15px;margin-top:12px;border:1px solid var(--line,#e5e7eb);border-radius:14px;background:rgba(255,255,255,.58)}
+.review-card-head b{display:block;line-height:1.35}
+.review-card-head small,.review-hint{display:block;margin-top:5px;color:var(--muted,#667085);font-size:.78rem;line-height:1.45}
+.review-card>p{margin:10px 0;color:var(--muted,#667085);font-size:.88rem;line-height:1.5}
+.review-actions{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+.review-link{font-size:.88rem;font-weight:650;color:var(--accent,#315f9b);text-decoration:none}
+.review-link.primary{padding:8px 12px;border:1px solid var(--line,#cbd5e1);border-radius:9px;background:#fff}
+.reviewed-list{margin-top:16px;color:var(--muted,#667085);font-size:.85rem}
+.reviewed-list li{margin:7px 0;line-height:1.4}
