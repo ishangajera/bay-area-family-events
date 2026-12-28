@@ -1,0 +1,41 @@
+name: Process event review
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: event-review-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  review:
+    if: contains(github.event.issue.labels.*.name, 'event-review')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate and apply review decision
+        run: python scripts/process_event_review.py
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+      - name: Commit approved events and review status
+        run: |
+          if git diff --quiet -- data/approved_events.json data/discovery_candidates.json; then
+            echo "No review data changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/approved_events.json data/discovery_candidates.json
+          git commit -m "Apply event review #${{ github.event.issue.number }}"
+          git push
+      - name: Close processed review issue
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$ISSUE_NUMBER" --comment "Review processed. Approved events are now part of the verified event feed on the next collection run. Rejected leads are retained in the audit queue."
