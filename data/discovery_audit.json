@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T01:03:25.281486+00:00",
+  "generated_at": "2026-12-28T01:03:52.681205+00:00",
   "collection_generated_at": "2026-12-28T01:03:25.103124+00:00",
   "summary": {
     "events_total": 702,
-    "new_events_since_previous_collection": 122,
+    "new_events_since_previous_collection": 702,
     "sources_total": 95,
     "sources_with_events": 72,
     "sources_without_events": 23,
@@ -37,12 +37,1044 @@
   },
   "new_events": [
     {
+      "key": "278b467af79cc0b93488",
+      "title": "WinterFest: Frosty Science",
+      "start": "2026-12-26T10:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2026-12-26/",
+      "region": "East Bay"
+    },
+    {
+      "key": "95b946f23e043a0fd5ba",
+      "title": "Holidays",
+      "start": "2026-12-26T16:30:00-08:00",
+      "source_name": "Filoli Events",
+      "source_url": "https://filoli.org/whats-on/events/?category=3610",
+      "region": "Peninsula"
+    },
+    {
+      "key": "5f7f029f92985eeedf33",
+      "title": "Families & Kids",
+      "start": "2026-12-26T16:30:00-08:00",
+      "source_name": "Filoli Events",
+      "source_url": "https://filoli.org/whats-on/events/?category=3441",
+      "region": "Peninsula"
+    },
+    {
+      "key": "7c4419b118b04831f66a",
+      "title": "Ballroom Champagne Lounge",
+      "start": "2026-12-26T16:30:00-08:00",
+      "source_name": "Filoli Events",
+      "source_url": "https://filoli.org/whats-on/events/ballroom-champagne-lounge/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "78141e0ea5bc4e751184",
+      "title": "Private Fire Pit Experience",
+      "start": "2026-12-26T16:30:00-08:00",
+      "source_name": "Filoli Events",
+      "source_url": "https://filoli.org/whats-on/events/private-fire-pit-experience/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "3707ef465e31b234d43f",
+      "title": "Sankata Hara Chaturthi",
+      "start": "2026-12-26T18:30:00-08:00",
+      "source_name": "Sunnyvale Hindu Temple & Community Center",
+      "source_url": "https://www.sunnyvale-hindutemple.org/new-temple-site/index.html",
+      "region": "South Bay"
+    },
+    {
+      "key": "9756335ef65e301e46fa",
+      "title": "Community Youth Art Show",
+      "start": "2026-12-27T00:00:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff8fc",
+      "region": "North Bay"
+    },
+    {
+      "key": "601345c726f72af6bb53",
+      "title": "Canceled: FULL Social: Dungeons and Dragons",
+      "start": "2026-12-27T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/27/full-social-dungeons-and-dragons",
+      "region": "San Francisco"
+    },
+    {
+      "key": "4f40cc559f5608ad59fa",
+      "title": "Quick View",
+      "start": "2026-12-27T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/167747",
+      "region": "San Francisco"
+    },
+    {
+      "key": "203f5464555e72cdae16",
+      "title": "Winter Reading Scavenger Hunt",
+      "start": "2026-12-27T00:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa2e",
+      "region": "South Bay"
+    },
+    {
+      "key": "0d56cbc0d12e9846ba4f",
+      "title": "Library Closed",
+      "start": "2026-12-27T00:00:00-08:00",
+      "source_name": "Sunnyvale Public Library Events",
+      "source_url": "https://sunnyvale.libcal.com/event/17868981",
+      "region": "South Bay"
+    },
+    {
+      "key": "4e413810b0210a38ed24",
+      "title": "Closure: Christmas",
+      "start": "2026-12-27T00:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/691cc39a06078d360078840c",
+      "region": "Peninsula"
+    },
+    {
+      "key": "876f7b75c13b3b9ef762",
+      "title": "Dec 27",
+      "start": "2026-12-27T00:00:00-08:00",
+      "source_name": "Radha Krishna Temple of Bay Area – San Jose",
+      "source_url": "https://rktbayarea.org/events",
+      "region": "South Bay"
+    },
+    {
+      "key": "57463a9d10e1f6fe97b9",
+      "title": "Cycle Track Open All Day",
+      "start": "2026-12-27T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10797&month=12&year=2026&day=27&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "4e42f5db1790a5c33802",
+      "title": "6:15 AM – 7:45 AM (Morning)",
+      "start": "2026-12-27T06:15:00-08:00",
+      "source_name": "Shirdi Sai Parivaar",
+      "source_url": "https://shirdisaiparivaar.org/",
+      "region": "South Bay"
+    },
+    {
+      "key": "9ef491b44ac937e0db7d",
+      "title": "Offerings",
+      "start": "2026-12-27T06:15:00-08:00",
+      "source_name": "Shirdi Sai Parivaar",
+      "source_url": "https://shirdisaiparivaar.org/event/toy-blanket-drive-2026/",
+      "region": "South Bay"
+    },
+    {
+      "key": "9fa09f6ffc0571564527",
+      "title": "WinterFest: Frosty Science",
+      "start": "2026-12-27T10:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2026-12-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "e651e5efa132009186b5",
+      "title": "Hanuman Chalisa",
+      "start": "2026-12-27T11:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/dcd83e33-a3d9-4d86-8a7f-38172b1842b6",
+      "region": "South Bay"
+    },
+    {
+      "key": "824cf72a7b608e5e6907",
+      "title": "Sri Ganesha Abhishekha",
+      "start": "2026-12-27T11:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/a7e2dfd3-e549-49cd-915b-09080a9333b6",
+      "region": "South Bay"
+    },
+    {
+      "key": "0a85773e9cdf15f42f40",
+      "title": "North Pole Nights",
+      "start": "2026-12-27T13:00:00+00:00",
+      "source_name": "Gilroy Gardens",
+      "source_url": "https://www.gilroygardens.org/mc-events/north-pole-nights-17/?mc_id=618",
+      "region": "South Bay"
+    },
+    {
+      "key": "5bcd92361dae83720035",
+      "title": "Glowfari",
+      "start": "2026-12-27T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "3b88d2f2c16787bc649c",
+      "title": "Community Youth Art Show",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff8fd",
+      "region": "North Bay"
+    },
+    {
+      "key": "e0a867decb0f08263043",
+      "title": "Activity: Monday Morning Play",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/activity-monday-morning-play",
+      "region": "San Francisco"
+    },
+    {
+      "key": "260a72d1163cbe0d967e",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/162626",
+      "region": "San Francisco"
+    },
+    {
+      "key": "757a442e01413af1ba97",
+      "title": "Activity: OWLS Older Writers Laboratory",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/activity-owls-older-writers-laboratory",
+      "region": "San Francisco"
+    },
+    {
+      "key": "979acb5d170a0fe727d6",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/147211",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1869b99ba11b1fa56692",
+      "title": "Storytime: For Babies",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-babies",
+      "region": "San Francisco"
+    },
+    {
+      "key": "835c0bf20777720cd4e4",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/136917",
+      "region": "San Francisco"
+    },
+    {
+      "key": "14b180940592e19e7087",
+      "title": "Storytime: For Families",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-families",
+      "region": "San Francisco"
+    },
+    {
+      "key": "76ff9d8a88abef1f18a2",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/150768",
+      "region": "San Francisco"
+    },
+    {
+      "key": "6a1006805b7dff1bfb77",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-toddlers",
+      "region": "San Francisco"
+    },
+    {
+      "key": "c92ceab6970e0d369f87",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/106410",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b06417f97c868d7b09be",
+      "title": "Storytime: For Babies",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-babies-2",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a193be00e45a8099efd0",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/170885",
+      "region": "San Francisco"
+    },
+    {
+      "key": "bf3d2a19af5faabab23f",
+      "title": "Storytime: For Babies",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-babies-0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8b61434c309ba3c63fb8",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/139144",
+      "region": "San Francisco"
+    },
+    {
+      "key": "e23f296e6a41ebbcd021",
+      "title": "Storytime: For Families",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-families-0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "7174a62f7d163b7cf91f",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/135663",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2e789de4b8d38fef6613",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-toddlers-2",
+      "region": "San Francisco"
+    },
+    {
+      "key": "131a583f995a51b86009",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/163081",
+      "region": "San Francisco"
+    },
+    {
+      "key": "74eac0b1cd0f54cad875",
+      "title": "Storytime: For Babies",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-babies-1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "e6271fec82699ff867ad",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/162583",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b121ba399965a1bb3be2",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-toddlers-1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5f5293f3fd57bd235a7e",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/144579",
+      "region": "San Francisco"
+    },
+    {
+      "key": "bf07dfb56da37c9f2c42",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-toddlers-3",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2c86b66a261a3e86153e",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/166140",
+      "region": "San Francisco"
+    },
+    {
+      "key": "d5a9036664aa34bbc6a5",
+      "title": "Celebration: Kwanzaa 2026—Ujima",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/celebration-kwanzaa-2026-ujima",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2a2e631b8a8c1c7165d5",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/165982",
+      "region": "San Francisco"
+    },
+    {
+      "key": "bb9d68d750babdc85a8d",
+      "title": "Workshop: SFFD CPR and Stop the Bleed",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/workshop-sffd-cpr-and-stop-bleed",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5ec89458e0539919a6a4",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/159314",
+      "region": "San Francisco"
+    },
+    {
+      "key": "dd103bffc8f852b51ec5",
+      "title": "Activity: Shut Up and Write",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/activity-shut-and-write",
+      "region": "San Francisco"
+    },
+    {
+      "key": "cb579347c45d167d3caf",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/145674",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8ba2ccef110c7e98c901",
+      "title": "Activity: Beginners Tai Chi with Patrick Lau",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/activity-beginners-tai-chi-patrick-lau",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5a6f25e3533ff4e7b667",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/132993",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8f49cad2b780b82a1b78",
+      "title": "Canceled: Tutorial: Drop-In eBook Help",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/tutorial-drop-ebook-help",
+      "region": "San Francisco"
+    },
+    {
+      "key": "49b70065416ad4c31a9a",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/137872",
+      "region": "San Francisco"
+    },
+    {
+      "key": "58b9be3aba676817e105",
+      "title": "Activity: Advanced Tai Chi with Patrick Lau",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/activity-advanced-tai-chi-patrick-lau",
+      "region": "San Francisco"
+    },
+    {
+      "key": "7c78527a456a7b5f8132",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/133040",
+      "region": "San Francisco"
+    },
+    {
+      "key": "7186f4ae3e3d0589e740",
+      "title": "Activity: New Year's Reflective Writing",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/activity-new-years-reflective-writing",
+      "region": "San Francisco"
+    },
+    {
+      "key": "9c53be6beeb2c3d95f80",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/168992",
+      "region": "San Francisco"
+    },
+    {
+      "key": "47f39d53533819281dfc",
+      "title": "Film: Repeat Performance",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/film-repeat-performance",
+      "region": "San Francisco"
+    },
+    {
+      "key": "dd8005dc09ead20b643b",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/157644",
+      "region": "San Francisco"
+    },
+    {
+      "key": "89159e88c87c851fab17",
+      "title": "Storytime: For Toddlers",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/28/storytime-toddlers-0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5f9e46e6a757557cfc08",
+      "title": "Quick View",
+      "start": "2026-12-28T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/131606",
+      "region": "San Francisco"
+    },
+    {
+      "key": "632ff814cb41e4518635",
+      "title": "Winter Reading Scavenger Hunt",
+      "start": "2026-12-28T00:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b0f193df73c4c0284f3f23e",
+      "region": "South Bay"
+    },
+    {
+      "key": "bd5eb26276217cefde13",
+      "title": "Winter Reading Scavenger Hunt",
+      "start": "2026-12-28T00:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa2f",
+      "region": "South Bay"
+    },
+    {
+      "key": "d0d7b22fccf57e3cbef9",
+      "title": "Library Closes at 6 p.m.",
+      "start": "2026-12-28T00:00:00-08:00",
+      "source_name": "Sunnyvale Public Library Events",
+      "source_url": "https://sunnyvale.libcal.com/event/17868982",
+      "region": "South Bay"
+    },
+    {
       "key": "904846920d113795c9b0",
       "title": "Krishna Sashti",
       "start": "2026-12-28T00:00:00-08:00",
       "source_name": "Shiva Murugan Temple",
       "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2560/-/krishna-sashti.html",
       "region": "East Bay"
+    },
+    {
+      "key": "0e5f237ff9b7f66b9a78",
+      "title": "Cycle Track Open All Day",
+      "start": "2026-12-28T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10798&month=12&year=2026&day=27&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5cc90d4cae054f6ed8aa",
+      "title": "Winter Discourse Series 2026 — Bhagavad Gita Chapter 2",
+      "start": "2026-12-28T06:30:00-08:00",
+      "source_name": "Chinmaya Mission San Jose",
+      "source_url": "https://www.cmsj.org/events/",
+      "region": "South Bay"
+    },
+    {
+      "key": "ac025099e83a9eb4c6ce",
+      "title": "Baby Bounce Storytime",
+      "start": "2026-12-28T10:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/69542c18111b9da65ca99f05",
+      "region": "Peninsula"
+    },
+    {
+      "key": "90af9e0b810d5083c58a",
+      "title": "Toddler Time",
+      "start": "2026-12-28T10:00:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b04cfaf3d53232988767736",
+      "region": "North Bay"
+    },
+    {
+      "key": "876b1c13d53305ea5a9d",
+      "title": "WinterFest: Frosty Science",
+      "start": "2026-12-28T10:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "3b3428903e2ff9771a19",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2026-12-28T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "342cb6908d9aa4ca1516",
+      "title": "Open Jump",
+      "start": "2026-12-28T10:30:00-08:00",
+      "source_name": "510 Families",
+      "source_url": "https://www.510families.com/calendar/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "3e69f06479fa380c24db",
+      "title": "Toddler Art",
+      "start": "2026-12-28T10:30:00-08:00",
+      "source_name": "510 Families",
+      "source_url": "https://www.510families.com/calendar/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "8bd909f4fa64d544b927",
+      "title": "Toddler Storytime With Stay and Play",
+      "start": "2026-12-28T10:30:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/694c36852c65973d00143b1f",
+      "region": "Peninsula"
+    },
+    {
+      "key": "74a7dd51b2c03142083d",
+      "title": "Family Storytime",
+      "start": "2026-12-28T10:30:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6adb978829c3d6003331ef74",
+      "region": "Peninsula"
+    },
+    {
+      "key": "ba233643590a41945ed1",
+      "title": "Grand Family Storytime",
+      "start": "2026-12-28T10:30:00-08:00",
+      "source_name": "South San Francisco Public Library Events",
+      "source_url": "https://www.ssfca.gov/Departments/Library/Library-Calendar",
+      "region": "Peninsula"
+    },
+    {
+      "key": "e5c679f219c8536b2153",
+      "title": "Toddler Storytime",
+      "start": "2026-12-28T10:30:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/6ab57b6e08693b0f73745f4b",
+      "region": "East Bay"
+    },
+    {
+      "key": "0d58a3b5128293de6302",
+      "title": "Tot Splash (Ages 7 and Under)",
+      "start": "2026-12-28T11:00:00-08:00",
+      "source_name": "510 Families",
+      "source_url": "https://www.510families.com/calendar/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "973770335d4e29ca9327",
+      "title": "Baby Bounce",
+      "start": "2026-12-28T11:45:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/695bf20e1f01fb76cec4d509",
+      "region": "East Bay"
+    },
+    {
+      "key": "5061f3227a32fdc7882e",
+      "title": "Free Faux Ice Skating",
+      "start": "2026-12-28T12:00:00-08:00",
+      "source_name": "510 Families",
+      "source_url": "https://www.510families.com/calendar/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "55e4dafb39fa177dfb6b",
+      "title": "Baby Bounce Storytime With Stay and Play!",
+      "start": "2026-12-28T12:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6a6bb415e9de6536001f68e9",
+      "region": "Peninsula"
+    },
+    {
+      "key": "73ee583b1a8420225055",
+      "title": "Free Meals at the Library / Comida gratis en la biblioteca",
+      "start": "2026-12-28T12:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6a67c9d1cca66c2f00a66843",
+      "region": "Peninsula"
+    },
+    {
+      "key": "87c1f9dc62398f1559d0",
+      "title": "Build It Day",
+      "start": "2026-12-28T13:00:00-08:00",
+      "source_name": "510 Families",
+      "source_url": "https://www.510families.com/calendar/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "cf7caf8d64313a74c23d",
+      "title": "Games Galore Retro Edition",
+      "start": "2026-12-28T13:00:00-08:00",
+      "source_name": "510 Families",
+      "source_url": "https://www.510families.com/calendar/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "bc5be301f6a487822486",
+      "title": "Build It Day",
+      "start": "2026-12-28T13:00:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6afcbe34e14c170074ff48b6",
+      "region": "East Bay"
+    },
+    {
+      "key": "b84468f76b5e75d06c67",
+      "title": "Whimsy Winter Wonderland",
+      "start": "2026-12-28T14:00:00-08:00",
+      "source_name": "510 Families",
+      "source_url": "https://www.510families.com/calendar/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "1df1bbb4c362d8bd91b1",
+      "title": "Voyagers Book Club for Grades 3 & 4",
+      "start": "2026-12-28T14:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6afe83a38b254c003ada6a08",
+      "region": "South Bay"
+    },
+    {
+      "key": "09332fb36b14feb867fe",
+      "title": "Mending Mondays",
+      "start": "2026-12-28T14:00:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b04ce5af018c30033451b7c",
+      "region": "North Bay"
+    },
+    {
+      "key": "b6fde3661e75d70df664",
+      "title": "After School Meals",
+      "start": "2026-12-28T15:00:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6a67d4c59943bdf31ea207b0",
+      "region": "East Bay"
+    },
+    {
+      "key": "3c344ea8b35e3650a2dc",
+      "title": "Preschool Storytime",
+      "start": "2026-12-28T15:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6a8cbbfaaafa6100295edb23",
+      "region": "Peninsula"
+    },
+    {
+      "key": "914634926c23d9922b75",
+      "title": "Elmhurst Branch Lego Club",
+      "start": "2026-12-28T15:00:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/695bf1f648a98474cec38295",
+      "region": "East Bay"
+    },
+    {
+      "key": "839b62726d87f8c0f59b",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2026-12-28T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "722506c0fa1ef59ff5df",
+      "title": "Free Meals at the Library / Comida Gratis en la Biblioteca",
+      "start": "2026-12-28T15:15:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6a8df9a4aafa6100295f1440",
+      "region": "Peninsula"
+    },
+    {
+      "key": "721d523dca3b61f371ec",
+      "title": "Game Zone",
+      "start": "2026-12-28T15:30:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6a67cb469943bdf31ea20300",
+      "region": "South Bay"
+    },
+    {
+      "key": "bf1b44d08f24abb0df32",
+      "title": "Chess for Beginners",
+      "start": "2026-12-28T16:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6a7e0ad9d4b10d0030064678",
+      "region": "South Bay"
+    },
+    {
+      "key": "e5a82f7b19f47ddc75b6",
+      "title": "STEM Club: Penguin Zipline Challenge",
+      "start": "2026-12-28T16:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6a5008e7cca66c2f00a25b0e",
+      "region": "South Bay"
+    },
+    {
+      "key": "21815a8a5e5419d68313",
+      "title": "Make It Mondays: Wintery Cardinal",
+      "start": "2026-12-28T16:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6a3d7c4a86636e3d0050a03c",
+      "region": "South Bay"
+    },
+    {
+      "key": "0e5f2d07d60218db34cb",
+      "title": "STEAM Team: Calming Bracelets",
+      "start": "2026-12-28T16:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6afcd591e5605400508cfb22",
+      "region": "Peninsula"
+    },
+    {
+      "key": "2f08dfb3ea909359b438",
+      "title": "Fun Family Time! | ¡Tiempo Divertido en Familia!",
+      "start": "2026-12-28T16:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6b0008f8d164f314d93cedd8",
+      "region": "Peninsula"
+    },
+    {
+      "key": "22d5edaa57f3bf44c68d",
+      "title": "Knitting, Crocheting, Tatting, and Bobbin Lace Club",
+      "start": "2026-12-28T16:30:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6a655635f494c55649eb2df1",
+      "region": "South Bay"
+    },
+    {
+      "key": "a2e7620c76ac2ff4031b",
+      "title": "Glowfari",
+      "start": "2026-12-28T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "10655caf5550e20a9ee7",
+      "title": "North Pole Nights",
+      "start": "2026-12-28T17:00:00+00:00",
+      "source_name": "Gilroy Gardens",
+      "source_url": "https://www.gilroygardens.org/mc-events/north-pole-nights-12/?mc_id=619",
+      "region": "South Bay"
+    },
+    {
+      "key": "988d43c958d011b96908",
+      "title": "Paws for Tales",
+      "start": "2026-12-28T17:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6a3ad25a0e851028002cab7c",
+      "region": "Peninsula"
+    },
+    {
+      "key": "228e5e05d2cea1cca4cc",
+      "title": "Family Storytime",
+      "start": "2026-12-28T17:15:00-08:00",
+      "source_name": "510 Families",
+      "source_url": "https://www.510families.com/calendar/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "f2909ad15ec222527447",
+      "title": "Family Storytime",
+      "start": "2026-12-28T17:15:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6b17327ecd7a901fddc1f6b5",
+      "region": "East Bay"
+    },
+    {
+      "key": "d4b0d887edbda14ded51",
+      "title": "Family Game Night",
+      "start": "2026-12-28T17:30:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6af64f60ec8cc5003a239900",
+      "region": "East Bay"
+    },
+    {
+      "key": "ba4c288270202ba69e6b",
+      "title": "Community Poetry Group",
+      "start": "2026-12-28T17:30:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6930e352b5ff47300055f8ec",
+      "region": "North Bay"
+    },
+    {
+      "key": "fd5759724991cd578a7d",
+      "title": "Winter Movie at the Library",
+      "start": "2026-12-28T17:30:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b11cde96aa6bd003a324809",
+      "region": "East Bay"
+    },
+    {
+      "key": "3a35a4aa80f954002220",
+      "title": "Rudra Abhisheka",
+      "start": "2026-12-28T18:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/a11196b5-c8c2-4036-a8fd-9d2feb624a6e",
+      "region": "South Bay"
+    },
+    {
+      "key": "14d52ba5df31ccd17bab",
+      "title": "Shashthi - Archana",
+      "start": "2026-12-28T18:00:00-08:00",
+      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
+      "source_url": "https://www.sharadaseva.org/events/shashthi",
+      "region": "South Bay"
+    },
+    {
+      "key": "971e045a919b2b04b35e",
+      "title": "Monday Rudrabhishekam",
+      "start": "2026-12-28T18:00:00-08:00",
+      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
+      "source_url": "https://www.sharadaseva.org/events/monday-rudrabhishekam-",
+      "region": "South Bay"
+    },
+    {
+      "key": "4efc5e89c5b2c34bbc91",
+      "title": "Monday Evening Storytime",
+      "start": "2026-12-28T18:30:00-08:00",
+      "source_name": "510 Families",
+      "source_url": "https://www.510families.com/calendar/2026-12-28/",
+      "region": "East Bay"
+    },
+    {
+      "key": "45b92f03167e96e5112f",
+      "title": "Pajama Storytime / Hora de cuentos en pijama",
+      "start": "2026-12-28T18:30:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b2d7309c3c08a00336e7375",
+      "region": "South Bay"
+    },
+    {
+      "key": "34e01f76b413670d10c0",
+      "title": "Community Youth Art Show",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff8fe",
+      "region": "North Bay"
+    },
+    {
+      "key": "08f6509bc1bb84c3db41",
+      "title": "Tutorial: Meet One-on-One with a Financial Counselor",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/tutorial-meet-one-one-financial-counselor",
+      "region": "San Francisco"
+    },
+    {
+      "key": "846dc3f483a948a97678",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/162187",
+      "region": "San Francisco"
+    },
+    {
+      "key": "027ce18d01298e8b0102",
+      "title": "教程: 基本科技協助 (中文和英文) / Tutorial: English and Chinese Tech Drop-In",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/jiaocheng-jibenkejixiezhu-zhongwenheyingwen-tutorial-english-and-chinese-tech",
+      "region": "San Francisco"
+    },
+    {
+      "key": "7222252bd9e36f09f272",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/157443",
+      "region": "San Francisco"
+    },
+    {
+      "key": "278a77820474d3ff1b59",
+      "title": "Storytime: For Babies",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-babies-3",
+      "region": "San Francisco"
+    },
+    {
+      "key": "bf710f72256d8be19210",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/162894",
+      "region": "San Francisco"
+    },
+    {
+      "key": "6a82b9df16a7c53d986d",
+      "title": "The \"Twelve Days of Christmas\" Hidden Image Search",
+      "start": "2026-12-29T00:00:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6aff8a8dd164f314d93cddff",
+      "region": "East Bay"
+    },
+    {
+      "key": "f1b7ae80bf90efbc55e7",
+      "title": "Winter Reading Scavenger Hunt",
+      "start": "2026-12-29T00:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b0f193df73c4c0284f3f23f",
+      "region": "South Bay"
+    },
+    {
+      "key": "f7686f898bff244e82e0",
+      "title": "Winter Reading Scavenger Hunt",
+      "start": "2026-12-29T00:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa30",
+      "region": "South Bay"
+    },
+    {
+      "key": "4e10321aa542797b120a",
+      "title": "LEGO Winter Wonderland",
+      "start": "2026-12-29T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+      "region": "South Bay"
+    },
+    {
+      "key": "aa01ff0358d79393ebbc",
+      "title": "Iceless Skating Rink",
+      "start": "2026-12-29T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "712b985931f7c6b4f3b4",
+      "title": "Discover the Holidays",
+      "start": "2026-12-29T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
+      "key": "0558761e4ab8b9d2fdab",
+      "title": "Library Closes at 6 p.m.",
+      "start": "2026-12-29T00:00:00-08:00",
+      "source_name": "Sunnyvale Public Library Events",
+      "source_url": "https://sunnyvale.libcal.com/event/17868983",
+      "region": "South Bay"
     },
     {
       "key": "9728c705ce0becb43dc0",
@@ -53,6 +1085,358 @@
       "region": "East Bay"
     },
     {
+      "key": "e1618a707963b04cea27",
+      "title": "Cycle Track Open All Day",
+      "start": "2026-12-29T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10799&month=12&year=2026&day=27&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "91cd41131abe971beeeb",
+      "title": "Winter Discourse Series 2026 — Bhagavad Gita Chapter 2",
+      "start": "2026-12-29T06:30:00-08:00",
+      "source_name": "Chinmaya Mission San Jose",
+      "source_url": "https://www.cmsj.org/events/",
+      "region": "South Bay"
+    },
+    {
+      "key": "ac176d42ace7ec6847e9",
+      "title": "Preschool and Family Storytime",
+      "start": "2026-12-29T09:30:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6903b5c4c313c23700dfba79",
+      "region": "North Bay"
+    },
+    {
+      "key": "9b0010255a3676c8d276",
+      "title": "Bilingual Storytime",
+      "start": "2026-12-29T09:30:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6a3337e8361280dd2264bee7",
+      "region": "North Bay"
+    },
+    {
+      "key": "ad075e205668ebd8031e",
+      "title": "Open Sewing",
+      "start": "2026-12-29T10:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6a4591970e851028002e8f95",
+      "region": "Peninsula"
+    },
+    {
+      "key": "9d5a7b7741890a13b5ad",
+      "title": "Family Storytime",
+      "start": "2026-12-29T10:00:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6954591d2c65973d00150862",
+      "region": "Peninsula"
+    },
+    {
+      "key": "ce4c247448875f58d1a0",
+      "title": "Family Playdate",
+      "start": "2026-12-29T10:00:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b00c3b604009d003389ff16",
+      "region": "North Bay"
+    },
+    {
+      "key": "7a38c5f7823f08fa5187",
+      "title": "WinterFest: Frosty Science",
+      "start": "2026-12-29T10:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2026-12-29/",
+      "region": "East Bay"
+    },
+    {
+      "key": "4b19c9e35beac40a96e8",
+      "title": "Bilingual Storytime",
+      "start": "2026-12-29T10:15:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6a3337a4dcc1022f0039fb56",
+      "region": "North Bay"
+    },
+    {
+      "key": "e91e17cd5dc97fdbb543",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2026-12-29T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "9e72d6ebe448a2ac923b",
+      "title": "Storytime and Playtime",
+      "start": "2026-12-29T10:15:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/695bf1f20c4aad14d373ca60",
+      "region": "East Bay"
+    },
+    {
+      "key": "b93a18c46b6c93f72228",
+      "title": "Toddler Storytime",
+      "start": "2026-12-29T10:15:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/696417db6faf374bd5933143",
+      "region": "East Bay"
+    },
+    {
+      "key": "c1fe3103ce5fe74863a0",
+      "title": "Musical Storytime With Stay and Play at San Pedro Valley Park",
+      "start": "2026-12-29T10:30:00-08:00",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/694481b52c65973d00135e0c",
+      "region": "Peninsula"
+    },
+    {
+      "key": "21ada0f37b965e2a7a1b",
+      "title": "Latin Dance Fitness Class",
+      "start": "2026-12-29T10:30:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0dd8f62c76170041cff1fd",
+      "region": "East Bay"
+    },
+    {
+      "key": "2ffb86c93d41a2efbf53",
+      "title": "Storytime and Garden Play",
+      "start": "2026-12-29T11:00:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/695bf1f80c4aad14d373ca94",
+      "region": "East Bay"
+    },
+    {
+      "key": "114afec2ea5db1e5c3b6",
+      "title": "Family Storytime",
+      "start": "2026-12-29T11:00:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/6a1a16a4748daf857d5a3d1a",
+      "region": "East Bay"
+    },
+    {
+      "key": "4002fbdc31c197d7a3cd",
+      "title": "Tours",
+      "start": "2026-12-29T11:00:00-08:00",
+      "source_name": "Filoli Events",
+      "source_url": "https://filoli.org/whats-on/events/?category=3454",
+      "region": "Peninsula"
+    },
+    {
+      "key": "aac7609852ff616497b4",
+      "title": "Filoli Unwrapped",
+      "start": "2026-12-29T11:00:00-08:00",
+      "source_name": "Filoli Events",
+      "source_url": "https://filoli.org/whats-on/events/filoli-unwrapped/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "213102477d599ca96792",
+      "title": "Art in the Park",
+      "start": "2026-12-29T11:00:00-08:00",
+      "source_name": "East Bay Regional Parks",
+      "source_url": "https://www.ebparks.org/sites/default/files/RIN-Nov-Dec-2026.pdf?v=20261019",
+      "region": "East Bay"
+    },
+    {
+      "key": "1ae2da11eaf6109a21c5",
+      "title": "Baby Bounce",
+      "start": "2026-12-29T11:45:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/692f34e97eb3e43000270d3d",
+      "region": "East Bay"
+    },
+    {
+      "key": "643c9d1370ad8561bd14",
+      "title": "Movie Time: Frozen",
+      "start": "2026-12-29T12:00:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f1b9d8a070502e5856669",
+      "region": "East Bay"
+    },
+    {
+      "key": "8bda444c4d21c3010c8a",
+      "title": "Baby Stay and Play",
+      "start": "2026-12-29T12:00:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b199a1a574fc429af34521e",
+      "region": "East Bay"
+    },
+    {
+      "key": "d92478c88e4ae2e20c67",
+      "title": "Centerville",
+      "start": "2026-12-29T12:00:00-08:00",
+      "source_name": "Centerville Library",
+      "source_url": "https://aclibrary.org/locations/CTV",
+      "region": "East Bay"
+    },
+    {
+      "key": "94db61b3e070c1c1e208",
+      "title": "East Bay Parks Presents - Nocturnal Tales of Coyote Hills",
+      "start": "2026-12-29T12:30:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f32b17716d90049f17f84",
+      "region": "East Bay"
+    },
+    {
+      "key": "fefcf496b34112fe6b27",
+      "title": "Bilingual Mandarin Family Storytime / 中英雙語故事時間",
+      "start": "2026-12-29T13:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6a56d18488e9bf280030f058",
+      "region": "South Bay"
+    },
+    {
+      "key": "9ef776dd37cc524ca005",
+      "title": "Game Day",
+      "start": "2026-12-29T13:00:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6afcbe32f018c30033445bc5",
+      "region": "East Bay"
+    },
+    {
+      "key": "cc4ebf70bff467b4c43e",
+      "title": "Cardboard Creations",
+      "start": "2026-12-29T14:00:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6afb6f0a4896360041d1dd0a",
+      "region": "East Bay"
+    },
+    {
+      "key": "588f3aa2d82f88d6fc7c",
+      "title": "Pop-Up Paws to Read",
+      "start": "2026-12-29T14:00:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6b2338b1d1d542002cce645f",
+      "region": "East Bay"
+    },
+    {
+      "key": "3682a65af87d3bad18d6",
+      "title": "Freedom Readers Book Club for Grades 5-8",
+      "start": "2026-12-29T14:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6afe842e22b92c0041aae375",
+      "region": "South Bay"
+    },
+    {
+      "key": "f9179ee82a49b15ab0b6",
+      "title": "Paint by Stickers for Ages 5 - 12",
+      "start": "2026-12-29T14:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b1219a212cb5700450a60ce",
+      "region": "South Bay"
+    },
+    {
+      "key": "a9970dcf4dc1c89bb172",
+      "title": "Making at the Library",
+      "start": "2026-12-29T14:00:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b189618f73c4c0284f5eeb2",
+      "region": "East Bay"
+    },
+    {
+      "key": "d7c05b92eaa645e8112f",
+      "title": "LEGO® Time",
+      "start": "2026-12-29T15:00:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f1b72213f6602f1f5cfd8",
+      "region": "East Bay"
+    },
+    {
+      "key": "0cb6808197ee32297d5e",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2026-12-29T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "150e49303dc187a3a70d",
+      "title": "Junior Writers Journalism Workshop",
+      "start": "2026-12-29T15:30:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b1b14f77e8dd0230b8ec799",
+      "region": "East Bay"
+    },
+    {
+      "key": "74a6f870f271344b92c1",
+      "title": "Family Trivia Day",
+      "start": "2026-12-29T16:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6afe82e4e4f7a1002c08eba4",
+      "region": "South Bay"
+    },
+    {
+      "key": "2ec39337e58c7e29f076",
+      "title": "Glowfari",
+      "start": "2026-12-29T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "e50fcf001e4e8f4f8412",
+      "title": "North Pole Nights",
+      "start": "2026-12-29T17:00:00+00:00",
+      "source_name": "Gilroy Gardens",
+      "source_url": "https://www.gilroygardens.org/mc-events/north-pole-nights-16/?mc_id=620",
+      "region": "South Bay"
+    },
+    {
+      "key": "f5c554abc6da40a86a21",
+      "title": "Drop-in Tech Help and Tips",
+      "start": "2026-12-29T17:00:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b0c9adfa179420061715b25",
+      "region": "North Bay"
+    },
+    {
+      "key": "83013ca4696b7727e050",
+      "title": "黑膠唱片・音樂時光：聆聽體驗 Vinyl & Vibes: A Listening Room Experience",
+      "start": "2026-12-29T17:00:00-08:00",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/6b0f24c78ec47002c39f63d7",
+      "region": "East Bay"
+    },
+    {
+      "key": "66971eaeb124bf158f64",
+      "title": "Lalitha Sahasranama Parayana, Hanuman Chalisa & Hanuman Pooja",
+      "start": "2026-12-29T19:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/cc366464-3e30-49a6-a72b-137a736c9d8c",
+      "region": "South Bay"
+    },
+    {
+      "key": "7deed5c3d1479aed9c6a",
+      "title": "Community Youth Art Show",
+      "start": "2026-12-30T00:00:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff8ff",
+      "region": "North Bay"
+    },
+    {
+      "key": "5538315541c6c080e3ee",
+      "title": "LEGO Winter Wonderland",
+      "start": "2026-12-30T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+      "region": "South Bay"
+    },
+    {
+      "key": "7320868feff6b50a44f0",
+      "title": "Iceless Skating Rink",
+      "start": "2026-12-30T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "8cd2d06c3d4f339f6bcd",
+      "title": "Discover the Holidays",
+      "start": "2026-12-30T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
       "key": "e501d4cc0144639db3d5",
       "title": "Krishna Ashtami",
       "start": "2026-12-30T00:00:00-08:00",
@@ -61,12 +1445,244 @@
       "region": "East Bay"
     },
     {
+      "key": "f5dede6b8d762c7e6324",
+      "title": "Cycle Track Open All Day",
+      "start": "2026-12-30T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10800&month=12&year=2026&day=27&calType=0",
+      "region": "San Francisco"
+    },
+    {
       "key": "3c420a3aa6a5107f09af",
       "title": "Sree Akhand Paatth Saaheb",
       "start": "2026-12-30T05:00:00-08:00",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDU4Mg==",
       "region": "Bay Area"
+    },
+    {
+      "key": "4f71fdd13dfcf91ee84d",
+      "title": "Winter Discourse Series 2026 — Bhagavad Gita Chapter 2",
+      "start": "2026-12-30T06:30:00-08:00",
+      "source_name": "Chinmaya Mission San Jose",
+      "source_url": "https://www.cmsj.org/events/",
+      "region": "South Bay"
+    },
+    {
+      "key": "6aaba56f462982c7062f",
+      "title": "Meditation",
+      "start": "2026-12-30T10:00:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6a7b6797be1482002986971e",
+      "region": "North Bay"
+    },
+    {
+      "key": "e028c54240eebd783e4a",
+      "title": "WinterFest: Frosty Science",
+      "start": "2026-12-30T10:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2026-12-30/",
+      "region": "East Bay"
+    },
+    {
+      "key": "9dae3488ea0b3893349b",
+      "title": "Wiggles and Wonder Storytime",
+      "start": "2026-12-30T10:15:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/688bcd446d83b22800db40b0",
+      "region": "North Bay"
+    },
+    {
+      "key": "1b7adf81b728ebb745fc",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2026-12-30T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "6b56b73817d7a3a3b4a3",
+      "title": "Gita Path and Bhajans",
+      "start": "2026-12-30T10:30:00-08:00",
+      "source_name": "Fremont Hindu Temple",
+      "source_url": "javascript:void('0');",
+      "region": "East Bay"
+    },
+    {
+      "key": "327acd5f301e01f0ca79",
+      "title": "Baby Storytime (12 months & younger)",
+      "start": "2026-12-30T11:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/68aa476f4afabc39de5163ac",
+      "region": "South Bay"
+    },
+    {
+      "key": "9747d853d4754d838fa1",
+      "title": "Mini Makers",
+      "start": "2026-12-30T11:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6af8f561e4f7a1002c07f432",
+      "region": "South Bay"
+    },
+    {
+      "key": "fbe4348d6a2eca28e876",
+      "title": "Music and Movement Storytime with Ingrid / Hora del cuento de Música y Movimiento con Ingrid",
+      "start": "2026-12-30T11:00:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/696547dc4a9fd98b7f772028",
+      "region": "North Bay"
+    },
+    {
+      "key": "92a5e4c6324cb44680db",
+      "title": "Winging It in Winter",
+      "start": "2026-12-30T11:00:00-08:00",
+      "source_name": "East Bay Regional Parks",
+      "source_url": "https://www.ebparks.org/sites/default/files/RIN-Nov-Dec-2026.pdf?v=20261019",
+      "region": "East Bay"
+    },
+    {
+      "key": "c64b292df209b3ac3652",
+      "title": "East Bay Parks Presents - Exploring Skins and Skulls",
+      "start": "2026-12-30T11:30:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f32ae6c2ff6003a11e8aa",
+      "region": "East Bay"
+    },
+    {
+      "key": "0c0ae32f0517ddfb1f44",
+      "title": "Baby Storytime & Stay and Play",
+      "start": "2026-12-30T13:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6a68e77fcca66c2f00a69569",
+      "region": "South Bay"
+    },
+    {
+      "key": "0b2915b156df2151c59a",
+      "title": "Kids LEGO Club",
+      "start": "2026-12-30T13:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6954723d6724c63d00e96c7f",
+      "region": "South Bay"
+    },
+    {
+      "key": "017fb070d168df5ccfb1",
+      "title": "Youth Journalism Workshop",
+      "start": "2026-12-30T13:00:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0637c92c95110045347071",
+      "region": "East Bay"
+    },
+    {
+      "key": "448bbcf345868e89e0a1",
+      "title": "Movie Day: Minions & Monsters",
+      "start": "2026-12-30T13:00:00-08:00",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6afcbe2ee5605400508cf6b9",
+      "region": "East Bay"
+    },
+    {
+      "key": "dc7b618250ea0e7c20dd",
+      "title": "Changemakers Book Club for Grades 1 and 2",
+      "start": "2026-12-30T14:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6afe0a7c8b254c003ada4dbf",
+      "region": "South Bay"
+    },
+    {
+      "key": "3940c9841236100a19cb",
+      "title": "Family Movie & Snacks",
+      "start": "2026-12-30T14:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b2d8608a2cc91003a58d141",
+      "region": "South Bay"
+    },
+    {
+      "key": "5b1b31374569877f6056",
+      "title": "Wednesday Kids' Club!",
+      "start": "2026-12-30T14:30:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6a57d30d489285b703d8e48c",
+      "region": "North Bay"
+    },
+    {
+      "key": "d692aacc843566f4f0fb",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2026-12-30T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1fd89f881f579bd32d35",
+      "title": "Glowfari",
+      "start": "2026-12-30T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "74c8084149e8059a0a80",
+      "title": "North Pole Nights",
+      "start": "2026-12-30T17:00:00+00:00",
+      "source_name": "Gilroy Gardens",
+      "source_url": "https://www.gilroygardens.org/mc-events/north-pole-nights-18/?mc_id=621",
+      "region": "South Bay"
+    },
+    {
+      "key": "d373fa21243380348ce0",
+      "title": "Milpitas Library",
+      "start": "2026-12-30T18:30:00-08:00",
+      "source_name": "Milpitas Library – Events",
+      "source_url": "https://sccld.org/locations/MI",
+      "region": "South Bay"
+    },
+    {
+      "key": "cbd53182b6cccfda4c33",
+      "title": "Meditation",
+      "start": "2026-12-30T19:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/181a190c-04b3-4a70-a434-a413564bc56e",
+      "region": "South Bay"
+    },
+    {
+      "key": "215c05a080256da23d49",
+      "title": "Afternoon Year's Eve",
+      "start": "2026-12-31T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/explore/upcoming-events/anye/",
+      "region": "South Bay"
+    },
+    {
+      "key": "14ac2f441484f879ddb5",
+      "title": "Skyline Ridge Open Space Preserve - Trail Maintenance: Fir Knoll Trail (Winter '26)",
+      "start": "2026-12-31T00:00:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/volunteer-projects/skyline-ridge-open-space-preserve-trail-maintenance-fir-knoll-trail",
+      "region": "Peninsula"
+    },
+    {
+      "key": "740823a3a820c92bd839",
+      "title": "Iceless Skating Rink",
+      "start": "2026-12-31T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "d68084a55efb4481f060",
+      "title": "Discover the Holidays",
+      "start": "2026-12-31T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
+      "key": "92f008cb07c1785c965a",
+      "title": "Noon Year’s Eve",
+      "start": "2026-12-31T00:00:00-08:00",
+      "source_name": "Bay Area Discovery Museum Events",
+      "source_url": "https://bayareadiscoverymuseum.org/events/noon-years-eve/",
+      "region": "North Bay"
     },
     {
       "key": "1a9cd271ccff1522ac55",
@@ -93,12 +1709,124 @@
       "region": "Bay Area"
     },
     {
+      "key": "2312b9a0fcd65c494a68",
+      "title": "Cycle Track Open All Day",
+      "start": "2026-12-31T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10801&month=12&year=2026&day=27&calType=0",
+      "region": "San Francisco"
+    },
+    {
       "key": "7d34c134d014b2b3e348",
       "title": "Special Event",
       "start": "2026-12-31T09:30:00-08:00",
       "source_name": "Children's Discovery Museum of San Jose Calendar",
       "source_url": "https://www.cdm.org/event/noon-years-eve/",
       "region": "South Bay"
+    },
+    {
+      "key": "11f7a904a0cbff7284c7",
+      "title": "Noon Year’s Eve",
+      "start": "2026-12-31T09:30:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/noon-years-eve/",
+      "region": "South Bay"
+    },
+    {
+      "key": "fda697959fd50367f0a8",
+      "title": "New Year’s Eve General Admission Hours",
+      "start": "2026-12-31T09:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/new-years-eve-general-admission-hours/2026-12-31/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "d617dd07b05c4df00a18",
+      "title": "New Year’s Eve Around the World",
+      "start": "2026-12-31T09:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/new-years-eve-around-the-world-2/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "642329b712681dcc927a",
+      "title": "WinterFest: Frosty Science",
+      "start": "2026-12-31T10:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2026-12-31/",
+      "region": "East Bay"
+    },
+    {
+      "key": "1b130956c6054b39b0a1",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2026-12-31T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "12d9ae70d0e305288dca",
+      "title": "Curious Countdown",
+      "start": "2026-12-31T11:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar",
+      "region": "San Francisco"
+    },
+    {
+      "key": "4332b325d43116d82ad0",
+      "title": "Noon Year's Eve Party",
+      "start": "2026-12-31T11:00:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/noon-years-eve-party-119846",
+      "region": "North Bay"
+    },
+    {
+      "key": "89fabfc0d8d07866ad14",
+      "title": "Balloon Drop",
+      "start": "2026-12-31T11:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/balloon-drop/",
+      "region": "East Bay"
+    },
+    {
+      "key": "470ac3e1c6fa7844b7c8",
+      "title": "Noon Year's Eve Celebration!",
+      "start": "2026-12-31T11:30:00-08:00",
+      "source_name": "Palo Alto City Library Events",
+      "source_url": "https://paloalto.bibliocommons.com/events/6a750a3788e9bf28003613ac",
+      "region": "South Bay"
+    },
+    {
+      "key": "b63aaa9a440455d0eae9",
+      "title": "Ganesha Pooja",
+      "start": "2026-12-31T11:45:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/c32bfdd2-1841-4fe5-ab07-38a2d3ace120",
+      "region": "South Bay"
+    },
+    {
+      "key": "492c2f95af039edd0135",
+      "title": "Shiradi Sai Baba Pooja and Aarti",
+      "start": "2026-12-31T11:45:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/c3a19e9a-a7e8-41c3-a256-d12359dc7ed8",
+      "region": "South Bay"
+    },
+    {
+      "key": "8b6abe3d2ec1b655c24f",
+      "title": "Early closure at 3 PM for New Year’s Eve",
+      "start": "2026-12-31T15:00:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/early-closure-at-3-pm-for-new-years-eve/2026-12-31/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "b3fe713b119c4cf04b38",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2026-12-31T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
     },
     {
       "key": "d727d42ce7e78fb32c76",
@@ -117,6 +1845,46 @@
       "region": "South Bay"
     },
     {
+      "key": "84ef50b7dbe6499b28d0",
+      "title": "New Year's Eve",
+      "start": "2026-12-31T16:00:00+00:00",
+      "source_name": "Gilroy Gardens",
+      "source_url": "https://www.gilroygardens.org/mc-events/new-years-eve/?mc_id=625",
+      "region": "South Bay"
+    },
+    {
+      "key": "d4465fa7c899f05a6ada",
+      "title": "Glowfari",
+      "start": "2026-12-31T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "446afe011ddcb4590d62",
+      "title": "(510) 284-0675",
+      "start": "2026-12-31T17:00:00-08:00",
+      "source_name": "Newark Library",
+      "source_url": "tel:(510)%20284-0675",
+      "region": "East Bay"
+    },
+    {
+      "key": "488df9d8ffd6e279ad63",
+      "title": "(510) 795-2629",
+      "start": "2026-12-31T17:00:00-08:00",
+      "source_name": "Centerville Library",
+      "source_url": "tel:(510)%20795-2629",
+      "region": "East Bay"
+    },
+    {
+      "key": "eb4cd31818a0364f5588",
+      "title": "(415) 473-2050",
+      "start": "2026-12-31T17:00:00-08:00",
+      "source_name": "Novato Library",
+      "source_url": "tel:(415)%20473-2050",
+      "region": "North Bay"
+    },
+    {
       "key": "a5b2c0a221cf41a393f1",
       "title": "Akhand Keertan",
       "start": "2026-12-31T19:00:00-08:00",
@@ -125,12 +1893,196 @@
       "region": "Bay Area"
     },
     {
+      "key": "5c4dd042b59d1c4f9b65",
+      "title": "New Year Eve",
+      "start": "2026-12-31T23:30:00-08:00",
+      "source_name": "Sri Siddhi Vinayaka Cultural Center",
+      "source_url": "https://www.svcctemple.org/SVCCTempleFremont/",
+      "region": "East Bay"
+    },
+    {
+      "key": "9a1442842188594c8654",
+      "title": "LEGO Winter Wonderland",
+      "start": "2027-01-01T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+      "region": "South Bay"
+    },
+    {
+      "key": "613b7fbafc30256630ec",
+      "title": "CLOSED: New Year's",
+      "start": "2027-01-01T00:00:00-08:00",
+      "source_name": "Palo Alto City Library Events",
+      "source_url": "https://paloalto.bibliocommons.com/events/68cc75b515946f2800d42f2b",
+      "region": "South Bay"
+    },
+    {
+      "key": "173766f19deaaeca550e",
+      "title": "Closed New Year’s Day",
+      "start": "2027-01-01T00:00:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/closed-new-years-day/2027-01-01/",
+      "region": "Peninsula"
+    },
+    {
       "key": "5f874e68141687bad07f",
       "title": "New Year's Day Celebrations",
       "start": "2027-01-01T00:00:00-08:00",
       "source_name": "Shiva Murugan Temple",
       "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2564/-/new-year-s-day-celebrations.html",
       "region": "East Bay"
+    },
+    {
+      "key": "041025918b6b2a4b31c7",
+      "title": "Balaji Abhishekam",
+      "start": "2027-01-01T08:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/e4ca76b0-84fd-43ec-9a87-66f6cad5b429",
+      "region": "South Bay"
+    },
+    {
+      "key": "9a126608b7c20854a6d2",
+      "title": "Sri Venkateshwara Suprabhatam Seva & Vishnu Stotram",
+      "start": "2027-01-01T08:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/9bb08028-1e10-4d2a-8367-0a8f3f577b3b",
+      "region": "South Bay"
+    },
+    {
+      "key": "1c773cfec1ad72ee496f",
+      "title": "Siva S t u t hi, Satsang by N.Swamiji",
+      "start": "2027-01-01T08:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/4c1b7956-bf3a-4fe9-b284-4b88a76eb81e",
+      "region": "South Bay"
+    },
+    {
+      "key": "8f448cd4bcaefb4c8b6c",
+      "title": "New Year",
+      "start": "2027-01-01T09:00:00-08:00",
+      "source_name": "Sri Siddhi Vinayaka Cultural Center",
+      "source_url": "https://www.svcctemple.org/SVCCTempleFremont/",
+      "region": "East Bay"
+    },
+    {
+      "key": "85548b88c0308081560a",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-01T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "4dd563671248eddf23f9",
+      "title": "Regular Park Hours",
+      "start": "2027-01-01T11:00:00+00:00",
+      "source_name": "Gilroy Gardens",
+      "source_url": "https://www.gilroygardens.org/mc-events/regular-park-hours-9/?mc_id=638",
+      "region": "South Bay"
+    },
+    {
+      "key": "19a5b940a4cf8ccb9e12",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-01T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "229dd5b4f185d48ef520",
+      "title": "Glowfari",
+      "start": "2027-01-01T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "2494d6bc71e4a8fca960",
+      "title": "(408) 262-1171",
+      "start": "2027-01-01T17:00:00-08:00",
+      "source_name": "Milpitas Library – Events",
+      "source_url": "tel:(408)%20262-1171",
+      "region": "South Bay"
+    },
+    {
+      "key": "203fbe4b0dfbb6d23b24",
+      "title": "(510) 745-1400",
+      "start": "2027-01-01T17:00:00-08:00",
+      "source_name": "Fremont Library",
+      "source_url": "tel:(510)%20745-1400",
+      "region": "East Bay"
+    },
+    {
+      "key": "3887b841326d02f3d35e",
+      "title": "(510) 284-0640",
+      "start": "2027-01-01T17:00:00-08:00",
+      "source_name": "San Lorenzo Library",
+      "source_url": "tel:(510)%20284-0640",
+      "region": "East Bay"
+    },
+    {
+      "key": "6bd737942a939cac9f78",
+      "title": "(510) 667-7900",
+      "start": "2027-01-01T17:00:00-08:00",
+      "source_name": "Castro Valley Library",
+      "source_url": "tel:(510)%20667-7900",
+      "region": "East Bay"
+    },
+    {
+      "key": "c2213ee19c178c6c12d9",
+      "title": "Narasimha ABK",
+      "start": "2027-01-01T19:00:00-08:00",
+      "source_name": "Veda Temple – Milpitas",
+      "source_url": "https://www.siliconvalleytemple.net/calendar2026/veda-2026-full-calendar.pdf",
+      "region": "South Bay"
+    },
+    {
+      "key": "680b18bb0bcdbdba29bc",
+      "title": "Monte Bello Preserve - Trail Maintenance: Bella Vista Trail",
+      "start": "2027-01-02T00:00:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/volunteer-projects/monte-bello-preserve-trail-maintenance-bella-vista-trail",
+      "region": "Peninsula"
+    },
+    {
+      "key": "5c439d6fcea91f5038be",
+      "title": "LEGO Winter Wonderland",
+      "start": "2027-01-02T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+      "region": "South Bay"
+    },
+    {
+      "key": "f0f054020f23ef0bf7d3",
+      "title": "Iceless Skating Rink",
+      "start": "2027-01-02T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "10adcc460b2dc45d59bc",
+      "title": "Discover the Holidays",
+      "start": "2027-01-02T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
+      "key": "ce4b833976ccfc3b68d6",
+      "title": "Union City Library Tiny Art Event",
+      "start": "2027-01-02T00:00:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f7e72d1d542002ccaab80",
+      "region": "East Bay"
+    },
+    {
+      "key": "67d45291b17da26a744f",
+      "title": "Weekly Samagam",
+      "start": "2027-01-02T00:00:00-08:00",
+      "source_name": "Gurdwara Sahib Singh Sabha – Milpitas",
+      "source_url": "https://milpitasgurdwarasahib.com/",
+      "region": "South Bay"
     },
     {
       "key": "a5f7423f4f2bf77b4536",
@@ -165,12 +2117,308 @@
       "region": "Bay Area"
     },
     {
+      "key": "c75b2c9c59eac6a9d733",
+      "title": "Sri Venkateshwara Suprabhatam Seva & Vishnu Stotram",
+      "start": "2027-01-02T08:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/27b418f7-65c4-4532-bc0a-fc96840ca16e",
+      "region": "South Bay"
+    },
+    {
+      "key": "a42931187adf71db487f",
+      "title": "Sri Venkateshwara Suprabhatam",
+      "start": "2027-01-02T08:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
+    },
+    {
+      "key": "a957097ec61e4eab9572",
+      "title": "Claw Machine Bank — Kids Workshop",
+      "start": "2027-01-02T09:00:00-08:00",
+      "source_name": "The Home Depot Kids Workshops",
+      "source_url": "https://www.homedepot.com/c/kids-workshop",
+      "region": "Bay Area"
+    },
+    {
+      "key": "f924967aa29f4729199f",
+      "title": "WinterFest: Frosty Science",
+      "start": "2027-01-02T10:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2027-01-02/",
+      "region": "East Bay"
+    },
+    {
+      "key": "69943a02018d8d705b99",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-02T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "2d51c5845192e3b8b2cc",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-02T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2dbb9bb40e9aa28f69e8",
+      "title": "Saturday Science — Drop-in Science Workshop for Families",
+      "start": "2027-01-02T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/randall-museum-events/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "ec90f4fc90d548bfe966",
+      "title": "Regular Park Hours",
+      "start": "2027-01-02T11:00:00+00:00",
+      "source_name": "Gilroy Gardens",
+      "source_url": "https://www.gilroygardens.org/mc-events/regular-park-hours-10/?mc_id=637",
+      "region": "South Bay"
+    },
+    {
+      "key": "f02b12e09c3c11dae581",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-02T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/meet-an-animal-ambassador/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1e241d52e1731b02079d",
+      "title": "Storytime Science for Kids: Glow",
+      "start": "2027-01-02T12:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sat",
+      "region": "San Francisco"
+    },
+    {
+      "key": "e557491387ad1ea1909f",
+      "title": "Afternoon Art — Saturday Drop-in Art Workshop for Families",
+      "start": "2027-01-02T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/afternoon-art/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "eda26814bf50f2b98141",
+      "title": "Storytime Science for Kids: Glow",
+      "start": "2027-01-02T14:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sat",
+      "region": "San Francisco"
+    },
+    {
+      "key": "e1d0814788ac61025ac7",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-02T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b89c15d4c299da13d0b7",
+      "title": "Glowfari",
+      "start": "2027-01-02T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "a0e40d1d06ba73244cdc",
+      "title": "Pushpa Seva",
+      "start": "2027-01-02T18:00:00-08:00",
+      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
+      "source_url": "https://www.sharadaseva.org/events/pushpa",
+      "region": "South Bay"
+    },
+    {
+      "key": "44f6cb5f5ebf6f5404d1",
+      "title": "Member-Only Hour",
+      "start": "2027-01-03T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/visit/daily-schedule/",
+      "region": "South Bay"
+    },
+    {
+      "key": "00a8b4d1cbda3671d433",
+      "title": "LEGO Winter Wonderland",
+      "start": "2027-01-03T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+      "region": "South Bay"
+    },
+    {
+      "key": "bf7fe37abd2e700135eb",
+      "title": "Iceless Skating Rink",
+      "start": "2027-01-03T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "a5925ade063f235b965a",
+      "title": "Discover the Holidays",
+      "start": "2027-01-03T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
       "key": "e7f2adf073e6fc212adb",
       "title": "Ganesha, Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
       "start": "2027-01-03T00:00:00-08:00",
       "source_name": "Shiva Murugan Temple",
       "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2566/-/ganesha,-shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
       "region": "East Bay"
+    },
+    {
+      "key": "526c386dae1d4ac21bc5",
+      "title": "In Search of Manzanitas",
+      "start": "2027-01-03T09:00:00-08:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/search-manzanitas-2",
+      "region": "Peninsula"
+    },
+    {
+      "key": "fae582b5ebbcfe06ab07",
+      "title": "Tai Chi with Nelson Ng",
+      "start": "2027-01-03T10:00:00-08:00",
+      "source_name": "Palo Alto City Library Events",
+      "source_url": "https://paloalto.bibliocommons.com/events/6afe4de68b254c003ada6096",
+      "region": "South Bay"
+    },
+    {
+      "key": "2788d649bad72887d622",
+      "title": "WinterFest: Frosty Science",
+      "start": "2027-01-03T10:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2027-01-03/",
+      "region": "East Bay"
+    },
+    {
+      "key": "421857a4a9c0f5cc5085",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-03T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "143baad2a1eb69892f03",
+      "title": "Bajans, Satsang by N.Swamiji",
+      "start": "2027-01-03T11:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/05b45f57-acfc-41d1-9b71-0b1fe39e65ba",
+      "region": "South Bay"
+    },
+    {
+      "key": "5d3d12f0213c01bfe34c",
+      "title": "Pooja and Aarti",
+      "start": "2027-01-03T11:00:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/ce74b0b3-6f96-42c2-af12-3bb79a168a8f",
+      "region": "South Bay"
+    },
+    {
+      "key": "a551d91cde236957e30c",
+      "title": "Storytime Science for Kids: Glow",
+      "start": "2027-01-03T12:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sun",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5f5999051ca43a5eeb35",
+      "title": "OMCA Architecture Walk and Talk",
+      "start": "2027-01-03T13:00:00-08:00",
+      "source_name": "Oakland Museum of California",
+      "source_url": "https://museumca.org/events/list/",
+      "region": "East Bay"
+    },
+    {
+      "key": "239573f714528aa06b0c",
+      "title": "San Andreas Fault Exploration Hike",
+      "start": "2027-01-03T13:00:00-08:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/san-andreas-fault-exploration-hike-0",
+      "region": "Peninsula"
+    },
+    {
+      "key": "c61d697b6c0493007c06",
+      "title": "Get a Reminder",
+      "start": "2027-01-03T13:00:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/braided-yarn-bookmark-110212272053576",
+      "region": "Bay Area"
+    },
+    {
+      "key": "53d8096a307a74dc6516",
+      "title": "Storytime Science for Kids: Glow",
+      "start": "2027-01-03T14:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sun",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b66fd1f96c6023408869",
+      "title": "Bal Music Classes (Keyboard / Tabla)",
+      "start": "2027-01-03T14:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "a723e3724cc5399f8779",
+      "title": "Bal Gujarati Classes",
+      "start": "2027-01-03T15:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "ab84ddc2b2e3da588707",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-03T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5e8e4f10cf69ba74239d",
+      "title": "Satsang Sabha",
+      "start": "2027-01-03T16:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "abd4fa30f7d938c0f3ce",
+      "title": "Glowfari",
+      "start": "2027-01-03T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "cd301371b9be46d9d1a5",
+      "title": "Bal Sabha",
+      "start": "2027-01-03T16:30:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "8b76588ebace5c81f0b8",
+      "title": "Pooja and Aarti",
+      "start": "2027-01-03T20:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
     },
     {
       "key": "16446dfdbf3e458a3fce",
@@ -181,12 +2429,228 @@
       "region": "East Bay"
     },
     {
+      "key": "c15304a0e9c98cf7f6e0",
+      "title": "Pradosham Siva Abhishekam",
+      "start": "2027-01-04T05:30:00-08:00",
+      "source_name": "Sanathana Dharma – Bay Area Temple Events",
+      "source_url": "https://sanathanadharma.us/events/4e5d0c97-a70a-4a27-9b67-787dd0015b37",
+      "region": "South Bay"
+    },
+    {
+      "key": "4805d8189a989cbe8059",
+      "title": "Signs of Winter",
+      "start": "2027-01-04T09:30:00-08:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/signs-winter-0",
+      "region": "Peninsula"
+    },
+    {
+      "key": "5996c0994d9fee826918",
+      "title": "Teague Hill Exploration",
+      "start": "2027-01-04T10:00:00-08:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/teague-hill-exploration",
+      "region": "Peninsula"
+    },
+    {
+      "key": "fa0e8716afe4659b4b98",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-04T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5dee3a1737534c43391d",
+      "title": "Winter Bird Count Hike",
+      "start": "2027-01-04T14:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/winter-bird-count-hike/2027-01-04/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "dad622a6b6e2c2d08706",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-04T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "d04f407ddeda091000d2",
+      "title": "Free Prenatal Yoga Classes",
+      "start": "2027-01-04T16:00:00-08:00",
+      "source_name": "Berkeley Community Events",
+      "source_url": "https://berkeleyca.gov/community-recreation/events/free-prenatal-yoga-classes-1",
+      "region": "East Bay"
+    },
+    {
+      "key": "7bd65a21e2cd510aef41",
+      "title": "Free Prenatal Yoga Classes 4:00pm",
+      "start": "2027-01-04T16:00:00-08:00",
+      "source_name": "Berkeley Community Events",
+      "source_url": "https://berkeleyca.gov/community-recreation/events",
+      "region": "East Bay"
+    },
+    {
+      "key": "69adee9cbf6418c83133",
+      "title": "Pradosham - Rudraabhishekam",
+      "start": "2027-01-04T18:00:00-08:00",
+      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
+      "source_url": "https://www.sharadaseva.org/events/pradosham",
+      "region": "South Bay"
+    },
+    {
+      "key": "460e711cd812fa14c589",
+      "title": "Bilingual Spanish Story Time / Hora de cuentos bilingüe (inglés y español)",
+      "start": "2027-01-05T00:00:00",
+      "source_name": "San Leandro Public Library – Events",
+      "source_url": "https://www.sanleandro.org/Calendar.aspx?EID=8521",
+      "region": "East Bay"
+    },
+    {
+      "key": "2c4c72a20172be98c41b",
+      "title": "WInter Analog Afternoon (Main Library)",
+      "start": "2027-01-05T00:00:00",
+      "source_name": "San Leandro Public Library – Events",
+      "source_url": "https://www.sanleandro.org/Calendar.aspx?EID=8570",
+      "region": "East Bay"
+    },
+    {
+      "key": "7ab4baa00c1789a057bf",
+      "title": "LEGO Winter Wonderland",
+      "start": "2027-01-05T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+      "region": "South Bay"
+    },
+    {
+      "key": "737158fcf4f6be90a5cd",
+      "title": "Iceless Skating Rink",
+      "start": "2027-01-05T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "05c59accf0d1de5b10ba",
+      "title": "Discover the Holidays",
+      "start": "2027-01-05T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
       "key": "458d5fdff6c8e1bacecb",
       "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
       "start": "2027-01-05T00:00:00-08:00",
       "source_name": "Shiva Murugan Temple",
       "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2568/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
       "region": "East Bay"
+    },
+    {
+      "key": "8f1849d998a507d3d4a2",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-05T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "d57533d8acd80e089646",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-05T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "0a0bfd4c6981d552944c",
+      "title": "Spanish Music and Movement",
+      "start": "2027-01-05T10:30:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/spanish-music-movement-113438",
+      "region": "North Bay"
+    },
+    {
+      "key": "a817162a9a484fdc0d6f",
+      "title": "Musical Storytime at San Pedro Valley Park",
+      "start": "2027-01-05T10:30:00-08:00",
+      "source_name": "San Mateo County Parks",
+      "source_url": "https://www.smcgov.org/parks/musical-storytime-san-pedro-valley-park",
+      "region": "Peninsula"
+    },
+    {
+      "key": "9cb77fa04a4b687418ce",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-05T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1b300b72acb728550f09",
+      "title": "Open Sewing",
+      "start": "2027-01-05T16:30:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/open-sewing-37522",
+      "region": "East Bay"
+    },
+    {
+      "key": "57236967006090ee5520",
+      "title": "AAC with the Seasons: New Year Wishes",
+      "start": "2027-01-05T16:30:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b22e87aa2cc91003a56e96e",
+      "region": "East Bay"
+    },
+    {
+      "key": "036a018b89aa5c17e29d",
+      "title": "City Council Closed Session Meeting: Jan. 5, 2027",
+      "start": "2027-01-05T17:30:00-08:00",
+      "source_name": "Hayward Community Events",
+      "source_url": "https://www.hayward-ca.gov/discover/events/city-council-closed-session-meeting-jan-5-2027",
+      "region": "East Bay"
+    },
+    {
+      "key": "e5f987c68a4861580d82",
+      "title": "Canceled: City Council Meeting: Jan. 5, 2027",
+      "start": "2027-01-05T19:00:00-08:00",
+      "source_name": "Hayward Community Events",
+      "source_url": "https://www.hayward-ca.gov/discover/events/canceled-city-council-meeting-jan-5-2027",
+      "region": "East Bay"
+    },
+    {
+      "key": "d4e4fa065887c7ef6101",
+      "title": "Toddler Time (Main Library)",
+      "start": "2027-01-06T00:00:00",
+      "source_name": "San Leandro Public Library – Events",
+      "source_url": "https://www.sanleandro.org/Calendar.aspx?EID=8488",
+      "region": "East Bay"
+    },
+    {
+      "key": "e98bd5e51416280f22c0",
+      "title": "LEGO Winter Wonderland",
+      "start": "2027-01-06T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+      "region": "South Bay"
+    },
+    {
+      "key": "9f3bfd063ba4f4bcde97",
+      "title": "Iceless Skating Rink",
+      "start": "2027-01-06T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "4e75351466779b088f56",
+      "title": "Discover the Holidays",
+      "start": "2027-01-06T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
     },
     {
       "key": "f79decf8cfdd655dc017",
@@ -197,12 +2661,356 @@
       "region": "East Bay"
     },
     {
+      "key": "d6c28c6d215b7d397fd6",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-06T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "b3f0a5cf53d1dd35c8d0",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-06T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "4ec56ece33d092baec30",
+      "title": "Explorer Hike: New Year's Resolutions",
+      "start": "2027-01-06T10:30:00-08:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/explorer-hike-new-years-resolutions",
+      "region": "Peninsula"
+    },
+    {
+      "key": "c4a839db4cb88ac8dd34",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-06T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5256390b17c1ed19af4e",
+      "title": "Teen Time: Drop-In Gaming",
+      "start": "2027-01-06T16:00:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/teen-time-weekly-activities-ages-13-17-35779",
+      "region": "East Bay"
+    },
+    {
+      "key": "32c5c49dda77388156de",
+      "title": "Glowfari",
+      "start": "2027-01-06T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "e15138556c4ffef0c5ae",
+      "title": "Stay & Play (Main Library)",
+      "start": "2027-01-07T00:00:00",
+      "source_name": "San Leandro Public Library – Events",
+      "source_url": "https://www.sanleandro.org/Calendar.aspx?EID=8263",
+      "region": "East Bay"
+    },
+    {
+      "key": "2a7d8f5e52c5852ab3a8",
+      "title": "LEGO for Kids (Ages 5+) at the Main Library",
+      "start": "2027-01-07T00:00:00",
+      "source_name": "San Leandro Public Library – Events",
+      "source_url": "https://www.sanleandro.org/Calendar.aspx?EID=8551",
+      "region": "East Bay"
+    },
+    {
+      "key": "137cfd85a9184b060cc6",
+      "title": "Habitat Restoration: French broom",
+      "start": "2027-01-07T00:00:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/volunteer-projects/habitat-restoration-french-broom-24",
+      "region": "Peninsula"
+    },
+    {
+      "key": "350ea0881e6de4f52387",
+      "title": "Picchetti Ranch Preserve - Trail Maintenance: Bear Meadow Trail",
+      "start": "2027-01-07T00:00:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/volunteer-projects/picchetti-ranch-preserve-trail-maintenance-bear-meadow-trail",
+      "region": "Peninsula"
+    },
+    {
+      "key": "d65626007f07846d012d",
+      "title": "LEGO Winter Wonderland",
+      "start": "2027-01-07T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+      "region": "South Bay"
+    },
+    {
+      "key": "00ee3db5efb5aa7617c6",
+      "title": "Iceless Skating Rink",
+      "start": "2027-01-07T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "a51095ec18249c42cc38",
+      "title": "Discover the Holidays",
+      "start": "2027-01-07T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
+      "key": "22eef699b50d1c71a649",
+      "title": "Results",
+      "start": "2027-01-07T00:00:00-08:00",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/event/new-year-reset-gallery-drawing-meditation-awe-walk-book-swap/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "46ce1990a56a23ea6721",
+      "title": "New Year Reset: Gallery Drawing, Meditation, Awe Walk + Book Swap",
+      "start": "2027-01-07T00:00:00-08:00",
+      "source_name": "SFMOMA",
+      "source_url": "https://www.sfmoma.org/events/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "d3cee2956c8134860a56",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-07T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "c8a4f0f5591bab017573",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-07T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8bb1341f431b2f21d001",
+      "title": "Middle School Mayhem and Laugh-Out-Loud Misadventures: An Online Conversation with Jeff Kinney",
+      "start": "2027-01-07T13:00:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/middle-school-mayhem-and-laugh-out-loud-misadventures-online-conversation-jeff-kinney-42149",
+      "region": "East Bay"
+    },
+    {
+      "key": "96a5403a9a96f3c0129f",
+      "title": "Virtual Author Talk: Laugh-Out-Loud Misadventures with Jeff Kinney",
+      "start": "2027-01-07T13:00:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/laugh-out-loud-misadventures-jeff-kinney-123834",
+      "region": "North Bay"
+    },
+    {
+      "key": "b401c2b987b0edaf56bf",
+      "title": "Middle School Mayhem and Laugh-Out-Loud Misadventures: An Online Conversation with Jeff Kinney",
+      "start": "2027-01-07T13:00:00-08:00",
+      "source_name": "Hayward Community Events",
+      "source_url": "https://www.hayward-ca.gov/discover/events/middle-school-mayhem-and-laugh-out-loud-misadventures-online-conversation-jeff",
+      "region": "East Bay"
+    },
+    {
+      "key": "af16d770d8832160fedb",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-07T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "012ec3b88a94e53ac29c",
+      "title": "Glowfari",
+      "start": "2027-01-07T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "f6c86fea6aa627027099",
+      "title": "Get a Reminder",
+      "start": "2027-01-07T20:30:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/community-yarn-night-110212340735304",
+      "region": "Bay Area"
+    },
+    {
+      "key": "c23cd06c65b0fa67c2dc",
+      "title": "LEGO Winter Wonderland",
+      "start": "2027-01-08T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/lego-winter-wonderland/",
+      "region": "South Bay"
+    },
+    {
+      "key": "5c8c86b554ccb96d0018",
+      "title": "Iceless Skating Rink",
+      "start": "2027-01-08T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "bc206cc90d79e9687838",
+      "title": "Discover the Holidays",
+      "start": "2027-01-08T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
+      "key": "69d47ba27884697bb94d",
+      "title": "Adult Mental Health First Aid",
+      "start": "2027-01-08T09:00:00-08:00",
+      "source_name": "Berkeley Community Events",
+      "source_url": "https://berkeleyca.gov/community-recreation/events/adult-mental-health-first-aid",
+      "region": "East Bay"
+    },
+    {
+      "key": "4f6125e478579aecd722",
+      "title": "Super Spores & Seeds: Mid-Winter Edition",
+      "start": "2027-01-08T09:30:00-08:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/super-spores-seeds-mid-winter-edition",
+      "region": "Peninsula"
+    },
+    {
+      "key": "85b6710d728df5b3213b",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-08T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "5fb5549d4d0857019aca",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-08T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5408afc73e6c14f49719",
+      "title": "Alameda County Community Food Bank Sign-Up",
+      "start": "2027-01-08T12:00:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f7e3ad1d542002ccaab7c",
+      "region": "East Bay"
+    },
+    {
+      "key": "f2f9f112f75c977c18d7",
+      "title": "Kids and Family Bilingual Yoga",
+      "start": "2027-01-08T12:00:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/kids-and-family-bilingual-yoga-124147",
+      "region": "North Bay"
+    },
+    {
+      "key": "725a8b0e8f5ee4e5c752",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-08T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "d877d53b468269845556",
+      "title": "Go: The Game",
+      "start": "2027-01-08T15:30:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6ad3f5369d27a0004551a92c",
+      "region": "East Bay"
+    },
+    {
+      "key": "437409c42c51be7dd355",
+      "title": "LEGO Fridays!",
+      "start": "2027-01-08T16:00:00-08:00",
+      "source_name": "Palo Alto City Library Events",
+      "source_url": "https://paloalto.bibliocommons.com/events/6b22e47b4d82b54a16181d6f",
+      "region": "South Bay"
+    },
+    {
+      "key": "cbb8bc3997acc8a1a1b4",
+      "title": "Glowfari",
+      "start": "2027-01-08T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "65021ecd7a66fff9198b",
+      "title": "Habitat Restoration: French broom",
+      "start": "2027-01-09T00:00:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/volunteer-projects/habitat-restoration-french-broom-25",
+      "region": "Peninsula"
+    },
+    {
+      "key": "ba59b0eebdbe1e99e445",
+      "title": "Skyline Ridge Preserve - Trail Maintenance: Ipiwa Trail (Winter '27)",
+      "start": "2027-01-09T00:00:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/volunteer-projects/skyline-ridge-preserve-trail-maintenance-ipiwa-trail-winter-27",
+      "region": "Peninsula"
+    },
+    {
+      "key": "a99dc34952bdcb643f2e",
+      "title": "Iceless Skating Rink",
+      "start": "2027-01-09T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "7684e0be1cf5383c1e8a",
+      "title": "Discover the Holidays",
+      "start": "2027-01-09T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
+      "key": "aa2b05d4d31bea098657",
+      "title": "Union City Library Tiny Art Event",
+      "start": "2027-01-09T00:00:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f7e72d1d542002ccaab81",
+      "region": "East Bay"
+    },
+    {
+      "key": "113099e4d1a180cdb3d7",
+      "title": "Weekly Samagam",
+      "start": "2027-01-09T00:00:00-08:00",
+      "source_name": "Gurdwara Sahib Singh Sabha – Milpitas",
+      "source_url": "https://milpitasgurdwarasahib.com/",
+      "region": "South Bay"
+    },
+    {
       "key": "a497991a525c5833966a",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "start": "2027-01-09T03:00:00-08:00",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDUyNw==",
       "region": "Bay Area"
+    },
+    {
+      "key": "9bed36e7c1126c28cf7b",
+      "title": "Sri Venkateshwara Suprabhatam",
+      "start": "2027-01-09T08:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
     },
     {
       "key": "b917eab2b5aecbb06b2f",
@@ -213,6 +3021,158 @@
       "region": "South Bay"
     },
     {
+      "key": "40b057795c7ae6451e3f",
+      "title": "Touch Grass! A Phone-Free Immersion",
+      "start": "2027-01-09T09:00:00-08:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/touch-grass-phone-free-immersion-0",
+      "region": "Peninsula"
+    },
+    {
+      "key": "9665a713b28d7abad100",
+      "title": "El Día de los Tres Reyes Magos",
+      "start": "2027-01-09T10:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/el-dia-de-los-tres-reyes-magos/",
+      "region": "South Bay"
+    },
+    {
+      "key": "53040860108075e987cc",
+      "title": "Get a Reminder",
+      "start": "2027-01-09T10:00:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/kids-club:-snowman-with-hat-3458842806564642120",
+      "region": "Bay Area"
+    },
+    {
+      "key": "18bd3fc66995a1d881d9",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-09T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "51b518b276b579635b56",
+      "title": "Saturday Storytime",
+      "start": "2027-01-09T10:30:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/saturday-storytime-35812",
+      "region": "East Bay"
+    },
+    {
+      "key": "244b33a0d17459740884",
+      "title": "Storytime with AAC (Special Needs Friendly)",
+      "start": "2027-01-09T10:30:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b21cf93d1d542002cce222d",
+      "region": "East Bay"
+    },
+    {
+      "key": "d3e0d7747f280d2315ea",
+      "title": "Saturday Science — Drop-in Science Workshop for Families",
+      "start": "2027-01-09T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/randall-museum-events/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1a62db7d1f7e5a723745",
+      "title": "Seed Library Program: Starting Your Garden with Seed Saving in Mind",
+      "start": "2027-01-09T11:00:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/seed-library-program-series-37461",
+      "region": "East Bay"
+    },
+    {
+      "key": "e72ff2b6efb2d2efe76d",
+      "title": "Stinky Tales",
+      "start": "2027-01-09T11:00:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/stinky-tales-124497",
+      "region": "North Bay"
+    },
+    {
+      "key": "34532743aac504be07c7",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-09T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/meet-an-animal-ambassador/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1eec37e76d88a4d38d05",
+      "title": "Storytime Science for Kids: Glow",
+      "start": "2027-01-09T12:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sat",
+      "region": "San Francisco"
+    },
+    {
+      "key": "d125b8c6e4f88f57f9ff",
+      "title": "Codeward: Scratch Coding and Animation for Kids",
+      "start": "2027-01-09T13:00:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/codeward-scratch-coding-and-animation-kids-37510",
+      "region": "East Bay"
+    },
+    {
+      "key": "053bf692215b22b58854",
+      "title": "Saturday Cinema: Revel in the Light",
+      "start": "2027-01-09T13:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar/saturday-cinema-revel-light",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2dd65f834fa946bf73c4",
+      "title": "Afternoon Art — Saturday Drop-in Art Workshop for Families",
+      "start": "2027-01-09T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/afternoon-art/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "c881d46dcea703ea79df",
+      "title": "Storytime Science for Kids: Glow",
+      "start": "2027-01-09T14:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar/storytime-science-kids-glow-sat",
+      "region": "San Francisco"
+    },
+    {
+      "key": "36606b6f79a5f4585793",
+      "title": "Freedom to Read Poster Workshop #2",
+      "start": "2027-01-09T14:00:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/freedom-read-poster-workshop-2-124899",
+      "region": "North Bay"
+    },
+    {
+      "key": "8f9625645392956123b6",
+      "title": "Saturday Cinema: Revel in the Light",
+      "start": "2027-01-09T15:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar/saturday-cinema-revel-light",
+      "region": "San Francisco"
+    },
+    {
+      "key": "81b555e1187cca79bdd0",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-09T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "06159c9bc6b8814c591f",
+      "title": "Glowfari",
+      "start": "2027-01-09T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
       "key": "28b83d624b8a67a31fed",
       "title": "Raensabaayee Keertan",
       "start": "2027-01-09T19:00:00-08:00",
@@ -221,11 +3181,443 @@
       "region": "Bay Area"
     },
     {
+      "key": "0dedd18e884cc937d0e5",
+      "title": "Iceless Skating Rink",
+      "start": "2027-01-10T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/recurring-event/iceless-skating-rink/",
+      "region": "South Bay"
+    },
+    {
+      "key": "aa2804baf03964d59da0",
+      "title": "Discover the Holidays",
+      "start": "2027-01-10T00:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2026-12-12/",
+      "region": "South Bay"
+    },
+    {
+      "key": "ab7f60958eaf73f700d8",
+      "title": "Tai Chi with Nelson Ng",
+      "start": "2027-01-10T10:00:00-08:00",
+      "source_name": "Palo Alto City Library Events",
+      "source_url": "https://paloalto.bibliocommons.com/events/6afe4de68b254c003ada6097",
+      "region": "South Bay"
+    },
+    {
+      "key": "3e877c2c3e39fc46605a",
+      "title": "Ride the Redwoods",
+      "start": "2027-01-10T10:00:00-08:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/ride-redwoods-7",
+      "region": "Peninsula"
+    },
+    {
+      "key": "9b0807bf016ccfc6c8cd",
+      "title": "Junior Rangers: Nature Investigators",
+      "start": "2027-01-10T10:00:00-08:00",
+      "source_name": "Marin County Parks",
+      "source_url": "https://www.onetam.org/junior-rangers-nature-investigators",
+      "region": "North Bay"
+    },
+    {
+      "key": "4563f88c51056d2354bc",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-10T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "56e0fece42cc45b35898",
+      "title": "Sentinel in the Sky",
+      "start": "2027-01-10T13:00:00-08:00",
+      "source_name": "Midpeninsula Regional Open Space",
+      "source_url": "https://www.openspace.org/events/guided-activities/sentinel-sky-22",
+      "region": "Peninsula"
+    },
+    {
+      "key": "de3bdace8045f51d59c2",
+      "title": "Get a Reminder",
+      "start": "2027-01-10T13:00:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/analog-bag-keychain-110212446117192",
+      "region": "Bay Area"
+    },
+    {
+      "key": "cce0bd2efc55af60c0ec",
+      "title": "Bal Music Classes (Keyboard / Tabla)",
+      "start": "2027-01-10T14:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "20e8bf3de0553f95ba1b",
+      "title": "Bal Gujarati Classes",
+      "start": "2027-01-10T15:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "b56fd259c9b19157ebb4",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-10T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "e9af9ba6ec90e9c0d5d3",
+      "title": "Satsang Sabha",
+      "start": "2027-01-10T16:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "d0220c7d30a6f388d138",
+      "title": "Glowfari",
+      "start": "2027-01-10T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "751d668858e1f225bbbb",
+      "title": "Bal Sabha",
+      "start": "2027-01-10T16:30:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "877b6c1d582a508b1395",
+      "title": "Pooja and Aarti",
+      "start": "2027-01-10T20:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
+    },
+    {
+      "key": "c95f458b3ac088fa22b8",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-11T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8b84c169e3e1694b9998",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-11T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
       "key": "8f0a3d8342f85b7fc17a",
       "title": "Monthly Shiva Puja",
       "start": "2027-01-11T19:30:00-08:00",
       "source_name": "Chinmaya Mission San Jose",
       "source_url": "https://www.cmsj.org/events/monthly-shiva-puja/",
+      "region": "South Bay"
+    },
+    {
+      "key": "daf29c09a40a6f84396a",
+      "title": "Family Storytime",
+      "start": "2027-01-12T10:00:00-08:00",
+      "source_name": "Palo Alto City Library Events",
+      "source_url": "https://paloalto.bibliocommons.com/events/6b22e664d077fa5312412f83",
+      "region": "South Bay"
+    },
+    {
+      "key": "85977f9a738df3fd3f65",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-12T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "a4fb33f7ac44ebbc6ab7",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-12T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "44b378d8c46e05d85c71",
+      "title": "Musical Storytime at San Pedro Valley Park",
+      "start": "2027-01-12T10:30:00-08:00",
+      "source_name": "San Mateo County Parks",
+      "source_url": "https://www.smcgov.org/parks/musical-storytime-san-pedro-valley-park",
+      "region": "Peninsula"
+    },
+    {
+      "key": "a5efda4364248507f3ae",
+      "title": "Color Play: A Free 6-Week Family Painting & Printmaking Series for Kids 3-5",
+      "start": "2027-01-12T13:00:00-08:00",
+      "source_name": "Berkeley Community Events",
+      "source_url": "https://berkeleyca.gov/community-recreation/events/color-play-free-6-week-family-painting-printmaking-series-kids-3-5",
+      "region": "East Bay"
+    },
+    {
+      "key": "60de451218ee0389e126",
+      "title": "Spectrum Community Services Tabling: Apply for Help Paying Your Power Bill",
+      "start": "2027-01-12T14:00:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/spectrum-community-services-tabling-apply-help-paying-your-power-bill-30456",
+      "region": "East Bay"
+    },
+    {
+      "key": "4d4f85bda05fb3d67a63",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-12T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "45c092e35a530b795309",
+      "title": "LEGO Tuesdays!",
+      "start": "2027-01-12T16:00:00-08:00",
+      "source_name": "Palo Alto City Library Events",
+      "source_url": "https://paloalto.bibliocommons.com/events/6b29635eb35a4e5c984a8127",
+      "region": "South Bay"
+    },
+    {
+      "key": "ea917b02f91621960201",
+      "title": "TK-3 Family Reading Celebration @The Freight!",
+      "start": "2027-01-12T17:30:00-08:00",
+      "source_name": "Berkeley Public Library – All Events",
+      "source_url": "https://berkeleypubliclibrary.libnet.info/event/18254181",
+      "region": "East Bay"
+    },
+    {
+      "key": "bda40a61016642de3be6",
+      "title": "YA Book Club for Adults: The Girls I've Been by Tess Sharpe",
+      "start": "2027-01-12T18:00:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/ya-book-club-adults-35212",
+      "region": "East Bay"
+    },
+    {
+      "key": "73f7aa9683a43780cfb9",
+      "title": "Homeschool Days at The Tech Interactive",
+      "start": "2027-01-13T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/explore/upcoming-events/homeschool-days-at-the-tech-interactive/",
+      "region": "South Bay"
+    },
+    {
+      "key": "6c2489511c266ba0dde7",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-13T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "b1529764ec2e2d0d13fc",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-13T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "6baee9a0d2056d9cbaea",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-13T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a65cae92ef876144eb1c",
+      "title": "Teen Time: Craft Buffet",
+      "start": "2027-01-13T16:00:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/teen-time-weekly-activities-ages-13-17-35780",
+      "region": "East Bay"
+    },
+    {
+      "key": "9651276d62cbf6fd9a80",
+      "title": "Glowfari",
+      "start": "2027-01-13T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "72436bfe13046f69e6be",
+      "title": "The Literary Corner Book Club: James by Percival Everett",
+      "start": "2027-01-13T17:30:00-08:00",
+      "source_name": "Hayward Public Library Calendar",
+      "source_url": "https://hayward.librarycalendar.com/event/copy-literary-corner-book-club-dear-monica-lewinsky-37457",
+      "region": "East Bay"
+    },
+    {
+      "key": "1950c5e6f60fd42c169b",
+      "title": "Queer Book Club",
+      "start": "2027-01-13T18:00:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/queer-book-club-122730",
+      "region": "North Bay"
+    },
+    {
+      "key": "ea999098237824466abe",
+      "title": "Sankranti / Pongal / Makara Vilakku",
+      "start": "2027-01-14T09:30:00-08:00",
+      "source_name": "Sri Siddhi Vinayaka Cultural Center",
+      "source_url": "https://www.svcctemple.org/SVCCTempleFremont/",
+      "region": "East Bay"
+    },
+    {
+      "key": "2ca4a8bdd842dc4bbc61",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-14T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "798a401956ea23d26741",
+      "title": "MLK Day of Service — North Oakland Senior Center",
+      "start": "2027-01-14T10:00:00-08:00",
+      "source_name": "Oakland City Events",
+      "source_url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service",
+      "region": "East Bay"
+    },
+    {
+      "key": "c4a2580b8d99bf1696fe",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-14T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "22a05d919c74ae972ed7",
+      "title": "Stinky Tales",
+      "start": "2027-01-14T10:30:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/stinky-tales-124507",
+      "region": "North Bay"
+    },
+    {
+      "key": "d3cf33b01ab3f4ec06c6",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-14T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "eb521bb05c9aea1c7abd",
+      "title": "Virtual Author Talk: Time, Truth, and Yesteryear with Caro Claire Burke",
+      "start": "2027-01-14T16:00:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/virtual-author-talk-time-truth-and-yesteryear-caro-claire-burke-123860",
+      "region": "North Bay"
+    },
+    {
+      "key": "5eeb9b2734c68b27186e",
+      "title": "Glowfari",
+      "start": "2027-01-14T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "d3de10d6fffcd4b276bc",
+      "title": "Sankranti / Pongal / Makara Vilakku — Evening",
+      "start": "2027-01-14T18:30:00-08:00",
+      "source_name": "Sri Siddhi Vinayaka Cultural Center",
+      "source_url": "https://www.svcctemple.org/SVCCTempleFremont/",
+      "region": "East Bay"
+    },
+    {
+      "key": "eac70d0b8ad3390aa9d1",
+      "title": "Astrophotography 101: Capturing the Deep Sky",
+      "start": "2027-01-14T19:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/astrophotography-101-capturing-the-deep-sky/",
+      "region": "East Bay"
+    },
+    {
+      "key": "36393e6e6137554fa0eb",
+      "title": "Planning Commission Meeting: Jan. 14, 2027",
+      "start": "2027-01-14T19:00:00-08:00",
+      "source_name": "Hayward Community Events",
+      "source_url": "https://www.hayward-ca.gov/discover/events/planning-commission-meeting-jan-14-2027",
+      "region": "East Bay"
+    },
+    {
+      "key": "e71fa402404d14462e5b",
+      "title": "Get a Reminder",
+      "start": "2027-01-14T20:30:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/community-yarn-night-110212919549256",
+      "region": "Bay Area"
+    },
+    {
+      "key": "44618364fd4159852fae",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-15T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "763bf48be51e7c47334b",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-15T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a39e855ec85e70f127b7",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-15T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "60fbac07c048a1cfd11e",
+      "title": "Pokémon Club",
+      "start": "2027-01-15T16:00:00-08:00",
+      "source_name": "Sonoma County Library Live Calendar",
+      "source_url": "https://events.sonomalibrary.org/event/pokemon-club-124125",
+      "region": "North Bay"
+    },
+    {
+      "key": "73a7a789c1deb32e6ecc",
+      "title": "Glowfari",
+      "start": "2027-01-15T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "1e08de63a927bcb6b4dd",
+      "title": "Union City Library Tiny Art Event",
+      "start": "2027-01-16T00:00:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f7e72d1d542002ccaab82",
+      "region": "East Bay"
+    },
+    {
+      "key": "85a08f1329a754d9580b",
+      "title": "Weekly Samagam",
+      "start": "2027-01-16T00:00:00-08:00",
+      "source_name": "Gurdwara Sahib Singh Sabha – Milpitas",
+      "source_url": "https://milpitasgurdwarasahib.com/",
       "region": "South Bay"
     },
     {
@@ -237,12 +3629,444 @@
       "region": "Bay Area"
     },
     {
+      "key": "11797f468262bba6bcdb",
+      "title": "Sri Venkateshwara Suprabhatam",
+      "start": "2027-01-16T08:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
+    },
+    {
+      "key": "aa21464a41bd2e9de056",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-16T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "90eb96890cce47e5d696",
+      "title": "MLK Day of Service — AAMLO",
+      "start": "2027-01-16T10:00:00-08:00",
+      "source_name": "Oakland City Events",
+      "source_url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service",
+      "region": "East Bay"
+    },
+    {
+      "key": "b28edc7fae3514c63337",
+      "title": "Winter Play Lodge — Kids Club Workshop",
+      "start": "2027-01-16T10:00:00-08:00",
+      "source_name": "Lowe's Kids Club Workshops",
+      "source_url": "https://www.lowes.com/diy-projects-and-ideas/workshops",
+      "region": "Bay Area"
+    },
+    {
+      "key": "6c704b8818c634493c48",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-16T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "deab22eeb0cccf4e00dd",
+      "title": "GCA Bay Area Kite Festival 2027",
+      "start": "2027-01-16T10:30:00-08:00",
+      "source_name": "Gujarati Cultural Association of Bay Area (GCA)",
+      "source_url": "https://www.gcabayarea.org/events/01m96nt5ebcw0vm3gx0jbbh6ma",
+      "region": "Bay Area"
+    },
+    {
+      "key": "89b132f350cf87b9dc7c",
+      "title": "Bay Area Kite Festival 2027",
+      "start": "2027-01-16T10:30:00-08:00",
+      "source_name": "Gujarati Cultural Association of Bay Area (GCA)",
+      "source_url": "https://www.gcabayarea.org/events",
+      "region": "Bay Area"
+    },
+    {
+      "key": "354ae0f3da195f9a1b39",
+      "title": "Saturday Science — Drop-in Science Workshop for Families",
+      "start": "2027-01-16T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/randall-museum-events/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "d6b99fdb086e33670d33",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-16T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/meet-an-animal-ambassador/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "060d220ebdb5e2c6a936",
+      "title": "Afternoon Art — Saturday Drop-in Art Workshop for Families",
+      "start": "2027-01-16T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/afternoon-art/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5543a58f3920504d0a24",
+      "title": "Music Hour at the Union City Library",
+      "start": "2027-01-16T14:30:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b2b12cfc3c08a00336e0e60",
+      "region": "East Bay"
+    },
+    {
+      "key": "a2ec417ab15632ccd547",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-16T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "04b51319ff1c25c0dc9e",
+      "title": "Glowfari",
+      "start": "2027-01-16T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "ac10fa2429e15ca29364",
+      "title": "Sci-Fi Night: A Space Odyssey",
+      "start": "2027-01-16T19:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/sci-fi-night-a-space-odyssey/",
+      "region": "East Bay"
+    },
+    {
       "key": "666308726addc1c8637b",
       "title": "Raensabaayee Keertan",
       "start": "2027-01-16T19:00:00-08:00",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDcwOQ==",
       "region": "Bay Area"
+    },
+    {
+      "key": "9df579c365bd30a54a9c",
+      "title": "Annual Book Swap",
+      "start": "2027-01-17T09:00:00-08:00",
+      "source_name": "Bay Area Discovery Museum Events",
+      "source_url": "https://bayareadiscoverymuseum.org/events/",
+      "region": "North Bay"
+    },
+    {
+      "key": "bcbb75914d89ec2b67ea",
+      "title": "MLK Day of Service — Bridgeview Trail and Pollinator Garden",
+      "start": "2027-01-17T09:00:00-08:00",
+      "source_name": "Oakland City Events",
+      "source_url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service",
+      "region": "East Bay"
+    },
+    {
+      "key": "e5813f820c97076998a4",
+      "title": "Junior Rangers: Watershed Wonders",
+      "start": "2027-01-17T10:00:00-08:00",
+      "source_name": "Marin County Parks",
+      "source_url": "https://www.onetam.org/calendar/junior-rangers-watershed-wonders-1-17-2027",
+      "region": "North Bay"
+    },
+    {
+      "key": "7592773fb51b52b94961",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-17T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "317b802fb6c56e59382f",
+      "title": "Get a Reminder",
+      "start": "2027-01-17T13:00:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/chain-stitch-bow-garland-78291037019464",
+      "region": "Bay Area"
+    },
+    {
+      "key": "cf2cf542d7eded138b32",
+      "title": "Bal Music Classes (Keyboard / Tabla)",
+      "start": "2027-01-17T14:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "cfa3a0691ea0a84dc3f5",
+      "title": "Bal Gujarati Classes",
+      "start": "2027-01-17T15:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "5431fc1ec3f18aa2f0be",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-17T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "99f44e180cf6c98bbeb8",
+      "title": "Satsang Sabha",
+      "start": "2027-01-17T16:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "d91fe1da6bd348a7beef",
+      "title": "Glowfari",
+      "start": "2027-01-17T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "6033a1b15cfe4841b846",
+      "title": "Bal Sabha",
+      "start": "2027-01-17T16:30:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "440efd890ad5fcab7ce5",
+      "title": "Special Council Infrastructure & Airport Committee Meeting: Jan. 14, 2027",
+      "start": "2027-01-17T17:30:00-08:00",
+      "source_name": "Hayward Community Events",
+      "source_url": "https://www.hayward-ca.gov/discover/events/special-council-infrastructure-airport-committee-meeting-jan-14-2027",
+      "region": "East Bay"
+    },
+    {
+      "key": "5c0ac3ec683662860f2e",
+      "title": "Pooja and Aarti",
+      "start": "2027-01-17T20:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
+    },
+    {
+      "key": "917c83a06a9b952d8719",
+      "title": "MLK Day of Service at Don Horsley Park at Tunitas Creek Beach",
+      "start": "2027-01-18T09:00:00-08:00",
+      "source_name": "San Mateo County Parks",
+      "source_url": "https://www.smcgov.org/parks/smc-parks-volunteer-stewardship",
+      "region": "Peninsula"
+    },
+    {
+      "key": "1ef04bbdaedef5e17d8e",
+      "title": "Open Martin Luther King, Jr. Day",
+      "start": "2027-01-18T09:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/open-martin-luther-king-jr-day/2027-01-18/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "407eb2309ffd48dc0558",
+      "title": "MLK Day of Service — Allendale Park Community Garden",
+      "start": "2027-01-18T10:00:00-08:00",
+      "source_name": "Oakland City Events",
+      "source_url": "https://www.oaklandca.gov/Community/Events-Culture/Events/MLK-Day-of-Service",
+      "region": "East Bay"
+    },
+    {
+      "key": "ada90b3d89d842d7eb30",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-18T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "151261d2f24bf76d3f66",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-18T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "c7f04a6390c488ef1b70",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-19T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "4bc4ac30642241154c5d",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-19T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "62051aa7ec2950459234",
+      "title": "Musical Storytime at San Pedro Valley Park",
+      "start": "2027-01-19T10:30:00-08:00",
+      "source_name": "San Mateo County Parks",
+      "source_url": "https://www.smcgov.org/parks/musical-storytime-san-pedro-valley-park",
+      "region": "Peninsula"
+    },
+    {
+      "key": "e192e95cefb2fce555cb",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-19T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "34b43c5bca8e50316f64",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-20T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "7aea005d2c8c5dd327fb",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-20T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "abb14c39e5b44309d926",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-20T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "afb2b480df1dd43b2302",
+      "title": "Glowfari",
+      "start": "2027-01-20T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "86dc516eb6bbe220440d",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-21T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "a1468581bf6689fa9c43",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-21T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "cf705e745ea49539f23d",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-21T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5bf30a6662670e5e818e",
+      "title": "Glowfari",
+      "start": "2027-01-21T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "b956b3bdc7ba55414a06",
+      "title": "Poornima - Satyanarayana Pooja",
+      "start": "2027-01-21T18:00:00-08:00",
+      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
+      "source_url": "https://www.sharadaseva.org/events/satyanarayana-puja",
+      "region": "South Bay"
+    },
+    {
+      "key": "e6fef4b820ed9ee623d9",
+      "title": "Astrophotography 101: Capturing the Milky Way",
+      "start": "2027-01-21T19:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/astrophotography-101-capturing-the-milky-way/",
+      "region": "East Bay"
+    },
+    {
+      "key": "0a5567b33896e3478116",
+      "title": "Get a Reminder",
+      "start": "2027-01-21T20:30:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/community-yarn-night-110211882507592",
+      "region": "Bay Area"
+    },
+    {
+      "key": "ec2acf04673ee02ff49b",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-22T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "0ce4a4cd5e628aaff06d",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-22T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b27280e1ad320a974ccb",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-22T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "ef1e285294575afaadea",
+      "title": "Go: The Game",
+      "start": "2027-01-22T15:30:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6ad3f5369d27a0004551a92e",
+      "region": "East Bay"
+    },
+    {
+      "key": "3a9be32a8f1e134f5a11",
+      "title": "Glowfari",
+      "start": "2027-01-22T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "274bbb1e5bc7f862ef77",
+      "title": "Family Astronomy: Mysteries of the Sun",
+      "start": "2027-01-22T18:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/family-astronomy-mysteries-of-the-sun-2/",
+      "region": "East Bay"
+    },
+    {
+      "key": "511af464ff6944fa1612",
+      "title": "Thai Poosam",
+      "start": "2027-01-22T18:30:00-08:00",
+      "source_name": "Sri Siddhi Vinayaka Cultural Center",
+      "source_url": "https://www.svcctemple.org/SVCCTempleFremont/",
+      "region": "East Bay"
     },
     {
       "key": "7a37af91f9fb582bc6f8",
@@ -253,12 +4077,308 @@
       "region": "East Bay"
     },
     {
+      "key": "a27386838532f76c0a06",
+      "title": "Union City Library Tiny Art Event",
+      "start": "2027-01-23T00:00:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f7e72d1d542002ccaab83",
+      "region": "East Bay"
+    },
+    {
+      "key": "aa59d777e4654497c64b",
+      "title": "Weekly Samagam",
+      "start": "2027-01-23T00:00:00-08:00",
+      "source_name": "Gurdwara Sahib Singh Sabha – Milpitas",
+      "source_url": "https://milpitasgurdwarasahib.com/",
+      "region": "South Bay"
+    },
+    {
       "key": "207ca4f19a183315354d",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "start": "2027-01-23T03:00:00-08:00",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDUyNQ==",
       "region": "Bay Area"
+    },
+    {
+      "key": "cc764a285f85976d77a8",
+      "title": "Sri Venkateshwara Suprabhatam",
+      "start": "2027-01-23T08:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
+    },
+    {
+      "key": "a46792a5b3e8eb789b1f",
+      "title": "Member Morning",
+      "start": "2027-01-23T08:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/member-morning-01-2027/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "55b1283f3388c5145675",
+      "title": "Exploratorium Girl Scout Day",
+      "start": "2027-01-23T10:00:00-08:00",
+      "source_name": "Exploratorium Events",
+      "source_url": "https://www.exploratorium.edu/visit/calendar/exploratorium-girl-scout-day",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1fa762c889d3b28e1b42",
+      "title": "Get a Reminder",
+      "start": "2027-01-23T10:00:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/kids-club:-yarn-monsters-2306001253726117192",
+      "region": "Bay Area"
+    },
+    {
+      "key": "51b1343332b78aeea1d5",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-23T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "07fab72fcfb6dc26d6bb",
+      "title": "Storytime with AAC (Special Needs Friendly)",
+      "start": "2027-01-23T10:30:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b21cf93d1d542002cce222e",
+      "region": "East Bay"
+    },
+    {
+      "key": "b634b1ba4bb4dd2cbc27",
+      "title": "Saturday Science — Drop-in Science Workshop for Families",
+      "start": "2027-01-23T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/randall-museum-events/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "7468607fb1d0f9e34c15",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-23T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/meet-an-animal-ambassador/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b7b5fb3370925962bdcf",
+      "title": "Afternoon Art — Saturday Drop-in Art Workshop for Families",
+      "start": "2027-01-23T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/afternoon-art/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "6f610eae46cd1d447d33",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-23T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2d1de0a9f4cd8b21c7e4",
+      "title": "Kids Lunar New Year Craft",
+      "start": "2027-01-23T15:30:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b304c9c633c978f0f522fe4",
+      "region": "East Bay"
+    },
+    {
+      "key": "782ef96eaa4c03732b5d",
+      "title": "Glowfari",
+      "start": "2027-01-23T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "a43a565e79498effc635",
+      "title": "Cosmic Camp-in: Space Rocks",
+      "start": "2027-01-23T17:15:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-space-rocks-3/",
+      "region": "East Bay"
+    },
+    {
+      "key": "e15245bfba3ac15636ef",
+      "title": "Bay Area Math/Reasoning Champion",
+      "start": "2027-01-24T09:30:00-08:00",
+      "source_name": "India Community Center – Events",
+      "source_url": "https://www.indiacc.org/bay-area-champion/",
+      "region": "South Bay"
+    },
+    {
+      "key": "984227e84a66742378c6",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-24T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "faca4340deb78727357c",
+      "title": "Sankranti Sambaralu 2027",
+      "start": "2027-01-24T11:00:00-08:00",
+      "source_name": "Bay Area Telugu Association (BATA) – Events",
+      "source_url": "https://www.bata.org/events",
+      "region": "Bay Area"
+    },
+    {
+      "key": "d99a3d5a2b71ddfb8b77",
+      "title": "Get a Reminder",
+      "start": "2027-01-24T13:00:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/yarn-Wrapped-coasters-110212233780552",
+      "region": "Bay Area"
+    },
+    {
+      "key": "c88a3bf71243835e84ba",
+      "title": "Bal Music Classes (Keyboard / Tabla)",
+      "start": "2027-01-24T14:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "9e4023291374b2a1f459",
+      "title": "Bal Gujarati Classes",
+      "start": "2027-01-24T15:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "7ac10651b3925cec296b",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-24T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "d9309edfd73e15d168f6",
+      "title": "Satsang Sabha",
+      "start": "2027-01-24T16:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "bd9157785971c717b8ef",
+      "title": "Glowfari",
+      "start": "2027-01-24T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "1a7345d038799714f6da",
+      "title": "Bal Sabha",
+      "start": "2027-01-24T16:30:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "7e4985801aaafcd79314",
+      "title": "Sankashti Chaturthi",
+      "start": "2027-01-24T18:00:00-08:00",
+      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
+      "source_url": "https://www.sharadaseva.org/events/sankatahara-chaturthi",
+      "region": "South Bay"
+    },
+    {
+      "key": "e45b42774d62adfb2eb3",
+      "title": "Pooja and Aarti",
+      "start": "2027-01-24T20:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
+    },
+    {
+      "key": "b349478fcd5ae2bab0eb",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-25T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "00a502344585c6721f59",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-25T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "dcf12e9f43b583c92b54",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-26T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "7fb98f34e1a28dcb7a78",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-26T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "78fb823b5ed7fba0633c",
+      "title": "Musical Storytime at San Pedro Valley Park",
+      "start": "2027-01-26T10:30:00-08:00",
+      "source_name": "San Mateo County Parks",
+      "source_url": "https://www.smcgov.org/parks/musical-storytime-san-pedro-valley-park",
+      "region": "Peninsula"
+    },
+    {
+      "key": "3eb682fc45b7c997e13b",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-26T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "6d237903279c88be3153",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-27T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "53f01a79cdada14992e1",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-27T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "c8830aaba57ed7e21aa1",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-27T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "94b0cc4330b3a5d67d8a",
+      "title": "Glowfari",
+      "start": "2027-01-27T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
     },
     {
       "key": "bdb4bdc0d62ef261a46b",
@@ -269,12 +4389,172 @@
       "region": "Bay Area"
     },
     {
+      "key": "c3c930705e9eb8b7bcc6",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-28T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "3e2cec25771a8badfce9",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-28T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "706eed61460e7895c0c6",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-28T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "084645be02600176a510",
+      "title": "Glowfari",
+      "start": "2027-01-28T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "0aba5f0cf83946eed049",
+      "title": "Get a Reminder",
+      "start": "2027-01-28T20:30:00-08:00",
+      "source_name": "Michaels Classes & Events",
+      "source_url": "https://www.michaels.com/class/community-yarn-night-78292876746056",
+      "region": "Bay Area"
+    },
+    {
+      "key": "306087e1050bc5c7ba88",
+      "title": "MOCHA Open Studio",
+      "start": "2027-01-29T10:00:00-08:00",
+      "source_name": "MOCHA Museum of Children's Art",
+      "source_url": "https://www.mocha.org/openstudio",
+      "region": "East Bay"
+    },
+    {
+      "key": "a68505b8295e6d144f56",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-29T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "7613b7344c6c9f662c9e",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-29T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8151f927c6e462859dce",
+      "title": "Go: The Game",
+      "start": "2027-01-29T15:30:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6ad3f5369d27a0004551a92f",
+      "region": "East Bay"
+    },
+    {
+      "key": "5773036fc59ed6ac2786",
+      "title": "Glowfari",
+      "start": "2027-01-29T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "ec12dfa8ad553971e259",
+      "title": "Union City Library Tiny Art Event",
+      "start": "2027-01-30T00:00:00-08:00",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f7e72d1d542002ccaab84",
+      "region": "East Bay"
+    },
+    {
+      "key": "815155ec6b069f489bf8",
+      "title": "Weekly Samagam",
+      "start": "2027-01-30T00:00:00-08:00",
+      "source_name": "Gurdwara Sahib Singh Sabha – Milpitas",
+      "source_url": "https://milpitasgurdwarasahib.com/",
+      "region": "South Bay"
+    },
+    {
       "key": "9a5226c33a2021408bea",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "start": "2027-01-30T03:00:00-08:00",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDUyNA==",
       "region": "Bay Area"
+    },
+    {
+      "key": "793b3ceb56e44965cf18",
+      "title": "Sri Venkateshwara Suprabhatam",
+      "start": "2027-01-30T08:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
+    },
+    {
+      "key": "f9e543966eabe59a957d",
+      "title": "Lunar New Year",
+      "start": "2027-01-30T10:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/lunar-new-year/",
+      "region": "South Bay"
+    },
+    {
+      "key": "d7d22e194d19635260ad",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-30T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a463a7a45b654b0f0134",
+      "title": "Saturday Science — Drop-in Science Workshop for Families",
+      "start": "2027-01-30T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/randall-museum-events/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "fab46c5b5518b7de2922",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-30T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/meet-an-animal-ambassador/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "e1d12199f13265f468f5",
+      "title": "Afternoon Art — Saturday Drop-in Art Workshop for Families",
+      "start": "2027-01-30T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/afternoon-art/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "fdc0889d8f66e735c665",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-30T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "7c1d2ac8bd816def90a0",
+      "title": "Glowfari",
+      "start": "2027-01-30T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
     },
     {
       "key": "248cf327fc10770813b5",
@@ -285,12 +4565,140 @@
       "region": "Bay Area"
     },
     {
+      "key": "40571b0ac7d8f792fc80",
+      "title": "Redwood Forest Storytelling Adventure",
+      "start": "2027-01-31T10:15:00-08:00",
+      "source_name": "California Academy of Sciences Events",
+      "source_url": "https://www.calacademy.org/events/programs",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8e47823720160b0abcd3",
+      "title": "Bal Music Classes (Keyboard / Tabla)",
+      "start": "2027-01-31T14:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "169bfcbf4dbb4eff92b4",
+      "title": "Bal Gujarati Classes",
+      "start": "2027-01-31T15:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "755139259b65e5fc273c",
+      "title": "Park Ranger Campfire Talks",
+      "start": "2027-01-31T15:00:00-08:00",
+      "source_name": "Presidio Public Events",
+      "source_url": "https://presidio.gov/explore/events/park-ranger-campfire-talks-2/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "dcc60d7397ed0318fe04",
+      "title": "Satsang Sabha",
+      "start": "2027-01-31T16:00:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "ab8c6d557e1adbda3652",
+      "title": "Glowfari",
+      "start": "2027-01-31T16:30:00-08:00",
+      "source_name": "Oakland Zoo Events",
+      "source_url": "https://www.oaklandzoo.org/programs-and-events/glowfari-2026-27/",
+      "region": "East Bay"
+    },
+    {
+      "key": "7662b30333b7684cb708",
+      "title": "Bal Sabha",
+      "start": "2027-01-31T16:30:00-08:00",
+      "source_name": "BAPS Shri Swaminarayan Mandir – San Jose/Milpitas",
+      "source_url": "https://www.baps.org/Global-Network/North-America/SanJose/Visitor-Info.aspx",
+      "region": "South Bay"
+    },
+    {
+      "key": "3a63f0d0deaf9247d627",
+      "title": "Pooja and Aarti",
+      "start": "2027-01-31T20:00:00-08:00",
+      "source_name": "Balaji Matha & Temple",
+      "source_url": "https://www.balajitemple.net/",
+      "region": "South Bay"
+    },
+    {
+      "key": "0ca78703c00f85fd6516",
+      "title": "Back to top",
+      "start": "2027-02-05T00:00:00",
+      "source_name": "Alameda Recreation & Parks Events",
+      "source_url": "https://www.alamedaca.gov/Departments/Recreation-Parks/ARPD-Events#body-top",
+      "region": "East Bay"
+    },
+    {
+      "key": "a476531af77406c8f3e5",
+      "title": "First Friday Nights",
+      "start": "2027-02-05T16:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/first-friday-nights-24/2027-02-05/",
+      "region": "Peninsula"
+    },
+    {
       "key": "96797ce03cb876bb4805",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "start": "2027-02-06T03:00:00-08:00",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDUyMw==",
       "region": "Bay Area"
+    },
+    {
+      "key": "80f469f08cfb2043a267",
+      "title": "Early Closure at 12:30 PM for Sensory Sunday",
+      "start": "2027-02-07T09:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/early-closure-at-1230-pm-for-sensory-sunday/2027-02-07/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "c1e377eeabb8147ecc39",
+      "title": "Saraswati Pujo & Hatey Khori 2027",
+      "start": "2027-02-07T10:00:00-08:00",
+      "source_name": "Bay Area Prabasi",
+      "source_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bay%20Area%20Prabasi%3A%20Saraswati%20Pujo%20%26%20Hatey%20Khori%202027&dates=20270207T180000Z/20270208T020000Z&details=Welcoming%20the%20arrival%20of%20spring%20(Vasant%20Panchami)%20in%20yellow%20traditional%20attire.%20Dedicated%20to%20Goddess%20Saraswati%20with%20Hatey%20Khori%20for%20toddlers%2C%20children's%20art%20%26%20recitation%20competitions%2C%20and%20piping-hot%20Khichuri%20bhog.%0A%0AVenue%3A%20Fremont%20Downtown%20Event%20Center%2C%203500%20Capitol%20Ave%2C%20Fremont%2C%20CA%2094538%0AWebsite%3A%20https%3A%2F%2Fprabasi.org&location=Fremont%20Downtown%20Event%20Center%2C%203500%20Capitol%20Ave%2C%20Fremont%2C%20CA%2094538",
+      "region": "East Bay"
+    },
+    {
+      "key": "f0615c12dc88c91a763c",
+      "title": "Valentine's Day Arts and Crafts",
+      "start": "2027-02-07T12:00:00-08:00",
+      "source_name": "Marin County Parks",
+      "source_url": "https://www.onetam.org/valentines-day-arts-and-crafts",
+      "region": "North Bay"
+    },
+    {
+      "key": "0798beba3180fcd6f61d",
+      "title": "Sensory Sunday",
+      "start": "2027-02-07T13:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/sensory-sunday-11/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "1cdcd60521bc9e9edf63",
+      "title": "Paint & Sip: Cosmic Bouquet",
+      "start": "2027-02-11T18:30:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/paint-sip-cosmic-bouquet-2/",
+      "region": "East Bay"
+    },
+    {
+      "key": "34c57e6ee5b12d7395c9",
+      "title": "Astrophotography 101: Using Star Trackers for Astrophotography",
+      "start": "2027-02-11T19:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/astrophotography-101-using-star-trackers-for-astrophotography/",
+      "region": "East Bay"
     },
     {
       "key": "8a4f9fae0aaee6d4daa5",
@@ -309,12 +4717,28 @@
       "region": "Bay Area"
     },
     {
+      "key": "c953d7afbc6bc04796d1",
+      "title": "Cosmic Camp-in: Space Rocks",
+      "start": "2027-02-13T17:15:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-space-rocks-4/",
+      "region": "East Bay"
+    },
+    {
       "key": "72e8c9f29e8edc69240e",
       "title": "Raensabaayee Keertan",
       "start": "2027-02-13T19:00:00-08:00",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDc4OQ==",
       "region": "Bay Area"
+    },
+    {
+      "key": "b1c0434504b9cb5026ca",
+      "title": "Open Presidents’ Day",
+      "start": "2027-02-15T10:00:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/open-presidents-day/2027-02-15/",
+      "region": "Peninsula"
     },
     {
       "key": "a69f18ab6730484cdf98",
@@ -331,6 +4755,14 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDcwOA==",
       "region": "Bay Area"
+    },
+    {
+      "key": "32107b3786976cac0ad8",
+      "title": "Sci-Fi Night: The Martian",
+      "start": "2027-02-20T19:00:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/sci-fi-night-the-martian/",
+      "region": "East Bay"
     },
     {
       "key": "d3d2a23790d730f03255",
@@ -357,6 +4789,22 @@
       "region": "Bay Area"
     },
     {
+      "key": "f5ea7e584e61f910eca7",
+      "title": "Cosmic Camp-in: Mars Lander Challenge",
+      "start": "2027-02-27T17:15:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-mars-lander-challenge-3/",
+      "region": "East Bay"
+    },
+    {
+      "key": "fb571bad7af26c66a9b8",
+      "title": "End of winter hours",
+      "start": "2027-02-28T09:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/end-of-winter-hours/",
+      "region": "Peninsula"
+    },
+    {
       "key": "07a0d8a61944dbc83715",
       "title": "Akhand Keertan Smaagam",
       "start": "2027-03-05T07:00:00-08:00",
@@ -381,6 +4829,14 @@
       "region": "South Bay"
     },
     {
+      "key": "6627690a9c2c9fec62d4",
+      "title": "Cosmic Camp-in: Space Rocks",
+      "start": "2027-03-06T17:15:00-08:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-space-rocks-5/",
+      "region": "East Bay"
+    },
+    {
       "key": "46425534a1ac07fc1241",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "start": "2027-03-13T03:00:00-08:00",
@@ -403,6 +4859,14 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDc4MQ==",
       "region": "Bay Area"
+    },
+    {
+      "key": "960490f1bb02d535b240",
+      "title": "Sci-Fi Night: Back to the Future",
+      "start": "2027-03-20T19:00:00-07:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/sci-fi-night-back-to-the-future/",
+      "region": "East Bay"
     },
     {
       "key": "c10191ec369e044b0b18",
@@ -453,6 +4917,54 @@
       "region": "Bay Area"
     },
     {
+      "key": "1a30b52c1ab10ce1319e",
+      "title": "Cosmic Camp-in: Mars Lander Challenge",
+      "start": "2027-03-27T17:15:00-07:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-mars-lander-challenge/",
+      "region": "East Bay"
+    },
+    {
+      "key": "bec36d98604ae6522064",
+      "title": "From Science to Action",
+      "start": "2027-03-31T00:00:00",
+      "source_name": "Lawrence Hall of Science",
+      "source_url": "https://lawrencehallofscience.org/publications/from-science-to-action/",
+      "region": "East Bay"
+    },
+    {
+      "key": "74b4dfb6c92c632cbe20",
+      "title": "20 Organizations, 3 Years: Insights on Organization-based Racial [...]",
+      "start": "2027-03-31T00:00:00",
+      "source_name": "Lawrence Hall of Science",
+      "source_url": "https://lawrencehallofscience.org/publications/20-organizations-3-years-insights-on-organization-based-racial-equity-work/",
+      "region": "East Bay"
+    },
+    {
+      "key": "7b4def2fff868174f702",
+      "title": "Working Towards Racial Equity: Exploring Systems Change in [...]",
+      "start": "2027-03-31T00:00:00",
+      "source_name": "Lawrence Hall of Science",
+      "source_url": "https://lawrencehallofscience.org/publications/wtre-exploring-systems-change-in-environmental-learning/",
+      "region": "East Bay"
+    },
+    {
+      "key": "426c869cac5baa9400d7",
+      "title": "View All >",
+      "start": "2027-03-31T00:00:00",
+      "source_name": "Lawrence Hall of Science",
+      "source_url": "https://lawrencehallofscience.org/publications",
+      "region": "East Bay"
+    },
+    {
+      "key": "dc52e05b7f9f7912ddaf",
+      "title": "2026 年 Día 書籤設計比賽將於 4 月 1 日開始",
+      "start": "2027-04-01T00:00:00",
+      "source_name": "Fremont Library",
+      "source_url": "https://aclibrary.org/news/2026-%e5%b9%b4-dia-%e6%9b%b8%e7%b1%a4%e8%a8%ad%e8%a8%88%e6%af%94%e8%b3%bd%e5%b0%87%e6%96%bc-4-%e6%9c%88-1-%e6%97%a5%e9%96%8b%e5%a7%8b/",
+      "region": "East Bay"
+    },
+    {
       "key": "98841d85e1c9b2fcad0a",
       "title": "Annual Akhand Keertan Smaagam",
       "start": "2027-04-01T03:00:00-07:00",
@@ -469,6 +4981,70 @@
       "region": "Bay Area"
     },
     {
+      "key": "5355cd2465496955dd3d",
+      "title": "Exhibits",
+      "start": "2027-04-05T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/explore/exhibits/",
+      "region": "South Bay"
+    },
+    {
+      "key": "3b671c396de4bb2d8f21",
+      "title": "Upcoming Events",
+      "start": "2027-04-05T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/explore/upcoming-events/",
+      "region": "South Bay"
+    },
+    {
+      "key": "d2087e73c59ebff2f1ed",
+      "title": "Floor Maps",
+      "start": "2027-04-05T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/explore/floor-maps/",
+      "region": "South Bay"
+    },
+    {
+      "key": "2e2088ca3341a9b8a2e9",
+      "title": "CAMP at The Tech",
+      "start": "2027-04-05T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/education/camp-at-the-tech/",
+      "region": "South Bay"
+    },
+    {
+      "key": "638e80a44a44163d6e17",
+      "title": "IMAX Dome Theater",
+      "start": "2027-04-05T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/explore/imax-dome-theater/",
+      "region": "South Bay"
+    },
+    {
+      "key": "0940034a67ee97eeac7b",
+      "title": "LASERS! at The Tech Interactive",
+      "start": "2027-04-05T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/explore/upcoming-events/lasers-at-the-tech-interactive/",
+      "region": "South Bay"
+    },
+    {
+      "key": "ac990c4e61cc8b6ae8d5",
+      "title": "Tech at Nite",
+      "start": "2027-04-05T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/explore/upcoming-events/atnite/",
+      "region": "South Bay"
+    },
+    {
+      "key": "728cdbdc979687775a15",
+      "title": "Sensory Resources",
+      "start": "2027-04-05T00:00:00",
+      "source_name": "The Tech Interactive",
+      "source_url": "https://www.thetech.org/explore/sensory-resources/",
+      "region": "South Bay"
+    },
+    {
       "key": "99cfd7763141c4a47594",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "start": "2027-04-10T03:00:00-07:00",
@@ -477,12 +5053,36 @@
       "region": "Bay Area"
     },
     {
+      "key": "38b2ecd431bf4332a23b",
+      "title": "Sci-Fi Night: Forbidden Planet (1956)",
+      "start": "2027-04-10T19:00:00-07:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/sci-fi-night-forbidden-planet-1956/",
+      "region": "East Bay"
+    },
+    {
       "key": "7eb360fa9b041839f9b9",
       "title": "Baba Shri Ram Navami Celebration April 10 th Sunday, 2022",
       "start": "2027-04-10T19:30:00-07:00",
       "source_name": "Bay Area Hindu Temple – Sunnyvale",
       "source_url": "https://bayareahindutemple.org/upcoming-events.html",
       "region": "South Bay"
+    },
+    {
+      "key": "28a25eaac48a0790f153",
+      "title": "Celebrating 50 Years of Centerville Library",
+      "start": "2027-04-11T00:00:00",
+      "source_name": "Centerville Library",
+      "source_url": "https://aclibrary.org/centerville50/",
+      "region": "East Bay"
+    },
+    {
+      "key": "9b8871d8ff1081e688ff",
+      "title": "Paint & Sip: Alien Flora",
+      "start": "2027-04-15T18:30:00-07:00",
+      "source_name": "Chabot Space & Science Center",
+      "source_url": "https://chabotspace.org/calendar/paint-sip-alien-flora-2/",
+      "region": "East Bay"
     },
     {
       "key": "8381e35baa442c25a68d",
@@ -509,6 +5109,14 @@
       "region": "Bay Area"
     },
     {
+      "key": "b17bda76534f26fc491f",
+      "title": "Discovery at Dusk",
+      "start": "2027-04-29T00:00:00-07:00",
+      "source_name": "Bay Area Discovery Museum Events",
+      "source_url": "https://bayareadiscoverymuseum.org/events/discovery-at-dusk-2/",
+      "region": "North Bay"
+    },
+    {
       "key": "73e4168c9e94472ae4fd",
       "title": "Annual Akhand Keertan Smaagam",
       "start": "2027-04-29T03:00:00-07:00",
@@ -531,6 +5139,14 @@
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDc3NA==",
       "region": "Bay Area"
+    },
+    {
+      "key": "fa0ac47c3aa2c4f789d4",
+      "title": "Messy art Weekend",
+      "start": "2027-05-15T00:00:00-07:00",
+      "source_name": "Bay Area Discovery Museum Events",
+      "source_url": "https://bayareadiscoverymuseum.org/events/big-art-weekend/",
+      "region": "North Bay"
     },
     {
       "key": "0e5dc8f93d2c625ef06b",
@@ -597,12 +5213,36 @@
       "region": "Bay Area"
     },
     {
+      "key": "2a74ed2ed95903d4057f",
+      "title": "PRIDE",
+      "start": "2027-06-12T00:00:00-07:00",
+      "source_name": "Bay Area Discovery Museum Events",
+      "source_url": "https://bayareadiscoverymuseum.org/events/pride",
+      "region": "North Bay"
+    },
+    {
       "key": "38bbc7514b0b6b1d5889",
       "title": "Simran and Aasaa Dee Vaar Keertan",
       "start": "2027-06-12T03:00:00-07:00",
       "source_name": "Akhand Kirtani Jatha Bay Area Programs",
       "source_url": "https://akj.org/programdetail.php?q=NDc2OQ==",
       "region": "Bay Area"
+    },
+    {
+      "key": "63aca0e64aaf706d6b6f",
+      "title": "Recent Posts",
+      "start": "2027-06-18T00:00:00",
+      "source_name": "Novato Library",
+      "source_url": "https://marinlibrary.org/explore/?post-type=blogs%2Cnews&location=mn",
+      "region": "North Bay"
+    },
+    {
+      "key": "ab93ae50a6ca47ac96dc",
+      "title": "Dolly Parton’s Imagination Library Comes to Marin",
+      "start": "2027-06-18T00:00:00",
+      "source_name": "Novato Library",
+      "source_url": "https://marinlibrary.org/news/dolly-partons-imagination-library-comes-to-marin/",
+      "region": "North Bay"
     },
     {
       "key": "3f9b04117d34cf9f6eb0",
@@ -1314,8 +5954,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 37,
-      "previous_found": 34,
-      "event_count_delta": 3,
+      "previous_found": 37,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2026-12-28T01:03:25.103124+00:00",
@@ -1636,8 +6276,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 1,
-      "previous_found": 0,
-      "event_count_delta": 1,
+      "previous_found": 1,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
       "last_checked": "2026-12-28T01:03:25.103124+00:00",
@@ -1776,8 +6416,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 2,
-      "previous_found": 0,
-      "event_count_delta": 2,
+      "previous_found": 2,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2026-12-28T01:03:25.103124+00:00",
@@ -2406,8 +7046,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 11,
-      "previous_found": 0,
-      "event_count_delta": 11,
+      "previous_found": 11,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2026-12-28T01:03:25.103124+00:00",
@@ -2462,8 +7102,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 8,
-      "previous_found": 7,
-      "event_count_delta": 1,
+      "previous_found": 8,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2026-12-28T01:03:25.103124+00:00",
@@ -2476,8 +7116,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 100,
-      "previous_found": 0,
-      "event_count_delta": 100,
+      "previous_found": 100,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2026-12-28T01:03:25.103124+00:00",
