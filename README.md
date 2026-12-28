@@ -25,6 +25,18 @@ The app uses an independent, source-first editorial approach inspired by what ma
 - The collector generates up to 10 weekly family picks from verified event records. Picks use a transparent score that prioritizes ages 5–6, family relevance, free/low-cost activities, hands-on learning, drop-in options, weekend timing, and clear venue details. Missing information is not guessed.
 - The picks are a convenience layer, not a substitute for the full event list or source-coverage audit. A source is not considered covered just because it contributed an editorial article or a manually seeded event.
 
+## Discovery engine and daily audit
+
+Each collection run now produces a second, independent discovery audit:
+
+- `scripts/discovery_audit.py` compares the new event feed with the previous collection snapshot and records newly discovered event occurrences.
+- `data/discovery_audit.json` contains the event delta, per-source status/count changes, all current coverage gaps, and explicit status for the four discovery channels.
+- `data/discovery_candidates.json` is a persistent human-review queue for public editorial/community signals. Candidate status and reviewer notes are preserved between runs.
+- Editorial/community posts are never converted directly into events. A reviewer must verify an explicit event date, year, primary organizer page, venue and current status before an event can be added.
+- The audit runs after each six-hour collection, so it is more frequent than a once-daily audit. It does not claim to detect every change on the internet; it compares what the configured collectors can currently see.
+
+Channel implementation status is intentionally explicit: official calendars are active; public community/editorial signals are captured when available; event-platform discovery remains unconfigured until a compliant public API/feed adapter is available. No login, gated endpoint, bot-protection bypass or invented platform coverage is used.
+
 ## Add a source
 
 Add a source object to `data/sources.json` with a public URL, region, and enabled flag, then commit it. Respect each site's terms, robots.txt, rate limits and attribution requirements. Do not bypass logins, paywalls, bot protections, or access controls. Prefer official APIs, RSS/Atom, iCalendar feeds, or documented embeds where available.
