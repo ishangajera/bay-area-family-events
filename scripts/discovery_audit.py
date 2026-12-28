@@ -133,6 +133,10 @@ def main():
             for field in ("title", "url", "publisher", "published", "summary"):
                 if candidate.get(field):
                     existing[field] = candidate[field]
+            if existing.get("status") == "filtered_out":
+                existing["status"] = "needs_review"
+                existing["review_note"] = candidate["review_note"]
+                newly_seen_candidates.append(existing)
         else:
             queue_by_id[candidate_id] = candidate
             newly_seen_candidates.append(candidate)
