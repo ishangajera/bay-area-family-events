@@ -2424,6 +2424,30 @@
           "url": "https://www.lowes.com/diy-projects-and-ideas/workshops"
         }
       ]
+    },
+    {
+      "name": "Eventbrite – East Bay Family & Kids Events",
+      "url": "https://www.eventbrite.com/d/ca--oakland/family-and-education/",
+      "region": "East Bay",
+      "locality": "Oakland",
+      "adapter": "eventbrite_search",
+      "discovery_channel": "event_platforms",
+      "community": "Event platform",
+      "enabled": true,
+      "validation": "public_search_page_adapter_trial",
+      "notes": "Public Eventbrite search results; only explicit child/family event records with dated event metadata are accepted. Individual organizer pages remain the source of truth."
+    },
+    {
+      "name": "Eventbrite – South Bay Children Activities",
+      "url": "https://www.eventbrite.com/d/ca--san-jose/children-activities/",
+      "region": "South Bay",
+      "locality": "San Jose",
+      "adapter": "eventbrite_search",
+      "discovery_channel": "event_platforms",
+      "community": "Event platform",
+      "enabled": true,
+      "validation": "public_search_page_adapter_trial",
+      "notes": "Public Eventbrite search results; only explicit child/family event records with dated event metadata are accepted. Individual organizer pages remain the source of truth."
     }
   ]
 }
