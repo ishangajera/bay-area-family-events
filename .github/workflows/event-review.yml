@@ -1,7 +1,7 @@
 name: Process event review
 on:
   issues:
-    types: [opened]
+    types: [opened, edited]
 permissions:
   contents: write
   issues: write
@@ -20,7 +20,6 @@ jobs:
       - name: Validate and apply review decision
         run: python scripts/process_event_review.py
         env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
       - name: Commit approved events and review status
         run: |
