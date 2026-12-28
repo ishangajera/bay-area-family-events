@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:14:29.269874+00:00",
+  "generated_at": "2026-12-28T00:53:24.234166+00:00",
   "events": [
     {
       "id": "1aadd7700c9cee",
@@ -295,7 +295,7 @@
     {
       "id": "e073b28b8af2df",
       "title": "6:15 AM – 7:45 AM (Morning)",
-      "description": "Checking temple status... Temple Open Hours Monday, Tuesday, Wednesday 6:15 AM – 7:45 AM (Morning) 11:45 AM – 1:00 PM (Midday) 6:00 PM – 9:00 PM (Evening) Thursday, Saturday & Sunday 6:15 AM – 9:00 PM Friday 6:15 AM – 1:00 PM (Morning) 6:00 PM – 9:00 PM (Evening) Aarti Hours Kakad (Morning) 6:30 AM Madhyan (Noon) 12:00 PM Dhoop (Evening) 6:30 PM Shej (Night) 8:30 PM Local Time: Sun 27 Dec 4:14 PM",
+      "description": "Checking temple status... Temple Open Hours Monday, Tuesday, Wednesday 6:15 AM – 7:45 AM (Morning) 11:45 AM – 1:00 PM (Midday) 6:00 PM – 9:00 PM (Evening) Thursday, Saturday & Sunday 6:15 AM – 9:00 PM Friday 6:15 AM – 1:00 PM (Morning) 6:00 PM – 9:00 PM (Evening) Aarti Hours Kakad (Morning) 6:30 AM Madhyan (Noon) 12:00 PM Dhoop (Evening) 6:30 PM Shej (Night) 8:30 PM Local Time: Sun 27 Dec 4:53 PM",
       "start": "2026-12-27T06:15:00-08:00",
       "end": null,
       "time_known": true,
@@ -316,7 +316,7 @@
     {
       "id": "c511aad1f895a6",
       "title": "Offerings",
-      "description": "Live Darshan DONATE NOW Checking temple status... Temple Open Hours Monday, Tuesday, Wednesday 6:15 AM – 7:45 AM (Morning) 11:45 AM – 1:00 PM (Midday) 6:00 PM – 9:00 PM (Evening) Thursday, Saturday & Sunday 6:15 AM – 9:00 PM Friday 6:15 AM – 1:00 PM (Morning) 6:00 PM – 9:00 PM (Evening) Aarti Hours Kakad (Morning) 6:30 AM Madhyan (Noon) 12:00 PM Dhoop (Evening) 6:30 PM Shej (Night) 8:30 PM Local Time: Sun 27 Dec 4:14 PM Offerings Robes Schedule now Annadanam Schedule now Facilities Rentals Schedule now Classes Schedule now Thursday Satsangh Temple Essentials Volunteer Registration About Temple Prayers / Bhajans / Slokas FAQ Upcoming Events All Charity & Community Service Events Cultural Events Educational & Learning Events Fundraising & Sponsorship Events Religious Events SSP Event Volunteer & Training Events 18 Nov - 18 Feb 08:00 AM - 09:00 PM Toy & Blanket Drive 2026 31 Dec 12:00 AM - ",
+      "description": "Live Darshan DONATE NOW Checking temple status... Temple Open Hours Monday, Tuesday, Wednesday 6:15 AM – 7:45 AM (Morning) 11:45 AM – 1:00 PM (Midday) 6:00 PM – 9:00 PM (Evening) Thursday, Saturday & Sunday 6:15 AM – 9:00 PM Friday 6:15 AM – 1:00 PM (Morning) 6:00 PM – 9:00 PM (Evening) Aarti Hours Kakad (Morning) 6:30 AM Madhyan (Noon) 12:00 PM Dhoop (Evening) 6:30 PM Shej (Night) 8:30 PM Local Time: Sun 27 Dec 4:53 PM Offerings Robes Schedule now Annadanam Schedule now Facilities Rentals Schedule now Classes Schedule now Thursday Satsangh Temple Essentials Volunteer Registration About Temple Prayers / Bhajans / Slokas FAQ Upcoming Events All Charity & Community Service Events Cultural Events Educational & Learning Events Fundraising & Sponsorship Events Religious Events SSP Event Volunteer & Training Events 18 Nov - 18 Feb 08:00 AM - 09:00 PM Toy & Blanket Drive 2026 31 Dec 12:00 AM - ",
       "start": "2026-12-27T06:15:00-08:00",
       "end": null,
       "time_known": true,
@@ -417,46 +417,6 @@
       "source_name": "Gilroy Gardens",
       "source_url": "https://www.gilroygardens.org/mc-events/north-pole-nights-17/?mc_id=618",
       "registration_url": null
-    },
-    {
-      "id": "1b00808c54a221",
-      "title": "Funday Family Board Games",
-      "description": "<h4>Sunday is Funday with Family Board Games at the Fremont Main Library! <br></h4> <p>Join us for a variety of fun board games, including Candyland, Clue, Monopoly, Sorry, and more! Teen volunteers will be available to help you learn a new game or to join yours if you need another player.</p> <p>No registration is required, just drop in and play! <strong></strong>Families will enter <strong>Fukaya </strong><strong>B</strong> from the <strong>Children's Area</strong> of the library!</p> <hr> <p>Library staff may take photos, videos, or audio recordings at our events. Please tell us if you do not wish to be photographed, video-recorded, or audio-recorded. We will always respect your requests! </p> <p>An ASL (American Sign Language) interpreter or closed captioning can be provided for this program if requested at least seven (7) days in advance. For assistance, please<a href=\"https://aclib",
-      "start": "2026-12-27T13:30:00-08:00",
-      "end": "2026-12-27T16:30:00-08:00",
-      "venue": "Fremont, Stevenson Blvd",
-      "city": "Fremont",
-      "region": "East Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "Alameda County Library – All Events",
-      "source_url": "https://aclibrary.bibliocommons.com/events/6a6bb1a53f18b57d52320cac",
-      "registration_url": "https://aclibrary.bibliocommons.com/events/6a6bb1a53f18b57d52320cac"
-    },
-    {
-      "id": "1438a50f874da8",
-      "title": "Reading to Children",
-      "description": "<p>Participating in the Reading to Children program is a great way for children to develop their imagination and spark a love for books, reading and learning. </p> <p>Children will enjoy a small group interaction with our volunteer and it will be held under the Read to Children sign, within the Children's Area.</p> <p><strong>Free. No registration required.</strong></p>",
-      "start": "2026-12-27T16:00:00-08:00",
-      "end": "2026-12-27T16:30:00-08:00",
-      "venue": "Berryessa, Noble Avenue",
-      "city": "San Jose",
-      "region": "South Bay",
-      "lat": null,
-      "lon": null,
-      "category": "Library",
-      "min_age": null,
-      "max_age": null,
-      "price": "Free",
-      "community": "Library",
-      "source_name": "San José Public Library Events",
-      "source_url": "https://sjpl.bibliocommons.com/events/6b22fabc2cd39e4978126f2b",
-      "registration_url": "https://sjpl.bibliocommons.com/events/6b22fabc2cd39e4978126f2b"
     },
     {
       "id": "7d091768ae39c6",
@@ -2366,7 +2326,7 @@
     {
       "id": "bcf699e043ee00",
       "title": "Shashthi - Archana",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Shashthi - Archana | Sri Sharadamba Temple (SEVA) Shashthi - Archana Select a date below at 06:00 PM | SEVA Temple, Milpitas Shashthi (or Shasti) refers to the sixth lunar day of the Hindu fortnight, primarily dedicated to Goddess Shashthi—a protect",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Shashthi - Archana Select a date below at 06:00 PM | SEVA Temple, Milpitas Shashthi (or Shasti) refers to the sixth lunar day of the Hindu fortnight, primarily dedicated to Goddess Shashthi—a protector of children—or Lord Kartikeya/Murugan, whose Sk",
       "start": "2026-12-28T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -2634,6 +2594,26 @@
       "source_name": "San José Public Library Events",
       "source_url": "https://sjpl.bibliocommons.com/events/6b0f193df73c4c0284f3f23f",
       "registration_url": "https://sjpl.bibliocommons.com/events/6b0f193df73c4c0284f3f23f"
+    },
+    {
+      "id": "56817a4cb96f2f",
+      "title": "Winter Reading Scavenger Hunt",
+      "description": "<p>Just in time for the holidays, we've decorated the shelves at Biblioteca Latinoamericana with paper snow globes! But, oops, now where did we put them all? Can you help us find them? If you do you win a prize!</p> <p>This program is for all ages; younger children may need the assistance of friends and family.</p> <p><strong>Free.</strong> No registration is required. Prize available while supplies last.</p> <p></p> <h3><strong>Búsqueda del Tesoro de Winter Reading</strong></h3> <p><strong></strong>¿Puedes ayudarnos a encontrarlos todos? ¡Si lo logras, ganarás un premio!</p> <p>¡Justo a tiempo para las fiestas, hemos decorado los estantes de la Biblioteca Latinoamericana con globos de nieve de papel! Pero, ¡uy!, ¿dónde los pusimos? ¿Nos ayudas a encontrarlos? ¡Si los encuentras, ganarás un premio!*</p> <p>Este programa es para todas las edades; los niños más pequeños pueden necesitar la",
+      "start": "2026-12-29T00:00:00-08:00",
+      "end": "2026-12-29T00:00:00-08:00",
+      "venue": "Biblioteca Latinoamericana, South First St",
+      "city": "San Jose",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa30",
+      "registration_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa30"
     },
     {
       "id": "5dce3f2c4a8517",
@@ -3518,6 +3498,26 @@
       "registration_url": "https://marinlibrary.bibliocommons.com/v2/events/6b0c9adfa179420061715b25"
     },
     {
+      "id": "0618331f375b7c",
+      "title": "黑膠唱片・音樂時光：聆聽體驗 Vinyl & Vibes: A Listening Room Experience",
+      "description": "<h3><br></h3> <p>放慢腳步，放鬆心情，讓音樂帶動你的心情！歡迎來到亞洲分館圖書館參加 「黑膠唱片・音樂時光」(Vinyl & Vibes)，享受輕鬆自在的音樂聆聽時光。一起感受黑膠唱片獨有的溫暖復古音色，發掘新音樂、重溫喜愛的經典歌曲，並透過音樂與社區朋友交流分享。</p> <p>從 粵語流行曲（Cantopop）、韓國流行曲（K-pop），到經典金曲、懷舊老歌及其他不同音樂類型，總有一種音樂適合你！每次活動都可能帶來不同的音樂主題，讓大家探索不同風格，分享對音樂的熱愛。</p> <p>這是一項不定期舉辦的 快閃音樂活動（Pop-up Program），通常安排於每週二晚上、週三晚上，以及部分指定的星期六舉行。每場活動都讓你有機會放慢生活步伐，舒展身心，享受音樂帶來的美好時光。</p> <p>你有最喜愛的黑膠唱片嗎？歡迎帶來與大家分享！社區人士也可以帶上自己珍藏的黑膠唱片，與大家分享喜愛的歌曲，甚至親自挑選唱片播放，讓更多人一起欣賞。透過音樂發掘新聲音、分享美好回憶，並認識志同道合的朋友。</p> <p>無論你是資深音樂愛好者，還是只想找個舒適的地方放鬆心情，都歡迎來感受音樂的魅力，享受輕鬆愉快的氛圍，讓黑膠唱片轉動起來！</p> <p>歡迎所有喜愛音樂的朋友參加！無需任何音樂經驗，只要帶著輕鬆愉快的心情（也可以帶上你最喜愛的黑膠唱片）一起來玩！ 🎧<br></p> <p>Take a break, relax, and let the music move you! Join us for Vinyl & Vibes, a laid-back listening room experience at the Asian Branch. Enjoy the warm, nostalgic sounds of vinyl records, discover new music, revisit old favorites, and connect with others through the joy of listening.</p> <p>From C",
+      "start": "2026-12-29T17:00:00-08:00",
+      "end": "2026-12-29T19:30:00-08:00",
+      "venue": "Asian Branch, Ninth Street, Suite 190",
+      "city": "Oakland",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/6b0f24c78ec47002c39f63d7",
+      "registration_url": "https://oaklandlibrary.bibliocommons.com/events/6b0f24c78ec47002c39f63d7"
+    },
+    {
       "id": "21d3ae49038352",
       "title": "Lalitha Sahasranama Parayana, Hanuman Chalisa & Hanuman Pooja",
       "description": "Tue, Dec 29 Tuesday, December 29 · 1 event 7 PM Lalitha Sahasranama Parayana, Hanuman Chalisa & Hanuman Pooja Balaji Matha Temple , San Jose Puja Hanuman Verified",
@@ -3972,6 +3972,26 @@
       "source_name": "Alameda County Library – All Events",
       "source_url": "https://aclibrary.bibliocommons.com/events/6b0637c92c95110045347071",
       "registration_url": "https://aclibrary.bibliocommons.com/events/6b0637c92c95110045347071"
+    },
+    {
+      "id": "83f4e26e5f48b3",
+      "title": "Movie Day: Minions & Monsters",
+      "description": "<h3>Minions & Monsters (2026)<br></h3> <p>This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created. (Swank)</p> <p>Rated: PG<strong><br></strong></p> <hr><img src=\"chrome-extension://jbbplnpkjmmeebjpijfedlgcdilocofh/img/icons/figure.svg\" class=\"wave5icon\" tabindex=\"0\" role=\"button\" alt=\"FEATURES: Figure\" style=\"border-width: medium; border-style: none; border-color: currentcolor; border-image: none; vertical-align: middle; cursor: pointer; width: 44px; height: 44px; z-index: 1000; position: relative; display: none;\"><img src=\"chrome-extension://jbbplnpkjmmeebjpijfedlgcdilocofh/img/icons/aria_tabindex.svg\" class=\"wave5icon\" tabindex=\"0\" role=\"button\" alt=\"ARIA: ARIA tabindex\" style=\"borde",
+      "start": "2026-12-30T13:00:00-08:00",
+      "end": "2026-12-30T14:30:00-08:00",
+      "venue": "Castro Valley, Norbridge Ave",
+      "city": "Castro Valley",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6afcbe2ee5605400508cf6b9",
+      "registration_url": "https://aclibrary.bibliocommons.com/events/6afcbe2ee5605400508cf6b9"
     },
     {
       "id": "ab3ecf9aeffe7e",
@@ -6395,7 +6415,7 @@
     {
       "id": "63dca3059e0c7f",
       "title": "Pradosham - Rudraabhishekam",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Jan 4, 2027 Tue, Jan 19, 2027 Wed, Feb 3, 2027 Thu, Feb 18, 2027 Fri, Mar 5, 2027 Fri, Mar 19, 2027 Sat, Apr 3, 2027 Sat, Apr 17, 2027 Or sponsor every Pradosham - Rud",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Pradosham - Rudraabhishekam | Sri Sharadamba Temple (SEVA) Pradosham - Rudraabhishekam Select a date below at 06:30 PM Select Seva Date Mon, Jan 4, 2027 Tue, Jan 19, 2027 Wed, Feb 3, 2027 Thu, Feb 18, 2027 Fri, Mar 5, 2027 Fri, Mar 19, 2027 Sat, Apr",
       "start": "2027-01-04T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -11137,7 +11157,7 @@
     {
       "id": "0ad1567c6ae55a",
       "title": "Sankashti Chaturthi",
-      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Sankashti Chaturthi Select a date below at 05:30 PM This auspicious day, observed on the fourth day after the full moon, is dedicated to Lord Ganesha, remover of obstacles. Devotees perform abhishekam, prayers, and fasting, seeking relief from diffi",
+      "description": "Sri Sharadamba Temple Home Donate Calendar Services Deities Priest Shloka Loading... Sri Sharadamba Temple Loading... Sri Sharadamba Temple (SEVA) Sringeri Education and Vedic Academy 1633 S Main St, Milpitas, CA Contact (510) 565-1411 (925) 663-5962 bayareaseva@gmail.com Temple Hours Weekdays: 6:00 PM – 8:00 PM Weekends: 5:30 PM – 8:30 PM Requesting all devotees to dress appropriately. Stay Connected Join WhatsApp Group Add to Home Screen 501(c)(3) Tax # 84-2752109 SEVA is under corporate matching program. © 2026 Sri Sharadamba Temple (SEVA) . All rights reserved. Privacy Policy | Terms of Service | SMS Terms 🏠 Home 📅 Events 🙏 Donate 🔑 Login Sankashti Chaturthi | Sri Sharadamba Temple (SEVA) Sankashti Chaturthi Select a date below at 05:30 PM This auspicious day, observed on the fourth day after the full moon, is dedicated to Lord Ganesha, remover of obstacles. Devotees perform abhishek",
       "start": "2027-01-24T18:00:00-08:00",
       "end": null,
       "venue": "Sri Sharadamba Temple, 1633 S Main St, Milpitas, CA 95035",
@@ -14744,6 +14764,278 @@
       "registration_url": "https://akj.org/programdetail.php?q=NDczNA=="
     }
   ],
+  "editorial_picks": [
+    {
+      "id": "8e04694b93295f",
+      "title": "Winter Reading Scavenger Hunt",
+      "description": "<p>Just in time for the holidays, we've decorated the shelves at Biblioteca Latinoamericana with paper snow globes! But, oops, now where did we put them all? Can you help us find them? If you do you win a prize!</p> <p>This program is for all ages; younger children may need the assistance of friends and family.</p> <p><strong>Free.</strong> No registration is required. Prize available while supplies last.</p> <p></p> <h3><strong>Búsqueda del Tesoro de Winter Reading</strong></h3> <p><strong></strong>¿Puedes ayudarnos a encontrarlos todos? ¡Si lo logras, ganarás un premio!</p> <p>¡Justo a tiempo para las fiestas, hemos decorado los estantes de la Biblioteca Latinoamericana con globos de nieve de papel! Pero, ¡uy!, ¿dónde los pusimos? ¿Nos ayudas a encontrarlos? ¡Si los encuentras, ganarás un premio!*</p> <p>Este programa es para todas las edades; los niños más pequeños pueden necesitar la",
+      "start": "2026-12-27T00:00:00-08:00",
+      "end": "2026-12-27T00:00:00-08:00",
+      "venue": "Biblioteca Latinoamericana, South First St",
+      "city": "San Jose",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa2e",
+      "registration_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa2e",
+      "editorial_score": 14,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    },
+    {
+      "id": "1f48a0e887f6f6",
+      "title": "Union City Library Tiny Art Event",
+      "description": "<p>Announcing Union City Library's 3rd annual Tiny Art Event!</p> <h3><strong>How it works:</strong></h3> <ul><li> Pick up a tiny canvas from the reference desk anytime the library is open in January. </li><li>Draw, paint, or collage your artwork onto the canvas. </li><li>Return your finished canvas to the library by January 30, 2027 to be included in the art show. </li></ul> <p>Artwork will be displayed throughout the library during February!</p> <p>All ages are invited to participate. No registration is required; however, supplies are limited. One canvas per member please.</p><hr> <p>Library staff may take photos, videos, or audio recordings at our events. Please tell us if you do not wish to be photographed, video-recorded, or audio-recorded. We will always respect your requests.<br><br>An ASL (American Sign Language) interpreter or closed captioning can be provided for this program i",
+      "start": "2027-01-02T00:00:00-08:00",
+      "end": "2027-01-02T00:00:00-08:00",
+      "venue": "Union City, Alvarado-Niles Road",
+      "city": "Union City",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f7e72d1d542002ccaab80",
+      "registration_url": "https://aclibrary.bibliocommons.com/events/6b0f7e72d1d542002ccaab80",
+      "editorial_score": 14,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    },
+    {
+      "id": "d144cd71925c7f",
+      "title": "Union City Library Tiny Art Event",
+      "description": "<p>Announcing Union City Library's 3rd annual Tiny Art Event!</p> <p><strong>How it works:</strong></p> <ul><li> Pick up a tiny canvas from the reference desk anytime the library is open in January. </li><li>Draw, paint, or collage your artwork onto the canvas. </li><li>Return your finished canvas to the library by January 30, 2027 to be included in the art show. </li></ul> <p>Artwork will be displayed throughout the library during February!</p> <p>All ages are invited to participate. No registration is required; however, supplies are limited. One canvas per member please.</p> <p></p>",
+      "start": "2027-01-09T00:00:00-08:00",
+      "end": "2027-01-09T00:00:00-08:00",
+      "venue": "Union City, Alvarado-Niles Road",
+      "city": "Union City",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Union City Library – Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6b0f7e72d1d542002ccaab81",
+      "registration_url": "https://aclibrary.bibliocommons.com/events/6b0f7e72d1d542002ccaab81",
+      "editorial_score": 14,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    },
+    {
+      "id": "3fc1bcf6fe0ab4",
+      "title": "Winter Reading Scavenger Hunt",
+      "description": "<p>Just in time for the holidays, we've decorated the shelves at Biblioteca Latinoamericana with paper snow globes! But, oops, now where did we put them all? Can you help us find them? If you do you win a prize!</p> <p>This program is for all ages; younger children may need the assistance of friends and family.</p> <p><strong>Free.</strong> No registration is required. Prize available while supplies last.</p> <p></p> <h3><strong>Búsqueda del Tesoro de Winter Reading</strong></h3> <p><strong></strong>¿Puedes ayudarnos a encontrarlos todos? ¡Si lo logras, ganarás un premio!</p> <p>¡Justo a tiempo para las fiestas, hemos decorado los estantes de la Biblioteca Latinoamericana con globos de nieve de papel! Pero, ¡uy!, ¿dónde los pusimos? ¿Nos ayudas a encontrarlos? ¡Si los encuentras, ganarás un premio!*</p> <p>Este programa es para todas las edades; los niños más pequeños pueden necesitar la",
+      "start": "2026-12-28T00:00:00-08:00",
+      "end": "2026-12-28T00:00:00-08:00",
+      "venue": "Biblioteca Latinoamericana, South First St",
+      "city": "San Jose",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa2f",
+      "registration_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa2f",
+      "editorial_score": 12,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    },
+    {
+      "id": "197a7aa1777ed5",
+      "title": "Build It Day",
+      "description": "<p>Join us at the Castro Valley Library for Build It Day! Children and their families are invited for an afternoon of Lego® bricks, puzzles, and more! Drop in any time during the time frame to complete the activities at your own pace.</p> <hr> <p>Library staff may take photos, videos, or audio recordings at our events. Please tell us if you do not wish to be photographed, video-recorded, or audio-recorded. We will always respect your requests!<br><br>An ASL (American Sign Language) interpreter or closed captioning can be provided for this program if requested at least seven (7) days in advance. For assistance, please<a href=\"https://aclibrary.bibliocommons.com/locations\"> contact your library</a> or <a href=\"mailto:accessibility@aclibrary.org\" data-cke-saved-href=\"mailto:accessibility@aclibrary.org\">accessibility@aclibrary.org</a>.</p>",
+      "start": "2026-12-28T13:00:00-08:00",
+      "end": "2026-12-28T15:00:00-08:00",
+      "venue": "Castro Valley, Norbridge Ave",
+      "city": "Castro Valley",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Alameda County Library – All Events",
+      "source_url": "https://aclibrary.bibliocommons.com/events/6afcbe34e14c170074ff48b6",
+      "registration_url": "https://aclibrary.bibliocommons.com/events/6afcbe34e14c170074ff48b6",
+      "editorial_score": 12,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    },
+    {
+      "id": "fdd98d4240ac1f",
+      "title": "Paws for Tales",
+      "description": "<p>Do you have a reluctant reader? Drop-in for your child up to have their own session to practice reading with a therapy dog at the library. </p> <p> Studies show that children who may not want to read in front of their peers are much less anxious with an animal present. Children don't perceive animals to be judgmental and reading to an animal helps them become more confident readers. We’d like to thank our partners for making this possible: Pet Assisted Therapy teams and their handlers from the Peninsula Humane Society & the SPCA's Paws for Tales program.<span class=\"tr-number tr-number-parent\"><br><br>This program is intended for children ages 6-11. Adults must be accompanied by a child. <br><br><span class=\"tr-number tr-number-parent tr-number-display\"><br></span></span><br></p>",
+      "start": "2026-12-28T17:00:00-08:00",
+      "end": "2026-12-28T18:00:00-08:00",
+      "venue": "San Carlos, Elm Street",
+      "city": "San Carlos",
+      "region": "Peninsula",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "San Mateo County Libraries Events",
+      "source_url": "https://smcl.bibliocommons.com/events/6a3ad25a0e851028002cab7c",
+      "registration_url": "https://smcl.bibliocommons.com/events/6a3ad25a0e851028002cab7c",
+      "editorial_score": 12,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    },
+    {
+      "id": "72c1e044ae5820",
+      "title": "Family Storytime",
+      "description": "<p>Fun for the whole family! Family Storytime is a fun combination of storybooks, flannel boards, and songs to strengthen early literacy skills. Most appropriate for ages 3-5, but all ages are welcome. No registration necessary.</p>",
+      "start": "2026-12-28T17:15:00-08:00",
+      "end": "2026-12-28T17:45:00-08:00",
+      "venue": "San Pablo, San Pablo Avenue",
+      "city": "San Pablo",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6b17327ecd7a901fddc1f6b5",
+      "registration_url": "https://ccclib.bibliocommons.com/events/6b17327ecd7a901fddc1f6b5",
+      "editorial_score": 12,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    },
+    {
+      "id": "56817a4cb96f2f",
+      "title": "Winter Reading Scavenger Hunt",
+      "description": "<p>Just in time for the holidays, we've decorated the shelves at Biblioteca Latinoamericana with paper snow globes! But, oops, now where did we put them all? Can you help us find them? If you do you win a prize!</p> <p>This program is for all ages; younger children may need the assistance of friends and family.</p> <p><strong>Free.</strong> No registration is required. Prize available while supplies last.</p> <p></p> <h3><strong>Búsqueda del Tesoro de Winter Reading</strong></h3> <p><strong></strong>¿Puedes ayudarnos a encontrarlos todos? ¡Si lo logras, ganarás un premio!</p> <p>¡Justo a tiempo para las fiestas, hemos decorado los estantes de la Biblioteca Latinoamericana con globos de nieve de papel! Pero, ¡uy!, ¿dónde los pusimos? ¿Nos ayudas a encontrarlos? ¡Si los encuentras, ganarás un premio!*</p> <p>Este programa es para todas las edades; los niños más pequeños pueden necesitar la",
+      "start": "2026-12-29T00:00:00-08:00",
+      "end": "2026-12-29T00:00:00-08:00",
+      "venue": "Biblioteca Latinoamericana, South First St",
+      "city": "San Jose",
+      "region": "South Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa30",
+      "registration_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa30",
+      "editorial_score": 12,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    },
+    {
+      "id": "4b947bfff1da2e",
+      "title": "Family Storytime",
+      "description": "<p><strong>Join us for storytime with songs, movement and stories at the West Oakland Branch. </strong></p> <p><strong></strong>All kids (0-6 years old) are welcome with grownup participation. </p><p>Stay after for a 30-minute free play time.<br><br></p>",
+      "start": "2026-12-29T11:00:00-08:00",
+      "end": "2026-12-29T12:00:00-08:00",
+      "venue": "West Oakland Branch, Adeline Street",
+      "city": "Oakland",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/6a1a16a4748daf857d5a3d1a",
+      "registration_url": "https://oaklandlibrary.bibliocommons.com/events/6a1a16a4748daf857d5a3d1a",
+      "editorial_score": 12,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    },
+    {
+      "id": "7b6882f94bce2d",
+      "title": "Storytime and Garden Play",
+      "description": "<p>Join us for stories, songs, and play! Storytime at 11 am followed by free play in our community garden with our library chickens!</p> <p>For ages 0-5 but all ages are welcome!<br><br>Snacks provided for kids & caregivers.<br></p> <p></p> <hr> <p><a href=\"https://oaklandlibrary.org/faqs/how-can-i-request-event-accommodations/\" id=\"OWA68a442e0-2eee-8871-98a0-6cc136097124\" title=\"https://oaklandlibrary.org/faqs/how-can-i-request-event-accommodations/\" data-auth=\"NotApplicable\">Get accessibility information</a>.</p>",
+      "start": "2026-12-29T11:00:00-08:00",
+      "end": "2026-12-29T12:00:00-08:00",
+      "venue": "Elmhurst Branch, 88th Avenue",
+      "city": "Oakland",
+      "region": "East Bay",
+      "lat": null,
+      "lon": null,
+      "category": "Library",
+      "min_age": null,
+      "max_age": null,
+      "price": "Free",
+      "community": "Library",
+      "source_name": "Oakland Public Library – All Events",
+      "source_url": "https://oaklandlibrary.bibliocommons.com/events/695bf1f80c4aad14d373ca94",
+      "registration_url": "https://oaklandlibrary.bibliocommons.com/events/695bf1f80c4aad14d373ca94",
+      "editorial_score": 12,
+      "editorial_reasons": [
+        "Age guidance not listed",
+        "Family/child-focused",
+        "Free",
+        "Learning, creativity or outdoor activity"
+      ]
+    }
+  ],
   "editorial_signals": [
     {
       "source_name": "510 Families",
@@ -14759,22 +15051,6 @@
       "url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
       "published": "Wed, 23 Dec 2026 17:00:18 +0000",
       "summary": "<p>The weekend again? Every week, Tiffany, mom to three young ones, chooses her favorite activities and events.</p> <p>The post <a href=\"https://www.510families.com/oakland-weekend-picks-for-kids/\">Fun Things To Do in the East Bay this Weekend: Dec. 26 – 27</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
-      "signal_type": "editorial_review_only"
-    },
-    {
-      "source_name": "510 Families",
-      "title": "Dec. 13 – 26: Life-Sized Nativity Scene in El Cerrito: Shadi Holiday Display",
-      "url": "https://www.510families.com/nativity-scene-el-cerrito-shadi-holiday-display/",
-      "published": "Wed, 23 Dec 2026 04:00:13 +0000",
-      "summary": "<p>In a hillside lot in El Cerrito, a stucco version of Bethlehem pops up every holiday season. Stop by and check out this lighted display at nighttime.</p> <p>The post <a href=\"https://www.510families.com/nativity-scene-el-cerrito-shadi-holiday-display/\">Dec. 13 – 26: Life-Sized Nativity Scene in El Cerrito: Shadi Holiday Display</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
-      "signal_type": "editorial_review_only"
-    },
-    {
-      "source_name": "510 Families",
-      "title": "Worth the Drive: Deacon Dave’s Awesome Christmas Lights in Livermore",
-      "url": "https://www.510families.com/deacon-daves-xmas-lights/",
-      "published": "Tue, 22 Dec 2026 20:48:03 +0000",
-      "summary": "<p>Spectacular lights, patriotism, and whimsy make the annual holiday lights at Deacon Dave's totally worth the drive for East Bay families.</p> <p>The post <a href=\"https://www.510families.com/deacon-daves-xmas-lights/\">Worth the Drive: Deacon Dave’s Awesome Christmas Lights in Livermore</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
       "signal_type": "editorial_review_only"
     },
     {
@@ -14795,14 +15071,6 @@
     },
     {
       "source_name": "510 Families",
-      "title": "Christmas Lights: Crippsmas Place in Fremont",
-      "url": "https://www.510families.com/crippsmas-place-fremont/",
-      "published": "Sun, 20 Dec 2026 19:10:24 +0000",
-      "summary": "<p>From Dec. 9 to 27, enjoy the Crippsmas Place neighborhood decorations and light displays. Walk or drive to enjoy this East Bay lights display.</p> <p>The post <a href=\"https://www.510families.com/crippsmas-place-fremont/\">Christmas Lights: Crippsmas Place in Fremont</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
-      "signal_type": "editorial_review_only"
-    },
-    {
-      "source_name": "510 Families",
       "title": "Coding Classes & Camps for East Bay Kids",
       "url": "https://www.510families.com/coding-classes-berkeley/",
       "published": "Fri, 18 Dec 2026 17:30:38 +0000",
@@ -14811,18 +15079,42 @@
     },
     {
       "source_name": "510 Families",
-      "title": "What’s Open on Christmas Eve & Christmas Day?",
-      "url": "https://www.510families.com/whats-open-on-christmas/",
-      "published": "Thu, 17 Dec 2026 19:00:42 +0000",
-      "summary": "<p>Movies, art, music, cycling, hiking secret stairs, and watching penguins -- lots of fun choices for families on Christmas Day and Christmas Eve!</p> <p>The post <a href=\"https://www.510families.com/whats-open-on-christmas/\">What’s Open on Christmas Eve & Christmas Day?</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
-      "signal_type": "editorial_review_only"
-    },
-    {
-      "source_name": "510 Families",
       "title": "FAQ: Where Should I Get My Child’s Ears Pierced?",
       "url": "https://www.510families.com/ear-piercing-east-bay/",
       "published": "Thu, 17 Dec 2026 18:51:30 +0000",
       "summary": "<p>We asked our followers for intel on this topic and have a short list of well-regarded shops that provide piercing services for kids.</p> <p>The post <a href=\"https://www.510families.com/ear-piercing-east-bay/\">FAQ: Where Should I Get My Child’s Ears Pierced?</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+      "signal_type": "editorial_review_only"
+    },
+    {
+      "source_name": "510 Families",
+      "title": "How to Find Ladybug Colonies in Oakland’s Reinhardt Redwood Regional Park",
+      "url": "https://www.510families.com/ladybug-colonies-in-oakland/",
+      "published": "Tue, 15 Dec 2026 23:08:16 +0000",
+      "summary": "<p>From late October through February, observant hikers can find colonies of thousands of ladybugs right here in Oakland. Find out how!</p> <p>The post <a href=\"https://www.510families.com/ladybug-colonies-in-oakland/\">How to Find Ladybug Colonies in Oakland’s Reinhardt Redwood Regional Park</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+      "signal_type": "editorial_review_only"
+    },
+    {
+      "source_name": "510 Families",
+      "title": "Leland Snow Play, Tubing Fun for All Ages",
+      "url": "https://www.510families.com/leland-snow-play-tubing-fun-for-all-ages-including-adults/",
+      "published": "Tue, 15 Dec 2026 23:00:44 +0000",
+      "summary": "<p>At Leland Snow Play, tickets allow you to ride tubes down a man-made hill as many times as you like. Open late Dec.-April.</p> <p>The post <a href=\"https://www.510families.com/leland-snow-play-tubing-fun-for-all-ages-including-adults/\">Leland Snow Play, Tubing Fun for All Ages</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+      "signal_type": "editorial_review_only"
+    },
+    {
+      "source_name": "510 Families",
+      "title": "Northern California Sleepaway Camp Guide",
+      "url": "https://www.510families.com/northern-california-overnight-camp-guide/",
+      "published": "Tue, 15 Dec 2026 21:00:44 +0000",
+      "summary": "<p>Our Northern California Overnight Camp Guide covers the Bay Area and beyond for kids as young as 7. Choose the best sleepaway camp.</p> <p>The post <a href=\"https://www.510families.com/northern-california-overnight-camp-guide/\">Northern California Sleepaway Camp Guide</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+      "signal_type": "editorial_review_only"
+    },
+    {
+      "source_name": "510 Families",
+      "title": "Spotlight on the East Bay International High School (IHS)",
+      "url": "https://www.510families.com/spotlight-on-the-east-bay-international-high-school-ihs/",
+      "published": "Tue, 15 Dec 2026 20:18:37 +0000",
+      "summary": "<p>Looking at IHS college admissions data, it is hard to deny that the school has found a winning formula. Graduates from the IHS Class of 2025 were accepted into Ivy League schools, top public universities, and leading liberal arts colleges.</p> <p>The post <a href=\"https://www.510families.com/spotlight-on-the-east-bay-international-high-school-ihs/\">Spotlight on the East Bay International High School (IHS)</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
       "signal_type": "editorial_review_only"
     }
   ],
@@ -14836,23 +15128,23 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 1.67,
+      "duration_seconds": 1.6,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "feed_probes": [
         {
           "url": "https://www.510families.com/calendar/rss/",
           "http_status": 403,
           "content_type": "text/html; charset=UTF-8",
-          "bytes": 5670,
+          "bytes": 5662,
           "root": "html",
           "item_count": 0,
-          "first_item_sample": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-y26KQptm9Smu4WR7oRnIsV&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tM"
+          "first_item_sample": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-Sxv3TvCIV9a5nX28nlEkM8&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tM"
         },
         {
           "url": "https://www.510families.com/events/feed/",
           "http_status": 404,
           "content_type": "application/rss+xml; charset=UTF-8",
-          "bytes": 312062,
+          "bytes": 312161,
           "root": "html",
           "item_count": 0,
           "first_item_sample": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n<meta charset=\"UTF-8\">\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventListener(\"DOMContentLoaded\",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>\"function\"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn(\"The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1.\"),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener(\"gform_main_scripts_loaded\",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener(\"gform/theme/scripts_loaded\",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener(\"DOMContentLoaded\",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook(\"action\",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook(\"filter\",o,r,e,t)},doAction:function(o){gform.doHook(\"action\",o,arguments)},applyFilters:function(o){return gform.doHook(\"filter\",o,arguments)},removeAction:function(o,r){gform.removeHook(\"action\",o,r)},removeFilter:function(o,r,e){gform.removeHook(\"filter\",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+\"_\"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks"
@@ -14861,10 +15153,10 @@
           "url": "https://www.510families.com/feed/",
           "http_status": 200,
           "content_type": "application/rss+xml; charset=UTF-8",
-          "bytes": 109068,
+          "bytes": 134557,
           "root": "rss",
           "item_count": 10,
-          "first_item_sample": "<item>\n\t\t<title>Upcoming Shows &#038; Special Events {Ticket Alerts}</title>\n\t\t<link>https://www.510families.com/ticket-alert-upcoming-shows-and-special-events/</link>\n\t\t\t\t\t<comments>https://www.510families.com/ticket-alert-upcoming-shows-and-special-events/#respond</comments>\n\t\t\n\t\t<dc:creator><![CDATA[Whitney Moss]]></dc:creator>\n\t\t<pubDate>Mon, 28 Dec 2026 00:10:18 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Art & Music]]></category>\n\t\t<category><![CDATA[featured]]></category>\n\t\t<category><![CDATA[Sponsored]]></category>\n\t\t<category><![CDATA[Ticket Alert]]></category>\n\t\t<guid isPermaLink=\"false\">https://www.510families.com/?p=57215</guid>\n\n\t\t\t\t\t<description><![CDATA[<p>Save the date and book your tickets now for these Bay Area events for kids. </p>\n<p>The post <a href=\"https://www.510families.com/ticket-alert-upcoming-shows-and-special-events/\">Upcoming Shows &#038; Special Events {Ticket Alerts}</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>\n]]></description>\n\t\t\t\t\t\t\t\t\t\t<content:encoded><![CDATA[\n<p class=\"wp-block-paragraph\"><strong>Coming soon!</strong> Here&#8217;s a list of kid-friendly ticketed events and shows you might want to buy tickets for now and save the date.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>Special thanks to <a href=\"https://calperformances.org/events/2026-27/family/kodo-one-earth-tour-2027-luminance/?utm_source=510-families&amp;utm_medium=email&amp;utm_campaign=2627-kodo\" data-type=\"link\" data-id=\"https://fantasyforum.org/\" target=\"_blank\" rel=\"noreferrer noopener sponsored nofollow\">Cal Performances</a> for sponsoring this post. In January, audiences at Zellerbach Hall can enjoy the <a href=\"https://calperformances.org/events/2026-27/family/kodo-one-earth-tour-2027-luminance/?utm_source=510-families&amp;utm_medium="
+          "first_item_sample": "<item>\n\t\t<title>Upcoming Shows &#038; Special Events {Ticket Alerts}</title>\n\t\t<link>https://www.510families.com/ticket-alert-upcoming-shows-and-special-events/</link>\n\t\t\t\t\t<comments>https://www.510families.com/ticket-alert-upcoming-shows-and-special-events/#respond</comments>\n\t\t\n\t\t<dc:creator><![CDATA[Whitney Moss]]></dc:creator>\n\t\t<pubDate>Mon, 28 Dec 2026 00:10:18 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Art & Music]]></category>\n\t\t<category><![CDATA[Sponsored]]></category>\n\t\t<category><![CDATA[Ticket Alert]]></category>\n\t\t<guid isPermaLink=\"false\">https://www.510families.com/?p=57215</guid>\n\n\t\t\t\t\t<description><![CDATA[<p>Save the date and book your tickets now for these Bay Area events for kids. </p>\n<p>The post <a href=\"https://www.510families.com/ticket-alert-upcoming-shows-and-special-events/\">Upcoming Shows &#038; Special Events {Ticket Alerts}</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>\n]]></description>\n\t\t\t\t\t\t\t\t\t\t<content:encoded><![CDATA[\n<p class=\"wp-block-paragraph\"><strong>Coming soon!</strong> Here&#8217;s a list of kid-friendly ticketed events and shows you might want to buy tickets for now and save the date.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>Special thanks to <a href=\"https://calperformances.org/events/2026-27/family/kodo-one-earth-tour-2027-luminance/?utm_source=510-families&amp;utm_medium=email&amp;utm_campaign=2627-kodo\" data-type=\"link\" data-id=\"https://fantasyforum.org/\" target=\"_blank\" rel=\"noreferrer noopener sponsored nofollow\">Cal Performances</a> for sponsoring this post. In January, audiences at Zellerbach Hall can enjoy the <a href=\"https://calperformances.org/events/2026-27/family/kodo-one-earth-tour-2027-luminance/?utm_source=510-families&amp;utm_medium=email&amp;utm_campaign=2627-kodo\" data-type="
         }
       ],
       "editorial_signals": [
@@ -14883,20 +15175,6 @@
           "signal_type": "editorial_review_only"
         },
         {
-          "title": "Dec. 13 – 26: Life-Sized Nativity Scene in El Cerrito: Shadi Holiday Display",
-          "url": "https://www.510families.com/nativity-scene-el-cerrito-shadi-holiday-display/",
-          "published": "Wed, 23 Dec 2026 04:00:13 +0000",
-          "summary": "<p>In a hillside lot in El Cerrito, a stucco version of Bethlehem pops up every holiday season. Stop by and check out this lighted display at nighttime.</p> <p>The post <a href=\"https://www.510families.com/nativity-scene-el-cerrito-shadi-holiday-display/\">Dec. 13 – 26: Life-Sized Nativity Scene in El Cerrito: Shadi Holiday Display</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
-          "signal_type": "editorial_review_only"
-        },
-        {
-          "title": "Worth the Drive: Deacon Dave’s Awesome Christmas Lights in Livermore",
-          "url": "https://www.510families.com/deacon-daves-xmas-lights/",
-          "published": "Tue, 22 Dec 2026 20:48:03 +0000",
-          "summary": "<p>Spectacular lights, patriotism, and whimsy make the annual holiday lights at Deacon Dave's totally worth the drive for East Bay families.</p> <p>The post <a href=\"https://www.510families.com/deacon-daves-xmas-lights/\">Worth the Drive: Deacon Dave’s Awesome Christmas Lights in Livermore</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
-          "signal_type": "editorial_review_only"
-        },
-        {
           "title": "Shu Ren International School – A Berkeley IB School for Preschool-5th",
           "url": "https://www.510families.com/shu-ren/",
           "published": "Tue, 22 Dec 2026 19:01:01 +0000",
@@ -14911,13 +15189,6 @@
           "signal_type": "editorial_review_only"
         },
         {
-          "title": "Christmas Lights: Crippsmas Place in Fremont",
-          "url": "https://www.510families.com/crippsmas-place-fremont/",
-          "published": "Sun, 20 Dec 2026 19:10:24 +0000",
-          "summary": "<p>From Dec. 9 to 27, enjoy the Crippsmas Place neighborhood decorations and light displays. Walk or drive to enjoy this East Bay lights display.</p> <p>The post <a href=\"https://www.510families.com/crippsmas-place-fremont/\">Christmas Lights: Crippsmas Place in Fremont</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
-          "signal_type": "editorial_review_only"
-        },
-        {
           "title": "Coding Classes & Camps for East Bay Kids",
           "url": "https://www.510families.com/coding-classes-berkeley/",
           "published": "Fri, 18 Dec 2026 17:30:38 +0000",
@@ -14925,17 +15196,38 @@
           "signal_type": "editorial_review_only"
         },
         {
-          "title": "What’s Open on Christmas Eve & Christmas Day?",
-          "url": "https://www.510families.com/whats-open-on-christmas/",
-          "published": "Thu, 17 Dec 2026 19:00:42 +0000",
-          "summary": "<p>Movies, art, music, cycling, hiking secret stairs, and watching penguins -- lots of fun choices for families on Christmas Day and Christmas Eve!</p> <p>The post <a href=\"https://www.510families.com/whats-open-on-christmas/\">What’s Open on Christmas Eve & Christmas Day?</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
-          "signal_type": "editorial_review_only"
-        },
-        {
           "title": "FAQ: Where Should I Get My Child’s Ears Pierced?",
           "url": "https://www.510families.com/ear-piercing-east-bay/",
           "published": "Thu, 17 Dec 2026 18:51:30 +0000",
           "summary": "<p>We asked our followers for intel on this topic and have a short list of well-regarded shops that provide piercing services for kids.</p> <p>The post <a href=\"https://www.510families.com/ear-piercing-east-bay/\">FAQ: Where Should I Get My Child’s Ears Pierced?</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+          "signal_type": "editorial_review_only"
+        },
+        {
+          "title": "How to Find Ladybug Colonies in Oakland’s Reinhardt Redwood Regional Park",
+          "url": "https://www.510families.com/ladybug-colonies-in-oakland/",
+          "published": "Tue, 15 Dec 2026 23:08:16 +0000",
+          "summary": "<p>From late October through February, observant hikers can find colonies of thousands of ladybugs right here in Oakland. Find out how!</p> <p>The post <a href=\"https://www.510families.com/ladybug-colonies-in-oakland/\">How to Find Ladybug Colonies in Oakland’s Reinhardt Redwood Regional Park</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+          "signal_type": "editorial_review_only"
+        },
+        {
+          "title": "Leland Snow Play, Tubing Fun for All Ages",
+          "url": "https://www.510families.com/leland-snow-play-tubing-fun-for-all-ages-including-adults/",
+          "published": "Tue, 15 Dec 2026 23:00:44 +0000",
+          "summary": "<p>At Leland Snow Play, tickets allow you to ride tubes down a man-made hill as many times as you like. Open late Dec.-April.</p> <p>The post <a href=\"https://www.510families.com/leland-snow-play-tubing-fun-for-all-ages-including-adults/\">Leland Snow Play, Tubing Fun for All Ages</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+          "signal_type": "editorial_review_only"
+        },
+        {
+          "title": "Northern California Sleepaway Camp Guide",
+          "url": "https://www.510families.com/northern-california-overnight-camp-guide/",
+          "published": "Tue, 15 Dec 2026 21:00:44 +0000",
+          "summary": "<p>Our Northern California Overnight Camp Guide covers the Bay Area and beyond for kids as young as 7. Choose the best sleepaway camp.</p> <p>The post <a href=\"https://www.510families.com/northern-california-overnight-camp-guide/\">Northern California Sleepaway Camp Guide</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+          "signal_type": "editorial_review_only"
+        },
+        {
+          "title": "Spotlight on the East Bay International High School (IHS)",
+          "url": "https://www.510families.com/spotlight-on-the-east-bay-international-high-school-ihs/",
+          "published": "Tue, 15 Dec 2026 20:18:37 +0000",
+          "summary": "<p>Looking at IHS college admissions data, it is hard to deny that the school has found a winning formula. Graduates from the IHS Class of 2025 were accepted into Ivy League schools, top public universities, and leading liberal arts colleges.</p> <p>The post <a href=\"https://www.510families.com/spotlight-on-the-east-bay-international-high-school-ihs/\">Spotlight on the East Bay International High School (IHS)</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
           "signal_type": "editorial_review_only"
         }
       ],
@@ -14951,7 +15243,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.46,
       "error": null
     },
     {
@@ -14963,7 +15255,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.6,
+      "duration_seconds": 0.41,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -14976,7 +15268,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.56,
+      "duration_seconds": 0.51,
       "error": null
     },
     {
@@ -15000,7 +15292,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.27,
+      "duration_seconds": 0.28,
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -15012,7 +15304,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.59,
+      "duration_seconds": 0.65,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "verified_fallback_events_configured": 34,
@@ -15028,7 +15320,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.41,
+      "duration_seconds": 0.61,
       "error": null
     },
     {
@@ -15053,7 +15345,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.43,
       "error": null
     },
     {
@@ -15065,7 +15357,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 1.05,
+      "duration_seconds": 1.03,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15078,7 +15370,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 0.61,
+      "duration_seconds": 0.35,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15091,7 +15383,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 3.86,
+      "duration_seconds": 3.21,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15104,7 +15396,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.61,
+      "duration_seconds": 1.77,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15117,7 +15409,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.47,
+      "duration_seconds": 0.44,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15130,7 +15422,7 @@
       "status": "seeded",
       "http_status": 405,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.13,
+      "duration_seconds": 0.12,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "http_error",
       "coverage_mode": "manual_fallback"
@@ -15144,7 +15436,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 1.08,
+      "duration_seconds": 0.46,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15159,7 +15451,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.22,
+      "duration_seconds": 0.29,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "zero_events",
@@ -15174,7 +15466,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "duration_seconds": 0.65,
+      "duration_seconds": 0.79,
       "error": null
     },
     {
@@ -15194,7 +15486,7 @@
       "url": "https://gateway.bibliocommons.com/v2/libraries/oaklandlibrary/rss/events?size=200",
       "region": "East Bay",
       "community": "Library",
-      "found": 8,
+      "found": 9,
       "status": "ok",
       "http_status": 200,
       "parser": "bibliocommons_rss",
@@ -15210,7 +15502,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.41,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "dynamic_content",
@@ -15237,7 +15529,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 0.62,
+      "duration_seconds": 0.71,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 1,
@@ -15255,7 +15547,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.46,
+      "duration_seconds": 0.45,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "zero_events",
@@ -15270,7 +15562,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.22,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "html_bytes": 4043,
@@ -15291,7 +15583,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.12,
+      "duration_seconds": 0.21,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -15305,7 +15597,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.49,
+      "duration_seconds": 0.46,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html;charset=iso-8859-1",
       "automation_status": "zero_events",
@@ -15320,7 +15612,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 4.31,
+      "duration_seconds": 5.22,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15333,7 +15625,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 1.86,
+      "duration_seconds": 1.88,
       "error": null,
       "content_type": "text/html"
     },
@@ -15346,7 +15638,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.29,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15359,7 +15651,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.29,
+      "duration_seconds": 1.49,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15372,7 +15664,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 0.65,
+      "duration_seconds": 0.58,
       "error": null,
       "content_type": "text/html;charset=utf-8"
     },
@@ -15385,7 +15677,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.49,
+      "duration_seconds": 0.52,
       "error": null,
       "content_type": "text/html"
     },
@@ -15398,7 +15690,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 2.05,
+      "duration_seconds": 2.09,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15411,7 +15703,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 2.02,
+      "duration_seconds": 1.41,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15424,7 +15716,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.6,
+      "duration_seconds": 0.55,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html",
       "automation_status": "zero_events",
@@ -15439,7 +15731,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.34,
       "error": null,
       "content_type": "text/html;charset=ISO-8859-1"
     },
@@ -15452,7 +15744,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.37,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15478,7 +15770,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.33,
+      "duration_seconds": 0.34,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15491,7 +15783,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.18,
+      "duration_seconds": 1.22,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15504,7 +15796,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.5,
+      "duration_seconds": 1.29,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15517,7 +15809,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.55,
+      "duration_seconds": 1.12,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15530,7 +15822,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.35,
+      "duration_seconds": 1.39,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15543,7 +15835,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.53,
+      "duration_seconds": 1.59,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15556,7 +15848,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.84,
+      "duration_seconds": 0.73,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15569,7 +15861,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.56,
+      "duration_seconds": 1.42,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15582,7 +15874,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.45,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15595,7 +15887,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 1.35,
+      "duration_seconds": 0.44,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15608,7 +15900,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.24,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15621,7 +15913,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.37,
+      "duration_seconds": 0.35,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15634,7 +15926,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "jsonld",
-      "duration_seconds": 1.15,
+      "duration_seconds": 1.22,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15647,7 +15939,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.25,
+      "duration_seconds": 1.29,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "zero_events",
@@ -15662,7 +15954,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.24,
+      "duration_seconds": 0.27,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=UTF-8",
       "automation_status": "zero_events",
@@ -15677,7 +15969,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.13,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15690,7 +15982,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.17,
+      "duration_seconds": 0.14,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -15716,7 +16008,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 0.44,
+      "duration_seconds": 0.41,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -15729,7 +16021,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.39,
+      "duration_seconds": 0.27,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15744,7 +16036,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.3,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15757,7 +16049,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.26,
+      "duration_seconds": 0.17,
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -15769,7 +16061,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.51,
+      "duration_seconds": 0.65,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15784,7 +16076,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.15,
+      "duration_seconds": 0.09,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -15798,7 +16090,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.3,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15813,7 +16105,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 1.42,
+      "duration_seconds": 3.21,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15826,7 +16118,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.43,
+      "duration_seconds": 0.48,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15839,7 +16131,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.31,
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -15851,7 +16143,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.74,
+      "duration_seconds": 0.89,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15864,7 +16156,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.6,
+      "duration_seconds": 0.71,
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -15876,7 +16168,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.65,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15889,7 +16181,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.98,
+      "duration_seconds": 0.53,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -15904,7 +16196,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.13,
+      "duration_seconds": 0.09,
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -15916,7 +16208,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.8,
+      "duration_seconds": 0.59,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15929,7 +16221,7 @@
       "status": "blocked",
       "http_status": 403,
       "parser": null,
-      "duration_seconds": 0.28,
+      "duration_seconds": 0.37,
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -15941,7 +16233,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 0.58,
+      "duration_seconds": 0.35,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15967,7 +16259,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.31,
+      "duration_seconds": 0.24,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15980,7 +16272,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.6,
+      "duration_seconds": 0.49,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -15993,7 +16285,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 1.29,
+      "duration_seconds": 1.36,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16006,7 +16298,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 4.39,
+      "duration_seconds": 1.38,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16019,7 +16311,7 @@
       "status": "seeded",
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 2.63,
+      "duration_seconds": 1.49,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "content_type": "text/html; charset=utf-8",
       "automation_status": "zero_events",
@@ -16034,7 +16326,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.77,
+      "duration_seconds": 0.82,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16047,7 +16339,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.23,
+      "duration_seconds": 0.27,
       "error": null,
       "content_type": "text/html"
     },
@@ -16060,7 +16352,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.79,
+      "duration_seconds": 0.7,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -16088,7 +16380,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "heading_date_cards",
-      "duration_seconds": 2.01,
+      "duration_seconds": 2.02,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16101,7 +16393,7 @@
       "status": "zero_events",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 0.29,
+      "duration_seconds": 0.3,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -16114,7 +16406,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.42,
+      "duration_seconds": 0.38,
       "error": null,
       "content_type": "text/html; charset=UTF-8",
       "verified_fallback_events_configured": 7,
@@ -16130,7 +16422,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "html_cards",
-      "duration_seconds": 0.53,
+      "duration_seconds": 0.43,
       "error": null,
       "content_type": "text/html; charset=UTF-8"
     },
@@ -16143,7 +16435,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "community_event_details",
-      "duration_seconds": 4.02,
+      "duration_seconds": 4.0,
       "error": null,
       "content_type": "text/html; charset=utf-8",
       "detail_links_discovered": 9,
@@ -16158,7 +16450,7 @@
       "status": "dynamic_content",
       "http_status": 200,
       "parser": "none",
-      "duration_seconds": 3.59,
+      "duration_seconds": 0.67,
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter.",
       "content_type": "text/html;charset=utf-8"
     },
@@ -16171,7 +16463,7 @@
       "status": "ok",
       "http_status": 200,
       "parser": "retail_event_cards",
-      "duration_seconds": 0.52,
+      "duration_seconds": 0.56,
       "error": null,
       "content_type": "text/html; charset=utf-8"
     },
@@ -16184,7 +16476,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.25,
+      "duration_seconds": 0.22,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -16198,7 +16490,7 @@
       "status": "seeded",
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "duration_seconds": 0.14,
+      "duration_seconds": 0.19,
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates.",
       "automation_status": "blocked",
       "coverage_mode": "manual_fallback"
@@ -16217,7 +16509,7 @@
     "sources_dynamic": 1,
     "coverage_percent": 75.8,
     "zero_event_ratio": 0.168,
-    "events_total": 701
+    "events_total": 702
   },
   "source_coverage_gaps": [
     {
