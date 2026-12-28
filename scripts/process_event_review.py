@@ -54,7 +54,9 @@ def optional_int(fields, key):
 
 
 def main():
-    body = os.environ.get("ISSUE_BODY", "")
+    event_path = Path(os.environ["GITHUB_EVENT_PATH"])
+    issue_event = json.loads(event_path.read_text(encoding="utf-8"))
+    body = issue_event.get("issue", {}).get("body", "")
     issue_number = os.environ.get("ISSUE_NUMBER", "")
     fields = fields_from_body(body)
     candidate_id = required(fields, "candidate id")
