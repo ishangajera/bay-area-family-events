@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T01:26:50.416456+00:00",
-  "collection_generated_at": "2026-12-28T01:26:50.157162+00:00",
+  "generated_at": "2026-12-28T06:36:58.695406+00:00",
+  "collection_generated_at": "2026-12-28T06:36:58.497970+00:00",
   "summary": {
-    "events_total": 702,
-    "new_events_since_previous_collection": 0,
+    "events_total": 703,
+    "new_events_since_previous_collection": 5,
     "sources_total": 97,
     "event_platform_sources_configured": 2,
     "event_platform_sources_with_events": 0,
@@ -37,16 +37,57 @@
     "community_discovery": 0,
     "editorial_discovery": 6
   },
-  "new_events": [],
+  "new_events": [
+    {
+      "key": "200b21cff4b7a5310d1b",
+      "title": "Storytime: For Babies",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/events/2026/12/29/storytime-babies-2",
+      "region": "San Francisco"
+    },
+    {
+      "key": "c75bc94055620acabf08",
+      "title": "Quick View",
+      "start": "2026-12-29T00:00:00",
+      "source_name": "San Francisco Public Library Events",
+      "source_url": "https://sfpl.org/quickview/155481",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5ab224f7d78460ad2954",
+      "title": "Sree Akhand Paatth Saaheb",
+      "start": "2026-12-29T05:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDU4Mg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "e280d518ad0b7ba6c1f7",
+      "title": "Akhand Keertan",
+      "start": "2026-12-31T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5OA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "b1ecd045ea1f599e86ed",
+      "title": "New Year Celebrations 2027",
+      "start": "2027-01-01T18:00:00-08:00",
+      "source_name": "Sri Sharadamba Temple (SEVA) – Milpitas Events",
+      "source_url": "https://www.sharadaseva.org/events/new-year-celebrations-2027",
+      "region": "South Bay"
+    }
+  ],
   "source_coverage_gaps": [
     {
       "name": "Santa Clara City Library Kids Events",
       "url": "https://www.sclibrary.org/calendar/events/kids-events",
-      "status": "http_error",
+      "status": "blocked",
       "found": 0,
-      "http_status": null,
+      "http_status": 403,
       "parser": null,
-      "error": "HTTPSConnectionPool(host='www.sclibrary.org', port=443): Read timed out. (read timeout=30)"
+      "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
       "name": "Sri Krishna Balaram Mandir / IHF – Milpitas",
@@ -277,7 +318,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -291,7 +332,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -305,7 +346,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -319,7 +360,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -333,22 +374,22 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
       "name": "Santa Clara City Library Kids Events",
       "url": "https://www.sclibrary.org/calendar/events/kids-events",
       "region": "South Bay",
-      "status": "http_error",
+      "status": "blocked",
       "automation_status": null,
       "found": 0,
       "previous_found": 0,
       "event_count_delta": 0,
-      "http_status": null,
+      "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
-      "error": "HTTPSConnectionPool(host='www.sclibrary.org', port=443): Read timed out. (read timeout=30)"
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
+      "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
       "name": "Children's Discovery Museum of San Jose Calendar",
@@ -361,7 +402,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -375,7 +416,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -389,7 +430,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "libcal_html",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -403,7 +444,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -417,7 +458,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -431,7 +472,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -445,7 +486,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -459,7 +500,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -473,7 +514,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -487,7 +528,7 @@
       "event_count_delta": 0,
       "http_status": 405,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -501,7 +542,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -510,12 +551,12 @@
       "region": "East Bay",
       "status": "seeded",
       "automation_status": "zero_events",
-      "found": 28,
+      "found": 27,
       "previous_found": 28,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -529,7 +570,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -543,7 +584,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -557,7 +598,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -571,7 +612,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -585,7 +626,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "civicplus_rss",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -599,7 +640,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "community_event_details",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -613,7 +654,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -627,7 +668,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -641,7 +682,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -655,7 +696,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -669,7 +710,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -683,7 +724,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -697,7 +738,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -711,7 +752,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -725,7 +766,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -739,7 +780,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -753,7 +794,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -767,7 +808,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -781,7 +822,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -795,7 +836,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -809,7 +850,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -823,7 +864,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -837,7 +878,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -851,7 +892,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -865,7 +906,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -879,7 +920,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -893,7 +934,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -907,7 +948,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -921,7 +962,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -935,7 +976,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -949,7 +990,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -963,7 +1004,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -977,7 +1018,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -991,7 +1032,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1005,7 +1046,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1019,7 +1060,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1033,7 +1074,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1047,7 +1088,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1061,7 +1102,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1075,7 +1116,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -1089,7 +1130,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1103,7 +1144,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1117,7 +1158,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1131,7 +1172,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -1145,7 +1186,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1159,7 +1200,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1173,7 +1214,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1187,7 +1228,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1201,7 +1242,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1215,7 +1256,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -1229,7 +1270,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1243,7 +1284,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -1257,7 +1298,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1271,7 +1312,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1285,7 +1326,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -1299,7 +1340,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1313,7 +1354,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -1327,7 +1368,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1341,7 +1382,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1355,7 +1396,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1369,7 +1410,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1383,7 +1424,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1397,7 +1438,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1411,7 +1452,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1425,7 +1466,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1439,7 +1480,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1453,7 +1494,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1467,7 +1508,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1481,7 +1522,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1495,7 +1536,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1509,7 +1550,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1518,12 +1559,12 @@
       "region": "Bay Area",
       "status": "ok",
       "automation_status": null,
-      "found": 100,
+      "found": 101,
       "previous_found": 100,
-      "event_count_delta": 0,
+      "event_count_delta": 1,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1532,12 +1573,12 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 6,
+      "found": 7,
       "previous_found": 6,
-      "event_count_delta": 0,
+      "event_count_delta": 1,
       "http_status": 200,
       "parser": "community_event_details",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1551,7 +1592,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter."
     },
     {
@@ -1565,7 +1606,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "retail_event_cards",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": null
     },
     {
@@ -1579,7 +1620,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1593,7 +1634,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1607,7 +1648,7 @@
       "event_count_delta": 0,
       "http_status": 405,
       "parser": null,
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     },
     {
@@ -1621,7 +1662,7 @@
       "event_count_delta": 0,
       "http_status": 405,
       "parser": null,
-      "last_checked": "2026-12-28T01:26:50.157162+00:00",
+      "last_checked": "2026-12-28T06:36:58.497970+00:00",
       "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     }
   ],
