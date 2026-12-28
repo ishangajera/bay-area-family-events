@@ -898,8 +898,8 @@ def collect(source):
                 return fallback, status
         return events, status
     except requests.RequestException as exc:
-        status["status"] = "blocked" if status["http_status"] in (403, 406, 429) else "http_error"
-        status["error"] = str(exc)[:300]
+        status["status"] = "blocked" if status["http_status"] in (403, 405, 406, 429) else "http_error"
+        status["error"] = ("Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication." if source.get("adapter") == "eventbrite_search" and status["http_status"] == 405 else str(exc)[:300])
     except Exception as exc:
         status["status"] = "parse_error"; status["error"] = str(exc)[:300]
     if not events:
