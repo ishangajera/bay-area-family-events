@@ -842,6 +842,15 @@ def collect(source):
             if not events and source.get("adapter") not in ("gca_events", "bata_events", "seva_events"):
                 details = collect_detail_pages(source, soup)
                 if details: events, parser_used = details, "detail_pages"
+        if source.get("adapter") == "eventbrite_search":
+            family_terms = re.compile(r"\b(kids?|children|child|family|families|youth|toddler|preschool|storytime|craft|art|science|stem|robot|museum|zoo|aquarium|animal|maker|workshop|play|festival|music|dance|theatre|theater)\b", re.I)
+            adult_terms = re.compile(r"\b(speed dating|singles|nightclub|bar crawl|adult only|18\+|21\+)\b", re.I)
+            events = [event for event in events if family_terms.search(event.get("title", "") + " " + event.get("description", ""))
+                      and not adult_terms.search(event.get("title", "") + " " + event.get("description", ""))]
+            for event in events:
+                event["category"] = event.get("category") if event.get("category") != "Other" else "Family"
+                event["community"] = "Event platform"
+
         # Always merge configured, source-verified entries with live results. A live
         # parser returning one event must not suppress other verified events from the
         # same publisher's calendar.
