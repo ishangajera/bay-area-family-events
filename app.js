@@ -37,7 +37,7 @@ function renderDiscovery(){
    'Source publisher: '
   ].join('\n');
   const title='Event review: '+x.title;
-  const url='https://github.com/ishangajera/bay-area-family-events/issues/new?labels=event-review&title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
+  const url='https://github.com/ishangajera/bay-area-family-events/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
   return '<article class="review-card"><div class="review-card-head"><div><b>'+esc(x.title)+'</b><small>'+esc(x.publisher||'Discovery source')+' · '+esc(x.channel||'discovery')+'</small></div><span class="health-tag needs_review">Needs review</span></div><p>'+esc(x.summary||'No summary provided.')+'</p><div class="review-actions"><a class="review-link" href="'+esc(x.url)+'" target="_blank" rel="noopener">Open discovery lead ↗</a><a class="review-link primary" href="'+esc(url)+'" target="_blank" rel="noopener">Verify / approve / reject ↗</a></div><small class="review-hint">Approval requires the organizer’s primary event page, explicit date and venue or city. For rejection, change Decision to reject and submit without event details.</small></article>';
  }).join('');
  const reviewedSummary=reviewed.length?'<details class="reviewed-list"><summary>Previously reviewed ('+reviewed.length+')</summary><ul>'+reviewed.slice().reverse().map(x=>'<li><b>'+esc(x.title)+'</b> · '+esc(x.status)+' '+(x.review_note?'— '+esc(x.review_note):'')+'</li>').join('')+'</ul></details>':'';
