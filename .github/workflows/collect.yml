@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - "data/sources.json"
+      - "data/approved_events.json"
       - "scripts/collect_events.py"
       - "scripts/discovery_audit.py"
       - ".github/workflows/collect.yml"
