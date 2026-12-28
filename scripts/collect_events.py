@@ -1112,6 +1112,24 @@ def main():
     for source, (found, status) in zip(sources, results):
         all_events.extend(found); statuses.append(status)
         print(f'{status["status"]:12} {status["found"]:3} {source["name"]} {status.get("error") or ""}')
+    # Human-approved discoveries are stored separately so routine collection
+    # cannot overwrite or erase editorial review decisions.
+    approved_path = ROOT / "data/approved_events.json"
+    try:
+        approved_data = json.loads(approved_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        approved_data = {"events": []}
+    today_local = datetime.now(ZoneInfo("America/Los_Angeles")).date()
+    for approved_event in approved_data.get("events", []):
+        try:
+            event_start = date_parser.parse(str(approved_event.get("start", "")))
+            event_end = date_parser.parse(str(approved_event.get("end"))) if approved_event.get("end") else event_start
+            if event_end.date() < today_local:
+                continue
+            approved_event["verification"] = "human_verified"
+            all_events.append(approved_event)
+        except (ValueError, TypeError, OverflowError):
+            print("Skipping malformed human-approved event:", approved_event.get("title"))
     unique = {}
     for event in all_events:
         dedupe = "|".join([re.sub(r"\s+", " ", event["title"]).strip().lower(), str(event["start"]), (event.get("source_url") or "").lower()])
