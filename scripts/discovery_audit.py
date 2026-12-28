@@ -52,7 +52,7 @@ def candidate_from_signal(signal):
     # Keep likely family-activity leads; suppress unrelated sponsored profiles,
     # school spotlights, medical/service posts and camp roundups.
     relevant = re.search(r"\b(event|events|weekend|things to do|family|families|kids?|children|activity|activities|play|craft|storytime|museum|science|festival|workshop|ticket|snow play|tubing|hike|nature|outing|concert|show)\b", haystack)
-    noise = re.search(r"\b(ear piercing|school spotlight|spotlight on|sleepaway camp|preschool-5th)\b", haystack)
+    noise = re.search(r"\b(ear piercing|ears? pierced|piercing|school spotlight|spotlight on|sleepaway camp|preschool-5th)\b", haystack)
     if not url or not title or not relevant or noise or urlparse(url).scheme not in ("http", "https"):
         return None
     source_name = str(signal.get("source_name") or signal.get("publisher") or "Unknown publisher")
