@@ -15,6 +15,16 @@ The collector runs every six hours (UTC) and can also be run manually from **Act
 
 Source coverage includes libraries, museums, parks, city calendars, Indian cultural associations, Hindu/Jain temples and Sikh gurdwaras. Each run writes a per-source audit (`ok`, `seeded`, `zero_events`, `dynamic_content`, `blocked`, `http_error`, or `parse_error`), event counts, HTTP status, parser, timing and error details into `data/events.json`. The `health.coverage_percent` and `source_coverage_gaps` fields explicitly show how many enabled sources returned at least one dated event and list every source that returned none. `dynamic_content` means a page is JavaScript-rendered or needs a public RSS/iCalendar feed; it is not treated as a genuinely empty calendar. The app displays a collection-health panel so empty, blocked and adapter-limited sources are visible. A successful workflow means collection completed, not that every source was covered. `seeded` means an explicitly verified event or recurring schedule is temporarily supplied from the publisher's official public page because the automated parser cannot currently collect it. These entries expire after their event dates and are not a substitute for a live feed. Never treat a zero-event source as covered or invent a placeholder event.
 
+## Independent editorial curation
+
+The app uses an independent, source-first editorial approach inspired by what makes local family calendars useful: dated activities, clear venue/time details, family relevance, and a short weekly shortlist. We do not copy another publisher's calendar or reuse its editorial content as event records.
+
+- The editorial policy is maintained in `data/editorial_policy.json`.
+- We include the full Bay Area, not just the East Bay, and do not silently exclude paid, ticketed, registered, recurring, cultural or faith-community events. Those details should be shown honestly when publishers provide them.
+- Primary event records come from official organizer, library, museum, park, city and community calendars. Editorial articles and social posts are discovery leads only; publication dates are never treated as event dates.
+- The collector generates up to 10 weekly family picks from verified event records. Picks use a transparent score that prioritizes ages 5–6, family relevance, free/low-cost activities, hands-on learning, drop-in options, weekend timing, and clear venue details. Missing information is not guessed.
+- The picks are a convenience layer, not a substitute for the full event list or source-coverage audit. A source is not considered covered just because it contributed an editorial article or a manually seeded event.
+
 ## Add a source
 
 Add a source object to `data/sources.json` with a public URL, region, and enabled flag, then commit it. Respect each site's terms, robots.txt, rate limits and attribution requirements. Do not bypass logins, paywalls, bot protections, or access controls. Prefer official APIs, RSS/Atom, iCalendar feeds, or documented embeds where available.
