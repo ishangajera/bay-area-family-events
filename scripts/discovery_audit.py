@@ -173,9 +173,9 @@ def main():
         },
         "discovery_channels": {
             "official_calendars": {"status": "active", "description": "Configured organizer, library, museum, park, city and community calendars; source-by-source results are below."},
-            "event_platforms": {"status": ("active" if channel_counts["event_platforms"] else ("configured_no_events" if platform_sources else "not_configured")), "description": "Public Eventbrite search pages are trialed for East and South Bay. Listings are accepted only when explicit event metadata is exposed and child/family relevance checks pass; organizer detail pages remain authoritative." if platform_sources else "No public event-platform adapter is configured yet."},
-            "community_discovery": {"status": "signals_when_available", "description": "Public community announcements are retained as review leads only when a configured source exposes them."},
-            "editorial_discovery": {"status": "signals_when_available", "description": "Public editorial RSS/articles are leads only; publication dates are never used as event dates."},
+            "event_platforms": {"status": ("active" if channel_counts["event_platforms"] else ("blocked" if platform_sources and all(x.get("status") in ("blocked", "http_error") for x in platform_sources) else ("configured_no_events" if platform_sources else "not_configured"))), "description": "Public Eventbrite search pages are trialed for East and South Bay. Listings are accepted only when explicit event metadata is exposed and child/family relevance checks pass; organizer detail pages remain authoritative." if platform_sources else "No public event-platform adapter is configured yet."},
+            "community_discovery": {"status": ("active" if channel_counts["community_discovery"] else "not_configured"), "description": "Public community announcements are retained as review leads only when a configured source exposes them."},
+            "editorial_discovery": {"status": ("active" if channel_counts["editorial_discovery"] else "not_configured"), "description": "Public editorial RSS/articles are leads only; publication dates are never used as event dates."},
         },
         "channel_counts": channel_counts,
         "new_events": [{"key": event_key(item), "title": item.get("title"), "start": item.get("start"),
