@@ -111,11 +111,22 @@ def main():
     for status in statuses:
         signals.extend(status.get("discovery_signals", []))
     newly_seen_candidates = []
+    accepted_candidates_this_run = []
     for signal in signals:
         candidate = candidate_from_signal(signal)
+        raw_url = str(signal.get("url") or signal.get("source_url") or "").strip()
+        raw_title = str(signal.get("title") or "").strip()
+        raw_id = hashlib.sha256((raw_url + "|" + raw_title).encode()).hexdigest()[:20] if raw_url and raw_title else None
         if not candidate:
+            # If a currently re-published item no longer matches the family-event
+            # discovery criteria, remove it from the pending queue without deleting
+            # its audit trail.
+            if raw_id in queue_by_id and queue_by_id[raw_id].get("status") == "needs_review":
+                queue_by_id[raw_id]["status"] = "filtered_out"
+                queue_by_id[raw_id]["review_note"] = "Automatically filtered: this post does not look like a dated family-event lead."
             continue
         candidate_id = candidate["candidate_id"]
+        accepted_candidates_this_run.append(candidate)
         if candidate_id in queue_by_id:
             # Preserve human review decisions; refresh only the descriptive fields.
             existing = queue_by_id[candidate_id]
@@ -136,8 +147,8 @@ def main():
     channel_counts = {
         "official_calendars": sum(1 for x in statuses if x.get("found", 0) and x.get("status") in ("ok", "seeded")),
         "event_platforms": 0,
-        "community_discovery": sum(1 for x in signals if x.get("channel") == "community_discovery"),
-        "editorial_discovery": sum(1 for x in signals if x.get("channel") != "community_discovery"),
+        "community_discovery": sum(1 for x in accepted_candidates_this_run if x.get("channel") == "community_discovery"),
+        "editorial_discovery": sum(1 for x in accepted_candidates_this_run if x.get("channel") != "community_discovery"),
     }
     gaps = current.get("source_coverage_gaps", [])
     audit = {
