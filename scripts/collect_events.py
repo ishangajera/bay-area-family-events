@@ -802,8 +802,8 @@ def collect(source):
             events = parse_jsonld(soup, source, response.url)
             parser_used = "jsonld"
             if source.get("adapter") == "eventbrite_search":
-                family_terms = re.compile(r"\\b(kids?|children|child|family|families|youth|toddler|preschool|storytime|craft|art|science|stem|robot|museum|zoo|aquarium|animal|maker|workshop|play|festival|music|dance|theatre|theater)\\b", re.I)
-                adult_terms = re.compile(r"\\b(speed dating|singles|nightclub|bar crawl|adult only|18\\+|21\\+)\\b", re.I)
+                family_terms = re.compile(r"\b(kids?|children|child|family|families|youth|toddler|preschool|storytime|craft|art|science|stem|robot|museum|zoo|aquarium|animal|maker|workshop|play|festival|music|dance|theatre|theater)\b", re.I)
+                adult_terms = re.compile(r"\b(speed dating|singles|nightclub|bar crawl|adult only|18\+|21\+)\b", re.I)
                 events = [event for event in events if family_terms.search(event.get("title", "") + " " + event.get("description", ""))
                           and not adult_terms.search(event.get("title", "") + " " + event.get("description", ""))]
                 parser_used = "eventbrite_jsonld"
