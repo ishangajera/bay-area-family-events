@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   review:
-    if: contains(github.event.issue.labels.*.name, 'event-review')
+    if: startsWith(github.event.issue.title, 'Event review:')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
