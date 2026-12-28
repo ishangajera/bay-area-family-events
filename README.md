@@ -35,7 +35,7 @@ Each collection run now produces a second, independent discovery audit:
 - Editorial/community posts are never converted directly into events. A reviewer must verify an explicit event date, year, primary organizer page, venue and current status before an event can be added.
 - The audit runs after each six-hour collection, so it is more frequent than a once-daily audit. It does not claim to detect every change on the internet; it compares what the configured collectors can currently see.
 
-Channel implementation status is intentionally explicit: official calendars are active; public community/editorial signals are captured when available; event-platform discovery remains unconfigured until a compliant public API/feed adapter is available. No login, gated endpoint, bot-protection bypass or invented platform coverage is used.
+Channel implementation status is intentionally explicit: official calendars are active; public community/editorial signals are captured when available; public Eventbrite search pages are being trialed for East and South Bay using exposed event metadata only. The official Eventbrite API requires authentication, so the collector does not pretend to have API access or use private endpoints. Platform listings are filtered for child/family relevance and still require the organizer's event page as the source of truth. No login, gated endpoint, bot-protection bypass or invented platform coverage is used.
 
 ## Add a source
 
