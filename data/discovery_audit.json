@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T01:02:14.065415+00:00",
-  "collection_generated_at": "2026-12-28T01:02:13.894576+00:00",
+  "generated_at": "2026-12-28T01:03:25.281486+00:00",
+  "collection_generated_at": "2026-12-28T01:03:25.103124+00:00",
   "summary": {
-    "events_total": 584,
-    "new_events_since_previous_collection": 4,
+    "events_total": 702,
+    "new_events_since_previous_collection": 122,
     "sources_total": 95,
-    "sources_with_events": 68,
-    "sources_without_events": 27,
-    "sources_with_errors": 15,
+    "sources_with_events": 72,
+    "sources_without_events": 23,
+    "sources_with_errors": 14,
     "new_discovery_candidates": 0,
     "candidates_needing_review": 0
   },
@@ -30,43 +30,987 @@
     }
   },
   "channel_counts": {
-    "official_calendars": 68,
+    "official_calendars": 72,
     "event_platforms": 0,
     "community_discovery": 0,
-    "editorial_discovery": 0
+    "editorial_discovery": 7
   },
   "new_events": [
     {
-      "key": "df4c05f5264418c0c2a2",
-      "title": "New Year’s Eve – Samashti Vishnu Sahasranāma Archana",
-      "start": "2026-12-31T15:30:00-08:00",
-      "source_name": "Chinmaya Mission San Jose",
-      "source_url": "https://www.cmsj.org/events/",
+      "key": "904846920d113795c9b0",
+      "title": "Krishna Sashti",
+      "start": "2026-12-28T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2560/-/krishna-sashti.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "9728c705ce0becb43dc0",
+      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "start": "2026-12-29T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2561/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "e501d4cc0144639db3d5",
+      "title": "Krishna Ashtami",
+      "start": "2026-12-30T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2562/-/krishna-ashtami.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "3c420a3aa6a5107f09af",
+      "title": "Sree Akhand Paatth Saaheb",
+      "start": "2026-12-30T05:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDU4Mg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "1a9cd271ccff1522ac55",
+      "title": "Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "start": "2026-12-31T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2563/-/shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "599cf13dea9e59db53aa",
+      "title": "Akhand Keertan Smaagam",
+      "start": "2026-12-31T04:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha – Bay Area Programs",
+      "source_url": "https://www.akj.org/programdetail.php?q=NDcwNA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "1dc21bfb043f4ac9c0b6",
+      "title": "Akhand Keertan Smaagam",
+      "start": "2026-12-31T04:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcwNA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "7d34c134d014b2b3e348",
+      "title": "Special Event",
+      "start": "2026-12-31T09:30:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/noon-years-eve/",
       "region": "South Bay"
     },
     {
-      "key": "b429e8c2abdebc56abcf",
+      "key": "d727d42ce7e78fb32c76",
+      "title": "🪔 New Year’s Eve – Samashti Vishnu Sahasranāma Archana",
+      "start": "2026-12-31T15:30:00-08:00",
+      "source_name": "Chinmaya Mission San Jose",
+      "source_url": "https://www.cmsj.org/events/new-years-eve-samashti-vishnu-sahasranama-archana-2026/",
+      "region": "South Bay"
+    },
+    {
+      "key": "4df384870543101b8cbc",
+      "title": "Chinmaya Sandeepany Ashram",
+      "start": "2026-12-31T15:30:00-08:00",
+      "source_name": "Chinmaya Mission San Jose",
+      "source_url": "https://www.cmsj.org/locations/chinmaya-sandeepany-ashram/",
+      "region": "South Bay"
+    },
+    {
+      "key": "a5b2c0a221cf41a393f1",
+      "title": "Akhand Keertan",
+      "start": "2026-12-31T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcwMg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "5f874e68141687bad07f",
+      "title": "New Year's Day Celebrations",
+      "start": "2027-01-01T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2564/-/new-year-s-day-celebrations.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "a5f7423f4f2bf77b4536",
+      "title": "Health & Well Being Puja & Krishna Ashtami, Temple Pradhakshina & Medical Camp",
+      "start": "2027-01-02T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2565/-/health-well-being-puja-krishna-ashtami,-temple-pradhakshina-medical-camp.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "2d5f4333ce53a7a78993",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-01-02T02:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDY5Mw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "4e814a3f16687e9dd8e8",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-01-02T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDUyOA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "2200852a789ca94b9db7",
+      "title": "Sree Sehaj Paatth Saaheb and Akhand Keertan",
+      "start": "2027-01-02T06:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDY4OQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "e7f2adf073e6fc212adb",
+      "title": "Ganesha, Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "start": "2027-01-03T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2566/-/ganesha,-shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "16446dfdbf3e458a3fce",
+      "title": "Pradhosham",
+      "start": "2027-01-04T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2567/-/pradhosham.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "458d5fdff6c8e1bacecb",
+      "title": "Shiva Murugan, Durgai, Sundareshwarar & Meenakshi Abhishekam & Aarathi",
+      "start": "2027-01-05T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2568/-/shiva-murugan,-durgai,-sundareshwarar-meenakshi-abhishekam-aarathi.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "f79decf8cfdd655dc017",
+      "title": "Hanuman Jayanthi & Amavasai",
+      "start": "2027-01-06T00:00:00-08:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2569/-/hanuman-jayanthi-amavasai.html",
+      "region": "East Bay"
+    },
+    {
+      "key": "a497991a525c5833966a",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-01-09T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDUyNw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "b917eab2b5aecbb06b2f",
       "title": "Aradhana Puja of Sri Chandrasekharendra Saraswati (Sri Mahaperiyava) of Kanchi Kamoti Peetham",
       "start": "2027-01-09T08:30:00-08:00",
       "source_name": "Chinmaya Mission San Jose",
-      "source_url": "https://www.cmsj.org/events/",
+      "source_url": "https://www.cmsj.org/events/aradhana-puja-of-sri-chandrasekharendra-saraswati-sri-mahaperiyava-of-kanchi-kamoti-peetham/",
       "region": "South Bay"
     },
     {
-      "key": "6641bff93c23b01d7e87",
+      "key": "28b83d624b8a67a31fed",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-01-09T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDY5Mg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "8f0a3d8342f85b7fc17a",
       "title": "Monthly Shiva Puja",
       "start": "2027-01-11T19:30:00-08:00",
       "source_name": "Chinmaya Mission San Jose",
-      "source_url": "https://www.cmsj.org/events/",
+      "source_url": "https://www.cmsj.org/events/monthly-shiva-puja/",
       "region": "South Bay"
     },
     {
-      "key": "ec67514bba11af4ed5a2",
+      "key": "c281dffa7fc172138d9a",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-01-16T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDUyNg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "666308726addc1c8637b",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-01-16T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcwOQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "7a37af91f9fb582bc6f8",
+      "title": "Temple is seeking a part-time Temple Operations Associate – Apply Here",
+      "start": "2027-01-23T00:00:00",
+      "source_name": "Shiva Murugan Temple",
+      "source_url": "https://www.temple.org/images/phocagallery/CSMTJob-Opening.pdf",
+      "region": "East Bay"
+    },
+    {
+      "key": "207ca4f19a183315354d",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-01-23T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDUyNQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "bdb4bdc0d62ef261a46b",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-01-27T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcxNg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "9a5226c33a2021408bea",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-01-30T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDUyNA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "248cf327fc10770813b5",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-01-30T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyMg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "96797ce03cb876bb4805",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-02-06T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDUyMw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "8a4f9fae0aaee6d4daa5",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-02-13T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4Ng==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "4e61588017ac3a44f25b",
+      "title": "Akhand Keertan Smaagam",
+      "start": "2027-02-13T04:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha – Bay Area Programs",
+      "source_url": "https://www.akj.org/programdetail.php?q=NDQ3Nw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "72e8c9f29e8edc69240e",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-02-13T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4OQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "a69f18ab6730484cdf98",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-02-20T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4NQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "26c3bcd6e8c2b22b031b",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-02-20T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcwOA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "d3d2a23790d730f03255",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-02-20T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcxOQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "5af01875e25d229fdbae",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-02-20T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyMw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "9fa65ce25d228a22a6e0",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-02-27T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4NA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "07a0d8a61944dbc83715",
+      "title": "Akhand Keertan Smaagam",
+      "start": "2027-03-05T07:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyMA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "b205612e544ab5ee23b7",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-03-06T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4Mw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "c983916324ff931f41fc",
       "title": "Maha Shivaratri Celebrations",
       "start": "2027-03-06T06:00:00-08:00",
       "source_name": "Chinmaya Mission San Jose",
-      "source_url": "https://www.cmsj.org/events/",
+      "source_url": "https://www.cmsj.org/events/maha-shivaratri-celebrations-2027/",
       "region": "South Bay"
+    },
+    {
+      "key": "46425534a1ac07fc1241",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-03-13T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4Mg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "0018bc95255ace35df28",
+      "title": "Akhand Keertan",
+      "start": "2027-03-13T17:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4Nw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "f3960cb2334edb627c4c",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-03-20T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4MQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "c10191ec369e044b0b18",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-03-22T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyNA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "e26f0286aecdd5499d05",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-03-23T19:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcxMw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "be745555432c2884a77b",
+      "title": "Nowruz around the World",
+      "start": "2027-03-27T00:00:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/nowruz/",
+      "region": "South Bay"
+    },
+    {
+      "key": "3ad43e9cfd5e77a925f2",
+      "title": "All Celebrations",
+      "start": "2027-03-27T00:00:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/celebrate/",
+      "region": "South Bay"
+    },
+    {
+      "key": "b3fdfb85ab4ab837378c",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-03-27T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4MA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "305d95b8cd707960822c",
+      "title": "Akhand Keertan",
+      "start": "2027-03-27T17:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5MA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "98841d85e1c9b2fcad0a",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-04-01T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyNQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "e3a898b683aa47485be5",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-04-03T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3OQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "99cfd7763141c4a47594",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-04-10T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3OA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "7eb360fa9b041839f9b9",
+      "title": "Baba Shri Ram Navami Celebration April 10 th Sunday, 2022",
+      "start": "2027-04-10T19:30:00-07:00",
+      "source_name": "Bay Area Hindu Temple – Sunnyvale",
+      "source_url": "https://bayareahindutemple.org/upcoming-events.html",
+      "region": "South Bay"
+    },
+    {
+      "key": "8381e35baa442c25a68d",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-04-17T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3Nw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "c98bc0588debd72203db",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-04-17T19:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcxMA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "7f54f2200364fbaf9fa9",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-04-24T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3Ng==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "73e4168c9e94472ae4fd",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-04-29T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyNg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "528b119b8b317da472c1",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-05-01T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3NQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "198f7fe57abe2f0eac84",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-05-08T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3NA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "0e5dc8f93d2c625ef06b",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-05-15T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3Mw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "0f37c413cb9e6cb191a1",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-05-22T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3Mg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "34004f2769c67e44def4",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-05-22T19:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcxMQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "ca028867e19ece96f8b5",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-05-29T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3MQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "77458635e36edb4eeeef",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-06-02T04:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDYzMQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "5fdd533e37dba1c1742d",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-06-05T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc3MA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "aa7aa681cfd737d64ba7",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-06-05T19:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5MQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "4747d34f3971304e4775",
+      "title": "Akhand Keertan Smaagam",
+      "start": "2027-06-11T06:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcwNQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "38bbc7514b0b6b1d5889",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-06-12T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2OQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "3f9b04117d34cf9f6eb0",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-06-19T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2OA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "4ce8415bf1eb9edd0b73",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-06-23T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyNw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "1c0ed2a447701eaf20dc",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-06-25T05:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5Mg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "26b0115f9666da71b341",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-06-26T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2Nw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "461d7aa374f93fc376bb",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-07-03T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2Ng==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "0d8c4c31ca2f6d86362f",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-07-10T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2NQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "6ec8a9b75e1bb501393d",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-07-17T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2NA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "0be181fe4ee03fc188d9",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-07-24T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2Mw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "62e6d742e52db5f7f16a",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-07-26T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyOA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "62465f8a8d891d5ecf34",
+      "title": "Akhand Keertan Smaagam",
+      "start": "2027-07-30T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDY1NQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "0c5456b3d7bc74447292",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-07-31T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2Mg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "7b3022b7ac1646f0bba2",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-08-07T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2MQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "046fbe0dcf3433463ba0",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-08-14T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc2MA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "4053505f2edb45906fa2",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-08-21T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1OQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "9df0b8e78579bb3ca95a",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-08-28T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1OA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "6fa5e798f2199f56354b",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-09-04T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1Nw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "f911433e7acd94a1ea0f",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-09-04T19:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5Mw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "f3303e1da3f955d81da8",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-09-11T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1Ng==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "caa082603b5a84f74fe6",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-09-18T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1NQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "1465134c0a1cc9bb725a",
+      "title": "Sree Akhand Paatth Saaheb",
+      "start": "2027-09-24T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcyOQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "899652223bb1b0a4cdb7",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-09-25T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1NA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "74f9d6a7f7e087cd8e9b",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-10-02T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1Mw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "479d6987355bcf00f83f",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-10-09T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1Mg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "b8ba34a2f7df441cdc28",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-10-09T20:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5NA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "1b734737f91140d63c32",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-10-16T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1MQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "3e930c7634b6833df75d",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-10-23T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc1MA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "b784fc363e683931c1aa",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-10-25T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczMA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "c5ff435470987dc16b1d",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-10-30T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0OQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "5a9a7ac770e32d2b9378",
+      "title": "Akhand Keertan Smaagam",
+      "start": "2027-10-30T18:30:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc4OA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "4a3b5834f6b758c97f6e",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-11-03T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5Nw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "9d7fdef9cc78ca969615",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-11-06T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0OA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "95336315b41ae0e66bad",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-11-06T19:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDcxMg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "51f2fff9230efab15866",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-11-13T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0Nw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "3985821bbcf4b5b36c55",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-11-20T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0Ng==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "7fdaebe0c1ea9e7660bb",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-11-20T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczMQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "1fb42a0d7c8619650ce9",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-11-27T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0NQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "2ca5b0f0cad8e732ad31",
+      "title": "Akhand Keertan Smaagam",
+      "start": "2027-12-03T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczMw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "93eca366634026672e85",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-12-04T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0NA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "7b93f0ce042f8f993454",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-12-04T19:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczMg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "464d61d4307e9229c6f1",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-12-11T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0Mw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "d637e7cb2ba9d811751b",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-12-18T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0Mg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "10cb4835b94c84614d59",
+      "title": "Annual Akhand Keertan Smaagam",
+      "start": "2027-12-19T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5NQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "06dd50035f451f956dac",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2027-12-25T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0MQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "11dd2ba36c6751ac80d3",
+      "title": "Raensabaayee Keertan",
+      "start": "2027-12-31T20:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc5Ng==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "d36ee0e4b09aeb00369a",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2028-01-01T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDc0MA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "6595058ea55b93310573",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2028-01-08T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczOQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "c06c3695195412109ee2",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2028-01-15T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczOA==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "0e4f5315f47ee0865d34",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2028-01-22T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczNw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "d63863e554f19c77dcdd",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2028-01-29T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczNg==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "e13c001b66a4fefc6b1e",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2028-02-05T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczNQ==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "36623f279f371c4902b0",
+      "title": "Simran and Aasaa Dee Vaar Keertan",
+      "start": "2028-02-12T03:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDczNA==",
+      "region": "Bay Area"
     }
   ],
   "source_coverage_gaps": [
@@ -82,15 +1026,6 @@
     {
       "name": "Sri Krishna Balaram Mandir / IHF – Milpitas",
       "url": "https://www.ihfusa.org/",
-      "status": "zero_events",
-      "found": 0,
-      "http_status": 200,
-      "parser": "none",
-      "error": null
-    },
-    {
-      "name": "Bay Area Hindu Temple – Sunnyvale",
-      "url": "https://bayareahindutemple.org/upcoming-events.html",
       "status": "zero_events",
       "found": 0,
       "http_status": 200,
@@ -127,15 +1062,6 @@
     {
       "name": "Sikh Gurdwara Sahib – San Jose",
       "url": "https://sanjosegurdwara.org/",
-      "status": "http_error",
-      "found": 0,
-      "http_status": null,
-      "parser": null,
-      "error": "HTTPSConnectionPool(host='sanjosegurdwara.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sanjosegurdwara.org', port=443) at 0x7f86144b7b90>, 'Connection to sanjosegurdwara.org timed out. (connect timeout=30)'))"
-    },
-    {
-      "name": "Silicon Valley Gurdwara Sahib – Calendar",
-      "url": "https://www.siliconvalleygurdwara.org/svg-calendar.html",
       "status": "zero_events",
       "found": 0,
       "http_status": 200,
@@ -143,11 +1069,11 @@
       "error": null
     },
     {
-      "name": "Akhand Kirtani Jatha – Bay Area Programs",
-      "url": "https://www.akj.org/programs.php?prg_srch=View+Programs&srch_loc=39&srch_mn=",
+      "name": "Silicon Valley Gurdwara Sahib – Calendar",
+      "url": "https://www.siliconvalleygurdwara.org/svg-calendar.html",
       "status": "zero_events",
       "found": 0,
-      "http_status": 202,
+      "http_status": 200,
       "parser": "none",
       "error": null
     },
@@ -278,29 +1204,11 @@
       "error": null
     },
     {
-      "name": "Shiva Murugan Temple",
-      "url": "https://www.temple.org/",
-      "status": "zero_events",
-      "found": 0,
-      "http_status": 200,
-      "parser": "none",
-      "error": null
-    },
-    {
       "name": "The Sikh Center / Gurdwara Sahib",
       "url": "https://thesikhcenter.com/",
       "status": "zero_events",
       "found": 0,
       "http_status": 200,
-      "parser": "none",
-      "error": null
-    },
-    {
-      "name": "Akhand Kirtani Jatha Bay Area Programs",
-      "url": "https://akj.org/programs-list-view.php",
-      "status": "zero_events",
-      "found": 0,
-      "http_status": 202,
       "parser": "none",
       "error": null
     },
@@ -326,7 +1234,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -340,7 +1248,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -354,7 +1262,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -368,7 +1276,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -382,7 +1290,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -396,22 +1304,22 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
       "name": "Children's Discovery Museum of San Jose Calendar",
       "url": "https://www.cdm.org/calendar/",
       "region": "South Bay",
-      "status": "seeded",
-      "automation_status": "zero_events",
-      "found": 34,
-      "previous_found": 37,
-      "event_count_delta": -3,
+      "status": "ok",
+      "automation_status": null,
+      "found": 37,
+      "previous_found": 34,
+      "event_count_delta": 3,
       "http_status": 200,
-      "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
-      "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
+      "parser": "html_cards",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
+      "error": null
     },
     {
       "name": "Palo Alto City Library Events",
@@ -424,7 +1332,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -438,7 +1346,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "libcal_html",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -452,7 +1360,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -466,7 +1374,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -480,7 +1388,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -494,7 +1402,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -508,7 +1416,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -522,7 +1430,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -530,13 +1438,13 @@
       "url": "https://www.exploratorium.edu/visit/calendar",
       "region": "San Francisco",
       "status": "seeded",
-      "automation_status": "zero_events",
+      "automation_status": "http_error",
       "found": 10,
       "previous_found": 10,
       "event_count_delta": 0,
-      "http_status": 200,
+      "http_status": 405,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -550,7 +1458,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -564,7 +1472,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -578,7 +1486,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -592,7 +1500,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -606,7 +1514,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -620,7 +1528,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -634,7 +1542,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "civicplus_rss",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -648,7 +1556,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "community_event_details",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -662,7 +1570,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -676,7 +1584,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -690,7 +1598,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -704,7 +1612,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -718,21 +1626,21 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
       "name": "Bay Area Hindu Temple – Sunnyvale",
       "url": "https://bayareahindutemple.org/upcoming-events.html",
       "region": "South Bay",
-      "status": "zero_events",
+      "status": "ok",
       "automation_status": null,
-      "found": 0,
-      "previous_found": 1,
-      "event_count_delta": -1,
+      "found": 1,
+      "previous_found": 0,
+      "event_count_delta": 1,
       "http_status": 200,
-      "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "parser": "heading_date_cards",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -746,7 +1654,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -760,7 +1668,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -774,7 +1682,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -788,7 +1696,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -802,7 +1710,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -816,7 +1724,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -830,22 +1738,22 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
       "name": "Sikh Gurdwara Sahib – San Jose",
       "url": "https://sanjosegurdwara.org/",
       "region": "South Bay",
-      "status": "http_error",
+      "status": "zero_events",
       "automation_status": null,
       "found": 0,
       "previous_found": 0,
       "event_count_delta": 0,
-      "http_status": null,
-      "parser": null,
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
-      "error": "HTTPSConnectionPool(host='sanjosegurdwara.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sanjosegurdwara.org', port=443) at 0x7f86144b7b90>, 'Connection to sanjosegurdwara.org timed out. (connect timeout=30)'))"
+      "http_status": 200,
+      "parser": "none",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
+      "error": null
     },
     {
       "name": "Silicon Valley Gurdwara Sahib – Calendar",
@@ -858,21 +1766,21 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
       "name": "Akhand Kirtani Jatha – Bay Area Programs",
       "url": "https://www.akj.org/programs.php?prg_srch=View+Programs&srch_loc=39&srch_mn=",
       "region": "Bay Area",
-      "status": "zero_events",
+      "status": "ok",
       "automation_status": null,
-      "found": 0,
-      "previous_found": 2,
-      "event_count_delta": -2,
-      "http_status": 202,
-      "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "found": 2,
+      "previous_found": 0,
+      "event_count_delta": 2,
+      "http_status": 200,
+      "parser": "html_cards",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -886,7 +1794,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -900,7 +1808,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -914,7 +1822,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -928,7 +1836,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -942,7 +1850,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -956,7 +1864,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -970,7 +1878,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -984,7 +1892,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -998,7 +1906,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1012,7 +1920,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1026,7 +1934,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1040,7 +1948,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1054,7 +1962,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1068,7 +1976,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1082,7 +1990,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1096,7 +2004,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1110,7 +2018,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1124,7 +2032,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -1138,7 +2046,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1152,7 +2060,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1166,7 +2074,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1180,7 +2088,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -1194,7 +2102,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1208,7 +2116,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1222,7 +2130,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1236,7 +2144,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1250,7 +2158,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1264,7 +2172,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -1278,7 +2186,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1292,7 +2200,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -1306,7 +2214,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1320,7 +2228,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1334,7 +2242,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -1348,7 +2256,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1362,7 +2270,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -1376,7 +2284,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1390,7 +2298,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1404,7 +2312,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1418,7 +2326,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1432,7 +2340,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1446,7 +2354,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1454,13 +2362,13 @@
       "url": "https://www.svcctemple.org/SVCCTempleFremont/Index/1",
       "region": "East Bay",
       "status": "seeded",
-      "automation_status": "http_error",
+      "automation_status": "zero_events",
       "found": 5,
       "previous_found": 5,
       "event_count_delta": 0,
-      "http_status": null,
+      "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1474,7 +2382,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1488,21 +2396,21 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
       "name": "Shiva Murugan Temple",
       "url": "https://www.temple.org/",
       "region": "East Bay",
-      "status": "zero_events",
+      "status": "ok",
       "automation_status": null,
-      "found": 0,
-      "previous_found": 11,
-      "event_count_delta": -11,
+      "found": 11,
+      "previous_found": 0,
+      "event_count_delta": 11,
       "http_status": 200,
-      "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "parser": "html_cards",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1516,7 +2424,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1530,7 +2438,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1544,35 +2452,35 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
       "name": "Chinmaya Mission San Jose",
       "url": "https://www.cmsj.org/events/",
       "region": "South Bay",
-      "status": "seeded",
-      "automation_status": "zero_events",
-      "found": 7,
-      "previous_found": 8,
-      "event_count_delta": -1,
-      "http_status": 202,
-      "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
-      "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
+      "status": "ok",
+      "automation_status": null,
+      "found": 8,
+      "previous_found": 7,
+      "event_count_delta": 1,
+      "http_status": 200,
+      "parser": "html_cards",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
+      "error": null
     },
     {
       "name": "Akhand Kirtani Jatha Bay Area Programs",
       "url": "https://akj.org/programs-list-view.php",
       "region": "Bay Area",
-      "status": "zero_events",
+      "status": "ok",
       "automation_status": null,
-      "found": 0,
-      "previous_found": 100,
-      "event_count_delta": -100,
-      "http_status": 202,
-      "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "found": 100,
+      "previous_found": 0,
+      "event_count_delta": 100,
+      "http_status": 200,
+      "parser": "html_cards",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1586,7 +2494,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "community_event_details",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1600,7 +2508,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter."
     },
     {
@@ -1614,7 +2522,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "retail_event_cards",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": null
     },
     {
@@ -1628,7 +2536,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1642,7 +2550,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2026-12-28T01:02:13.894576+00:00",
+      "last_checked": "2026-12-28T01:03:25.103124+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     }
   ],
