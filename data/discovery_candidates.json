@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:09:36.301181+00:00",
+  "updated_at": "2026-12-29T19:59:11.548111+00:00",
   "candidates": [
     {
       "candidate_id": "b8cb2b24f264a7347290",
@@ -84,6 +84,18 @@
       "status": "needs_review",
       "review_note": "Discovery lead only. Verify event date, year, venue, organizer and current availability from the primary event page before adding.",
       "first_seen": "2026-12-28T22:29:24.190096+00:00"
+    },
+    {
+      "candidate_id": "3bf2442084e37410ed6e",
+      "title": "Year End Thanks to 2026 Sponsors",
+      "url": "https://www.510families.com/thanks-2026/",
+      "publisher": "510 Families",
+      "published": "Tue, 29 Dec 2026 14:36:55 +0000",
+      "summary": "<p>Let me gush my appreciation to our local businesses that keep us working together on family fun in the East Bay. We love doing it. Stay human!</p> <p>The post <a href=\"https://www.510families.com/thanks-2026/\">Year End Thanks to 2026 Sponsors</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+      "channel": "editorial_discovery",
+      "status": "needs_review",
+      "review_note": "Discovery lead only. Verify event date, year, venue, organizer and current availability from the primary event page before adding.",
+      "first_seen": "2026-12-29T19:59:11.547774+00:00"
     },
     {
       "candidate_id": "f989033a4297469b2a51",
