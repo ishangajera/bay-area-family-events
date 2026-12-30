@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:30:35.321525+00:00",
+  "updated_at": "2026-12-30T19:34:02.056669+00:00",
   "candidates": [
     {
       "candidate_id": "b8cb2b24f264a7347290",
@@ -96,6 +96,18 @@
       "status": "needs_review",
       "review_note": "Discovery lead only. Verify event date, year, venue, organizer and current availability from the primary event page before adding.",
       "first_seen": "2026-12-29T19:59:11.547774+00:00"
+    },
+    {
+      "candidate_id": "71b6c47d4d6f00a8d403",
+      "title": "Fun Things To Do in the East Bay this Weekend: Jan. 2-3",
+      "url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
+      "publisher": "510 Families",
+      "published": "Wed, 30 Dec 2026 17:00:18 +0000",
+      "summary": "<p>The weekend again? Every week, Tiffany, mom to three young ones, chooses her favorite activities and events.</p> <p>The post <a href=\"https://www.510families.com/oakland-weekend-picks-for-kids/\">Fun Things To Do in the East Bay this Weekend: Jan. 2-3</a> appeared first on <a href=\"https://www.510families.com\">510 Families</a>.</p>",
+      "channel": "editorial_discovery",
+      "status": "needs_review",
+      "review_note": "Discovery lead only. Verify event date, year, venue, organizer and current availability from the primary event page before adding.",
+      "first_seen": "2026-12-30T19:34:02.056346+00:00"
     },
     {
       "candidate_id": "f989033a4297469b2a51",
