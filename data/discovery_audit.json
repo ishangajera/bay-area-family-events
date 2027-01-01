@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T19:53:54.140226+00:00",
+  "generated_at": "2027-01-01T20:20:24.055339+00:00",
   "collection_generated_at": "2027-01-01T19:53:53.916551+00:00",
   "summary": {
     "events_total": 740,
-    "new_events_since_previous_collection": 104,
+    "new_events_since_previous_collection": 0,
     "sources_total": 97,
     "event_platform_sources_configured": 2,
     "event_platform_sources_with_events": 0,
@@ -37,840 +37,7 @@
     "community_discovery": 0,
     "editorial_discovery": 8
   },
-  "new_events": [
-    {
-      "key": "76fdb69b3285e6f78a84",
-      "title": "(408) 262-1171",
-      "start": "2027-01-01T00:00:00",
-      "source_name": "Milpitas Library – Events",
-      "source_url": "tel:(408)%20262-1171",
-      "region": "South Bay"
-    },
-    {
-      "key": "b77d76d122662a516518",
-      "title": "Milpitas Library",
-      "start": "2027-01-01T00:00:00",
-      "source_name": "Milpitas Library – Events",
-      "source_url": "https://sccld.org/locations/MI",
-      "region": "South Bay"
-    },
-    {
-      "key": "57aeac5d4f222bd4640d",
-      "title": "(510) 667-7900",
-      "start": "2027-01-01T00:00:00",
-      "source_name": "Castro Valley Library",
-      "source_url": "tel:(510)%20667-7900",
-      "region": "East Bay"
-    },
-    {
-      "key": "9f7b4bd1ee276a1c5ec1",
-      "title": "(510) 795-2629",
-      "start": "2027-01-01T00:00:00",
-      "source_name": "Centerville Library",
-      "source_url": "tel:(510)%20795-2629",
-      "region": "East Bay"
-    },
-    {
-      "key": "8bad4b3ecc8dedfa6f49",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-01T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10878&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "03de96c02057169c89b4",
-      "title": "(510) 284-0640",
-      "start": "2027-01-01T12:00:00-08:00",
-      "source_name": "San Lorenzo Library",
-      "source_url": "tel:(510)%20284-0640",
-      "region": "East Bay"
-    },
-    {
-      "key": "64119c64ffece3aaf951",
-      "title": "(415) 473-2050",
-      "start": "2027-01-01T12:00:00-08:00",
-      "source_name": "Novato Library",
-      "source_url": "tel:(415)%20473-2050",
-      "region": "North Bay"
-    },
-    {
-      "key": "ecb981e558a0d6f65202",
-      "title": "Chair Yoga",
-      "start": "2027-01-01T14:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10478&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "c5a785639c3c2477c2d7",
-      "title": "(510) 284-0675",
-      "start": "2027-01-01T17:00:00-08:00",
-      "source_name": "Newark Library",
-      "source_url": "tel:(510)%20284-0675",
-      "region": "East Bay"
-    },
-    {
-      "key": "cdbe9b7126e83b6a35f0",
-      "title": "Library Closed",
-      "start": "2027-01-02T00:00:00-08:00",
-      "source_name": "Sunnyvale Public Library Events",
-      "source_url": "https://sunnyvale.libcal.com/event/17868984",
-      "region": "South Bay"
-    },
-    {
-      "key": "e3ab6381c8f0397802b0",
-      "title": "Cantonese Storytime",
-      "start": "2027-01-02T00:00:00-08:00",
-      "source_name": "South San Francisco Public Library Events",
-      "source_url": "https://www.ssfca.gov/Departments/Library/Library-Calendar",
-      "region": "Peninsula"
-    },
-    {
-      "key": "d464681029958583e6bc",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-02T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10879&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "935bcb803afd564ab3b6",
-      "title": "Mobile Rec at SOMA Skatepark",
-      "start": "2027-01-02T10:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10854&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "1621f009b05da1bab121",
-      "title": "Bilingual Spanish & English Family Storytime",
-      "start": "2027-01-02T10:30:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6b2d74154f94b82ff054824b",
-      "region": "South Bay"
-    },
-    {
-      "key": "5631bc42933291b5ea97",
-      "title": "Saturday Science",
-      "start": "2027-01-02T10:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/saturday-science/",
-      "region": "San Francisco"
-    },
-    {
-      "key": "c7b2d2d8513a80f5e110",
-      "title": "LEGO Club",
-      "start": "2027-01-02T11:00:00-08:00",
-      "source_name": "San José Public Library Events",
-      "source_url": "https://sjpl.bibliocommons.com/events/6ae396899b955d531f7b9092",
-      "region": "South Bay"
-    },
-    {
-      "key": "573f9c0ab9f6eee3bd77",
-      "title": "Chess Club",
-      "start": "2027-01-02T11:00:00-08:00",
-      "source_name": "San José Public Library Events",
-      "source_url": "https://sjpl.bibliocommons.com/events/6b18bc6bf73c4c0284f5f88c",
-      "region": "South Bay"
-    },
-    {
-      "key": "ef30c0b6278521a89200",
-      "title": "ON BREAK: Family Storytime",
-      "start": "2027-01-02T11:00:00-08:00",
-      "source_name": "Sunnyvale Public Library Events",
-      "source_url": "https://sunnyvale.libcal.com/event/17042799",
-      "region": "South Bay"
-    },
-    {
-      "key": "9b3eecef68f656efbd5d",
-      "title": "Meet an Animal Ambassador",
-      "start": "2027-01-02T11:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-15.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "3e7a8bfdb2d229f03dca",
-      "title": "Thread & Tea Society",
-      "start": "2027-01-02T12:00:00-08:00",
-      "source_name": "San José Public Library Events",
-      "source_url": "https://sjpl.bibliocommons.com/events/6b1729d1a2cc91003a54ba08",
-      "region": "South Bay"
-    },
-    {
-      "key": "ae50313443b24c0a81b2",
-      "title": "Bollywood Dance",
-      "start": "2027-01-02T12:00:00-08:00",
-      "source_name": "San José Public Library Events",
-      "source_url": "https://sjpl.bibliocommons.com/events/6a405c29c52cdc3600ed5ad8",
-      "region": "South Bay"
-    },
-    {
-      "key": "cccf588bf3b16e3a423f",
-      "title": "Afternoon Art",
-      "start": "2027-01-02T13:00:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/afternoon-art/",
-      "region": "San Francisco"
-    },
-    {
-      "key": "f80b1002f48219631083",
-      "title": "Vision Boards for 2027 / Tableros de sueños y metas",
-      "start": "2027-01-02T14:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6b1336fdd1d542002ccb79e3",
-      "region": "South Bay"
-    },
-    {
-      "key": "78f426e5d826910a1a6a",
-      "title": "Board Game Day at Saratoga Library",
-      "start": "2027-01-02T14:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6b075f4f614b8b0045fa4781",
-      "region": "South Bay"
-    },
-    {
-      "key": "f8f970f5027da165bb01",
-      "title": "Family Movie & Snacks",
-      "start": "2027-01-02T14:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6b2da10a821b6e002c14dae2",
-      "region": "South Bay"
-    },
-    {
-      "key": "ed128d947b896a990a82",
-      "title": "Rhythms of Color: An Art Exhibit",
-      "start": "2027-01-03T00:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6b2d7fa6bc2a230033599430",
-      "region": "South Bay"
-    },
-    {
-      "key": "4b4d9ace867055b8765f",
-      "title": "Heart Wave: An Art Exhibit",
-      "start": "2027-01-03T00:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6b2d816812cb570045111b38",
-      "region": "South Bay"
-    },
-    {
-      "key": "dfff283d2ab0d3608ce3",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-03T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10880&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "52a628baa876d7198382",
-      "title": "Regular Park Hours",
-      "start": "2027-01-03T11:00:00+00:00",
-      "source_name": "Gilroy Gardens",
-      "source_url": "https://www.gilroygardens.org/mc-events/regular-park-hours-11/?mc_id=624",
-      "region": "South Bay"
-    },
-    {
-      "key": "b6502937b7873c537e00",
-      "title": "Baby Sign and Sing",
-      "start": "2027-01-03T11:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6b259d92c3c08a00336d08d7",
-      "region": "South Bay"
-    },
-    {
-      "key": "302f41d80560482f0345",
-      "title": "Picture Book Bundles",
-      "start": "2027-01-04T00:00:00-08:00",
-      "source_name": "Contra Costa County Library Events",
-      "source_url": "https://ccclib.bibliocommons.com/events/6af3b686e4f7a1002c070dc5",
-      "region": "East Bay"
-    },
-    {
-      "key": "63dba6bb9460119aa3f5",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-04T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10881&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "bdfd5c524f78bfa8a1fa",
-      "title": "Novato Conversation Club in English for Adults",
-      "start": "2027-01-04T16:00:00-08:00",
-      "source_name": "Marin County Free Library Events",
-      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b241ae1d26dea5bb51206a9",
-      "region": "North Bay"
-    },
-    {
-      "key": "5dd9d59fb401ceb25612",
-      "title": "Community Youth Art Show",
-      "start": "2027-01-05T00:00:00",
-      "source_name": "Marin County Free Library Events",
-      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff904",
-      "region": "North Bay"
-    },
-    {
-      "key": "8156a481c689537bb385",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-05T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10882&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "9a700019d88f1f9708ff",
-      "title": "Glen Park Tuesday Movie Night",
-      "start": "2027-01-05T18:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10865&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "8b1eb4d92d4dd58a9f9b",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-06T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10883&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "dd0d6f0fe70b61d3eb5e",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-07T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10884&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "794e7239a96b1ddd1be6",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-08T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10885&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "46f19f195a08fb43d808",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-09T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10886&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "a636cd8d1ad9f04d36cb",
-      "title": "Chinmaya Sandeepany Ashram",
-      "start": "2027-01-09T08:30:00-08:00",
-      "source_name": "Chinmaya Mission San Jose",
-      "source_url": "https://www.cmsj.org/locations/chinmaya-sandeepany-ashram/",
-      "region": "South Bay"
-    },
-    {
-      "key": "4401c41057957850b3f4",
-      "title": "Special Event",
-      "start": "2027-01-09T10:00:00-08:00",
-      "source_name": "Children's Discovery Museum of San Jose Calendar",
-      "source_url": "https://www.cdm.org/event/el-dia-de-los-tres-reyes-magos/",
-      "region": "South Bay"
-    },
-    {
-      "key": "a633a15dd7c58041d41c",
-      "title": "Mobile Rec at Rochambeau Playground",
-      "start": "2027-01-09T10:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10855&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "386dfc8e690e9a72a452",
-      "title": "Saturday Science",
-      "start": "2027-01-09T10:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/saturday-science/var/ri-1.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "f36fdc597993c24e6f66",
-      "title": "Zumba and Shake The Fog",
-      "start": "2027-01-09T10:30:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10465&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "e279360ec0e30c760468",
-      "title": "Meet an Animal Ambassador",
-      "start": "2027-01-09T11:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-16.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "8b364ee44b6da569329b",
-      "title": "Buchanan Street Mall Event 1 Test",
-      "start": "2027-01-09T12:30:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10873&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "7afa080e4aacd1f6321e",
-      "title": "Afternoon Art",
-      "start": "2027-01-09T13:00:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/afternoon-art/var/ri-1.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "28e2c30c70e385ac16f0",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-10T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10887&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "081e645385d67096c15b",
-      "title": "Special Event",
-      "start": "2027-01-10T10:00:00-08:00",
-      "source_name": "Children's Discovery Museum of San Jose Calendar",
-      "source_url": "https://www.cdm.org/event/ftc-team-kronos-robotics/",
-      "region": "South Bay"
-    },
-    {
-      "key": "5d291c9e63878b62d7b0",
-      "title": "2nd Sunday Serenades",
-      "start": "2027-01-10T12:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10472&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "0690bef951446e82e1fa",
-      "title": "Buchanan Street Mall Event 2 Test",
-      "start": "2027-01-10T12:30:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10874&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "b2c0349a461ff9196961",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-11T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10888&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "06ded30a0f3ab36ca233",
-      "title": "6:15 AM – 7:45 AM (Morning)",
-      "start": "2027-01-11T06:15:00-08:00",
-      "source_name": "Shirdi Sai Parivaar",
-      "source_url": "https://shirdisaiparivaar.org/",
-      "region": "South Bay"
-    },
-    {
-      "key": "0e4e062e7ed48ab34e40",
-      "title": "Offerings",
-      "start": "2027-01-11T06:15:00-08:00",
-      "source_name": "Shirdi Sai Parivaar",
-      "source_url": "https://shirdisaiparivaar.org/event/ssp-new-year-event-2026/",
-      "region": "South Bay"
-    },
-    {
-      "key": "4cbc96b7f64c6b6e040a",
-      "title": "Buchanan Street Mall Event 3 Test",
-      "start": "2027-01-11T12:30:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10875&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "3df0dee8dd597b43c36d",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-12T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10889&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "fef708fd45faae949d69",
-      "title": "Buchanan Street Mall Event 4 Test",
-      "start": "2027-01-12T12:30:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10876&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "f0fc77f02210df07b3d6",
-      "title": "Glen Park Tuesday Movie Night",
-      "start": "2027-01-12T18:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10866&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "b8cd472855ed95a0c988",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-13T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10890&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "f14125b1f0679c5d8452",
-      "title": "Buchanan Street Mall Event 5 Test",
-      "start": "2027-01-13T12:30:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10877&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "5f2ea2cd6a569dee4113",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-14T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10891&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "2db5db7ea71a2ba57e1c",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-15T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10892&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "a029f9a8d0919ffe42d7",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-16T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10893&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "41673ade56640bf38872",
-      "title": "Birding the Hill",
-      "start": "2027-01-16T08:00:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/birding-the-hill/var/ri-5.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "1c1f2565fbf8d17ff6d7",
-      "title": "Mobile Rec at St. Mary's Rec Center",
-      "start": "2027-01-16T10:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10856&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "6102e6bc88f1d1a1fb1b",
-      "title": "EcoCenter Volunteer Workparty",
-      "start": "2027-01-16T10:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=2796&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "f2e528ea940dbd7a4502",
-      "title": "Saturday Science",
-      "start": "2027-01-16T10:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/saturday-science/var/ri-2.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "97cfedd00fd4c5958cf6",
-      "title": "Meet an Animal Ambassador",
-      "start": "2027-01-16T11:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-17.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "4177a1453101000cfa7e",
-      "title": "Afternoon Art",
-      "start": "2027-01-16T13:00:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/afternoon-art/var/ri-2.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "9d6522157ea7c7ff74e5",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-17T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10894&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "83381a77f93d8bec3ac0",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-18T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10895&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "b015572b91b008b2d29f",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-19T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10896&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "5bae02b7bc603ce1659a",
-      "title": "Glen Park Tuesday Movie Night",
-      "start": "2027-01-19T18:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10867&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "6b8f9409b36b85d0d3df",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-20T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10897&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "4c8f261753f214d6122a",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-21T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10898&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "3cb223545aed75b81a10",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-22T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10899&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "2ea43fa99654085a90e6",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-23T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10900&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "446fc915b42a3c4b3eb8",
-      "title": "Saturday Science",
-      "start": "2027-01-23T10:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/saturday-science/var/ri-3.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "edb772a9f66b06b17c99",
-      "title": "Meet an Animal Ambassador",
-      "start": "2027-01-23T11:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-18.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "f3d25d2af4b4e1697ab5",
-      "title": "Afternoon Art",
-      "start": "2027-01-23T13:00:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/afternoon-art/var/ri-3.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "a032fd477e14e7658471",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-24T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10901&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "e88eb3056a84418000af",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-25T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10902&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "9725d5874e066fdc93bf",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-26T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10903&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "63dc59afc2c2c1cb8206",
-      "title": "Glen Park Tuesday Movie Night",
-      "start": "2027-01-26T18:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10868&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "568170ad023dc7933ee1",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-27T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10904&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "f1ab2fce13f08c001f7b",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-28T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10905&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "8d244b312b05485713b5",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-29T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10906&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "14b51586650e689549a8",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-30T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10907&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "304f9ca9afaf91af5d90",
-      "title": "Special Event",
-      "start": "2027-01-30T10:00:00-08:00",
-      "source_name": "Children's Discovery Museum of San Jose Calendar",
-      "source_url": "https://www.cdm.org/event/lunar-new-year/",
-      "region": "South Bay"
-    },
-    {
-      "key": "67416adb4fe5dcc7f6a3",
-      "title": "Saturday Science",
-      "start": "2027-01-30T10:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/saturday-science/var/ri-4.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "a58045a3daac9b528cd6",
-      "title": "Meet an Animal Ambassador",
-      "start": "2027-01-30T11:30:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-19.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "b4acc2628872a013ecb3",
-      "title": "Afternoon Art",
-      "start": "2027-01-30T13:00:00-08:00",
-      "source_name": "Randall Museum",
-      "source_url": "https://randallmuseum.org/events/afternoon-art/var/ri-4.l-L1",
-      "region": "San Francisco"
-    },
-    {
-      "key": "2310063fc2b89726d4ba",
-      "title": "Cycle Track Open All Day",
-      "start": "2027-01-31T05:00:00-08:00",
-      "source_name": "San Francisco Recreation & Parks",
-      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10908&month=1&year=2027&day=1&calType=0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "e02130efcc0ab1da9698",
-      "title": "Akhand Keertan Smaagam",
-      "start": "2027-02-13T04:00:00-08:00",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=NDQ3Nw==",
-      "region": "Bay Area"
-    },
-    {
-      "key": "97d3a9a996a35c60bab5",
-      "title": "First Friday Nights",
-      "start": "2027-03-05T16:30:00-08:00",
-      "source_name": "CuriOdyssey Events",
-      "source_url": "https://curiodyssey.org/event/first-friday-nights-24/2027-03-05/",
-      "region": "Peninsula"
-    },
-    {
-      "key": "46794eac7cb1ad314f43",
-      "title": "Member Morning",
-      "start": "2027-03-13T09:00:00-08:00",
-      "source_name": "CuriOdyssey Events",
-      "source_url": "https://curiodyssey.org/event/member-morning-03-2026/",
-      "region": "Peninsula"
-    },
-    {
-      "key": "c6360bd224609f36e1cf",
-      "title": "First Friday Nights",
-      "start": "2027-04-02T16:30:00-07:00",
-      "source_name": "CuriOdyssey Events",
-      "source_url": "https://curiodyssey.org/event/first-friday-nights-24/2027-04-02/",
-      "region": "Peninsula"
-    },
-    {
-      "key": "2c7556907abddff712f1",
-      "title": "Sree Akhand Paatth Saaheb",
-      "start": "2027-07-08T03:00:00-07:00",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "https://akj.org/programdetail.php?q=MTkwMw==",
-      "region": "Bay Area"
-    },
-    {
-      "key": "a09cdbfa2d7d361ec859",
-      "title": "Bh. Harpreet Singh",
-      "start": "2027-07-08T03:00:00-07:00",
-      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
-      "source_url": "mailto:toronto@akj.org",
-      "region": "Bay Area"
-    },
-    {
-      "key": "896ab465b45d1d35e769",
-      "title": "Special Exhibit",
-      "start": "2027-11-21T00:00:00",
-      "source_name": "Children's Discovery Museum of San Jose Calendar",
-      "source_url": "https://www.cdm.org/event/iceless-skating-rink/2027-01-01/",
-      "region": "South Bay"
-    },
-    {
-      "key": "06bc0c0ae401975ea56a",
-      "title": "Art Activity",
-      "start": "2027-12-08T00:00:00",
-      "source_name": "Children's Discovery Museum of San Jose Calendar",
-      "source_url": "https://www.cdm.org/event/lego-winter-wonderland/2027-01-01/",
-      "region": "South Bay"
-    },
-    {
-      "key": "3c39c5b8c20211028299",
-      "title": "Winter Fun",
-      "start": "2027-12-12T00:00:00",
-      "source_name": "Children's Discovery Museum of San Jose Calendar",
-      "source_url": "https://www.cdm.org/event/discover-the-holidays/2027-01-01/",
-      "region": "South Bay"
-    },
-    {
-      "key": "e38bed59274df4489303",
-      "title": "On-Site Accessibility",
-      "start": "2027-12-19T00:00:00",
-      "source_name": "Lawrence Hall of Science",
-      "source_url": "https://lawrencehallofscience.org/visitors/on-site-accessibility/",
-      "region": "East Bay"
-    }
-  ],
+  "new_events": [],
   "source_coverage_gaps": [
     {
       "name": "510 Families",
@@ -1129,8 +296,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 12,
-      "previous_found": 11,
-      "event_count_delta": 1,
+      "previous_found": 12,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -1157,8 +324,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 10,
-      "previous_found": 8,
-      "event_count_delta": 2,
+      "previous_found": 10,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -1171,8 +338,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 17,
-      "previous_found": 20,
-      "event_count_delta": -3,
+      "previous_found": 17,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -1199,8 +366,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 33,
-      "previous_found": 29,
-      "event_count_delta": 4,
+      "previous_found": 33,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -1339,8 +506,8 @@
       "status": "seeded",
       "automation_status": "zero_events",
       "found": 30,
-      "previous_found": 31,
-      "event_count_delta": -1,
+      "previous_found": 30,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -1801,8 +968,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 27,
-      "previous_found": 24,
-      "event_count_delta": 3,
+      "previous_found": 27,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -1829,8 +996,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 10,
-      "previous_found": 11,
-      "event_count_delta": -1,
+      "previous_found": 10,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -1843,8 +1010,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 4,
-      "previous_found": 3,
-      "event_count_delta": 1,
+      "previous_found": 4,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -1857,8 +1024,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 31,
-      "previous_found": 15,
-      "event_count_delta": 16,
+      "previous_found": 31,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -2025,8 +1192,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 47,
-      "previous_found": 1,
-      "event_count_delta": 46,
+      "previous_found": 47,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -2249,8 +1416,8 @@
       "status": "seeded",
       "automation_status": "zero_events",
       "found": 3,
-      "previous_found": 5,
-      "event_count_delta": -2,
+      "previous_found": 3,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -2347,8 +1514,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 6,
-      "previous_found": 7,
-      "event_count_delta": -1,
+      "previous_found": 6,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
@@ -2361,8 +1528,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 103,
-      "previous_found": 100,
-      "event_count_delta": 3,
+      "previous_found": 103,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2027-01-01T19:53:53.916551+00:00",
