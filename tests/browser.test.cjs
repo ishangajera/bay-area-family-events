@@ -33,3 +33,24 @@ assert f["candidate id"]=="abc" and f["decision"]=="approve"
 try: m.safe_url("not-a-url","Primary event URL")
 except ValueError: pass
 else: raise AssertionError("invalid source URL accepted")`;execFileSync('python',['-c',py]);});
+
+test('collector rejects telephone links, contact numbers and closure notices but keeps real events',async()=>{
+ const {execFileSync}=require('node:child_process');
+ const script=require('node:path').join(__dirname,'..','scripts','collect_events.py');
+ const py=String.raw`import importlib.util
+s=importlib.util.spec_from_file_location("collector",r"${script}")
+m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
+bad=[
+ {"title":"(408) 262-1171","source_url":"tel:(408)%20262-1171"},
+ {"title":"(510) 667-7900","source_url":"https://example.org/location"},
+ {"title":"Milpitas Library Closed for New Year's Day","source_url":"https://example.org/event/closure"},
+ {"title":"Regular Park Hours","source_url":"https://example.org/calendar/hours"},
+]
+good=[
+ {"title":"LEGO Winter Wonderland","source_url":"https://example.org/events/lego"},
+ {"title":"New Year's Day Celebrations","source_url":"https://example.org/events/new-year"},
+]
+assert all(m.is_non_event_record(x) for x in bad)
+assert not any(m.is_non_event_record(x) for x in good)`;
+ execFileSync('python',['-c',py]);
+});
