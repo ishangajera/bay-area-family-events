@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:37:06.563595+00:00",
+  "generated_at": "2027-01-01T22:41:35.842417+00:00",
   "collection_generated_at": "2027-01-01T20:37:06.393697+00:00",
   "summary": {
     "events_total": 3,
@@ -842,8 +842,8 @@
       "status": "ok",
       "automation_status": null,
       "found": 9,
-      "previous_found": 11,
-      "event_count_delta": -2,
+      "previous_found": 9,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
       "last_checked": "2027-01-01T20:37:06.393697+00:00",
