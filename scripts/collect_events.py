@@ -1150,7 +1150,7 @@ def main():
     # Drop false positives such as telephone links and library holiday-hours cards.
     before_filter = len(all_events)
     all_events = [event for event in all_events if not is_non_event_record(event)]
-    print(f\"Filtered {before_filter - len(all_events)} non-event/contact records.\")
+    print(f"Filtered {before_filter - len(all_events)} non-event/contact records.")
     unique = {}
     for event in all_events:
         dedupe = "|".join([re.sub(r"\s+", " ", event["title"]).strip().lower(), str(event["start"]), (event.get("source_url") or "").lower()])
