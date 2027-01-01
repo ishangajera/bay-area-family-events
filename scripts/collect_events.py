@@ -1104,15 +1104,15 @@ def is_non_event_record(event):
     title = clean(event.get("title", ""))
     url = clean(event.get("source_url", ""))
     low = title.lower()
-    digits = re.sub(r"\\D", "", title)
+    digits = re.sub(r"\D", "", title)
     if urlparse(url).scheme.lower() in ("tel", "mailto"):
         return True
     # Telephone numbers and contact labels are never event titles.
-    if len(digits) >= 7 and len(digits) >= max(7, len(re.sub(r"\\s", "", title)) * 0.55):
+    if len(digits) >= 7 and len(digits) >= max(7, len(re.sub(r"\s", "", title)) * 0.55):
         return True
-    if re.search(r"(?i)^\\s*(?:closed|closure|library closed|all libraries closed|holiday closure)\\b", title):
+    if re.search(r"(?i)^\s*(?:closed|closure|library closed|all libraries closed|holiday closure)\\b", title):
         return True
-    if re.search(r"(?i)\\b(?:today's hours|regular hours|open all day|regular park hours)\\b", low):
+    if re.search(r"(?i)\b(?:today's hours|regular hours|open all day|regular park hours)\\b", low):
         return True
     return False
 
