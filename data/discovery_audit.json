@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T06:56:50.195147+00:00",
-  "collection_generated_at": "2027-01-01T06:56:49.970753+00:00",
+  "generated_at": "2027-01-01T19:53:54.140226+00:00",
+  "collection_generated_at": "2027-01-01T19:53:53.916551+00:00",
   "summary": {
-    "events_total": 675,
-    "new_events_since_previous_collection": 111,
+    "events_total": 740,
+    "new_events_since_previous_collection": 104,
     "sources_total": 97,
     "event_platform_sources_configured": 2,
     "event_platform_sources_with_events": 0,
@@ -39,892 +39,836 @@
   },
   "new_events": [
     {
-      "key": "e028c54240eebd783e4a",
-      "title": "WinterFest: Frosty Science",
-      "start": "2026-12-30T10:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2026-12-30/",
-      "region": "East Bay"
-    },
-    {
-      "key": "642329b712681dcc927a",
-      "title": "WinterFest: Frosty Science",
-      "start": "2026-12-31T10:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2026-12-31/",
-      "region": "East Bay"
-    },
-    {
-      "key": "89fabfc0d8d07866ad14",
-      "title": "Balloon Drop",
-      "start": "2026-12-31T11:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/balloon-drop/",
-      "region": "East Bay"
-    },
-    {
-      "key": "89ebd31f37b26a5e08cb",
-      "title": "🪔 New Year’s Eve – Samashti Vishnu Sahasranāma Archana",
-      "start": "2026-12-31T15:30:00-08:00",
-      "source_name": "Chinmaya Mission San Jose",
-      "source_url": "https://www.cmsj.org/events/new-years-eve-samashti-vishnu-sahasranama-archana-2026/",
+      "key": "76fdb69b3285e6f78a84",
+      "title": "(408) 262-1171",
+      "start": "2027-01-01T00:00:00",
+      "source_name": "Milpitas Library – Events",
+      "source_url": "tel:(408)%20262-1171",
       "region": "South Bay"
     },
     {
-      "key": "d49ce1b5129c42e98c8f",
-      "title": "Morgan Hill Library Closed for New Year's Day",
-      "start": "2027-01-01T00:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6aff4ef232ce6d08d54c15d9",
-      "region": "South Bay"
-    },
-    {
-      "key": "117e29e6a27a0599f62a",
-      "title": "Cupertino Library Closed for New Year's Day",
-      "start": "2027-01-01T00:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6aff4ec6ec8cc5003a2528da",
-      "region": "South Bay"
-    },
-    {
-      "key": "583caea10dd85d1109d0",
-      "title": "Saratoga Library Closed for New Year's Day",
-      "start": "2027-01-01T00:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6aff4ee8d164f314d93cc73c",
-      "region": "South Bay"
-    },
-    {
-      "key": "1c74312cf83c3f21ba79",
-      "title": "Campbell Library Closed for New Year's Day",
-      "start": "2027-01-01T00:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6aff4edd32ce6d08d54c15d4",
-      "region": "South Bay"
-    },
-    {
-      "key": "170c1920f2910470efa8",
-      "title": "Gilroy Library Closed for New Year's Day",
-      "start": "2027-01-01T00:00:00-08:00",
-      "source_name": "Santa Clara County Library Events",
-      "source_url": "https://sccl.bibliocommons.com/events/6aff4eff6aae8314dad9650a",
-      "region": "South Bay"
-    },
-    {
-      "key": "156e8e060367a18a8f8b",
-      "title": "Library Closed",
-      "start": "2027-01-01T00:00:00-08:00",
-      "source_name": "Sunnyvale Public Library Events",
-      "source_url": "https://sunnyvale.libcal.com/event/15889228",
-      "region": "South Bay"
-    },
-    {
-      "key": "b3630570844834304ee0",
-      "title": "Library - New Year's Day",
-      "start": "2027-01-01T00:00:00-08:00",
-      "source_name": "South San Francisco Public Library Events",
-      "source_url": "https://www.ssfca.gov/Departments/Library/Library-Calendar",
-      "region": "Peninsula"
-    },
-    {
-      "key": "953ca3b7e86beb942622",
-      "title": "CANCELED: Storytime at Magical Bridge Playground",
-      "start": "2027-01-01T11:00:00-08:00",
-      "source_name": "Sunnyvale Public Library Events",
-      "source_url": "https://sunnyvale.libcal.com/event/17042406",
-      "region": "South Bay"
-    },
-    {
-      "key": "4958e7ce073930f372a1",
-      "title": "Tours",
-      "start": "2027-01-01T11:00:00-08:00",
-      "source_name": "Filoli Events",
-      "source_url": "https://filoli.org/whats-on/events/?category=3454",
-      "region": "Peninsula"
-    },
-    {
-      "key": "d6401dc21a9caa31ebd8",
-      "title": "Holidays",
-      "start": "2027-01-01T11:00:00-08:00",
-      "source_name": "Filoli Events",
-      "source_url": "https://filoli.org/whats-on/events/?category=3610",
-      "region": "Peninsula"
-    },
-    {
-      "key": "3685f1b7b9161431b3d1",
-      "title": "Filoli Unwrapped",
-      "start": "2027-01-01T11:00:00-08:00",
-      "source_name": "Filoli Events",
-      "source_url": "https://filoli.org/whats-on/events/filoli-unwrapped/",
-      "region": "Peninsula"
-    },
-    {
-      "key": "a1ae208737aa5a6da9d2",
-      "title": "Discovering Filoli Tour",
-      "start": "2027-01-01T13:00:00-08:00",
-      "source_name": "Filoli Events",
-      "source_url": "https://filoli.org/whats-on/events/discovering-filoli-tour/",
-      "region": "Peninsula"
-    },
-    {
-      "key": "14e93efd77f4c26d9d62",
-      "title": "Canceled: Storytime: For Families",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/storytime-families-4",
-      "region": "San Francisco"
-    },
-    {
-      "key": "75b54b057be00b2414a1",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/174917",
-      "region": "San Francisco"
-    },
-    {
-      "key": "8e138e76045950bfe2f4",
-      "title": "Tutorial: Tech Help",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/tutorial-tech-help",
-      "region": "San Francisco"
-    },
-    {
-      "key": "7ceb031cd69ec4cc11dd",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/162352",
-      "region": "San Francisco"
-    },
-    {
-      "key": "d2f5654ec15ee6c68fe3",
-      "title": "Canceled: Workshop: National AIDS Memorial Quilt Repair and Panel Making Workshop",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/workshop-national-aids-memorial-quilt-repair-and-panel-making-workshop",
-      "region": "San Francisco"
-    },
-    {
-      "key": "bee39bce26616448347f",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/162016",
-      "region": "San Francisco"
-    },
-    {
-      "key": "0d38f32b85bb2a5cae95",
-      "title": "Tutorial: Tech Help",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/tutorial-tech-help-0",
-      "region": "San Francisco"
-    },
-    {
-      "key": "34f671281306212f1fd0",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/170853",
-      "region": "San Francisco"
-    },
-    {
-      "key": "ee4eabfe761158d15e51",
-      "title": "Activity: Tai Chi for Wellness",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/activity-tai-chi-wellness",
-      "region": "San Francisco"
-    },
-    {
-      "key": "de5f57241f5bb8eb9652",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/169926",
-      "region": "San Francisco"
-    },
-    {
-      "key": "de02b6f51cbe321ee441",
-      "title": "Activity: LEGO Free Play",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/activity-lego-free-play",
-      "region": "San Francisco"
-    },
-    {
-      "key": "e8f87aaab8eee8f707a4",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/165857",
-      "region": "San Francisco"
-    },
-    {
-      "key": "1546bf197b87bf1f94c8",
-      "title": "FULL: Activity: Punch Needle Kit",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/full-activity-punch-needle-kit",
-      "region": "San Francisco"
-    },
-    {
-      "key": "a613a8c2524677fa5f7d",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/175172",
-      "region": "San Francisco"
-    },
-    {
-      "key": "25e373e443aa9fb19679",
-      "title": "Workshop: Backyard Chickens with Fog City Gardener",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/workshop-backyard-chickens-fog-city-gardener",
-      "region": "San Francisco"
-    },
-    {
-      "key": "7625d9a36715ed586456",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/164050",
-      "region": "San Francisco"
-    },
-    {
-      "key": "de0fbc2661437ced925b",
-      "title": "Activity: Origami Club",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/activity-origami-club",
-      "region": "San Francisco"
-    },
-    {
-      "key": "774fee5bcc53220a022a",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/161835",
-      "region": "San Francisco"
-    },
-    {
-      "key": "1142d4052316697ec616",
-      "title": "Activity: Saturday Playtime",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/activity-saturday-playtime",
-      "region": "San Francisco"
-    },
-    {
-      "key": "4bc33a347bfe60cdde01",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/170681",
-      "region": "San Francisco"
-    },
-    {
-      "key": "79e1c24fb218d95f11b8",
-      "title": "Canceled: Workshop: Recording Studio Orientation",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/workshop-recording-studio-orientation",
-      "region": "San Francisco"
-    },
-    {
-      "key": "ec4221632d2835cc776a",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/166853",
-      "region": "San Francisco"
-    },
-    {
-      "key": "e02447a82d427e2f6e9f",
-      "title": "Activity: Improv Theatre",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/events/2027/01/02/activity-improv-theatre",
-      "region": "San Francisco"
-    },
-    {
-      "key": "25f9c109c17a62127c40",
-      "title": "Quick View",
-      "start": "2027-01-02T00:00:00",
-      "source_name": "San Francisco Public Library Events",
-      "source_url": "https://sfpl.org/quickview/169927",
-      "region": "San Francisco"
-    },
-    {
-      "key": "c91fc0d38595ebd4616f",
-      "title": "Picture Book Month Activities",
-      "start": "2027-01-02T00:00:00-08:00",
-      "source_name": "Contra Costa County Library Events",
-      "source_url": "https://ccclib.bibliocommons.com/events/6b21bba023dab54f992483ad",
-      "region": "East Bay"
-    },
-    {
-      "key": "4f1547128e663268c296",
-      "title": "Picture Book Month 2027: Read With Roxy",
-      "start": "2027-01-02T00:00:00-08:00",
-      "source_name": "Contra Costa County Library Events",
-      "source_url": "https://ccclib.bibliocommons.com/events/6b2c66214fc05a4fbf48f339",
-      "region": "East Bay"
-    },
-    {
-      "key": "e3ef2731d76294bfe707",
-      "title": "Winter Reading Scavenger Hunt",
-      "start": "2027-01-02T00:00:00-08:00",
-      "source_name": "San José Public Library Events",
-      "source_url": "https://sjpl.bibliocommons.com/events/6b0f24e7f73c4c0284f3fa34",
-      "region": "South Bay"
-    },
-    {
-      "key": "0bfd16e2d4cae90b9a09",
-      "title": "Family Storytime",
-      "start": "2027-01-02T10:00:00-08:00",
-      "source_name": "Contra Costa County Library Events",
-      "source_url": "https://ccclib.bibliocommons.com/events/6af75e7d9bd80b0045193606",
-      "region": "East Bay"
-    },
-    {
-      "key": "697a64b7b91b01f141ad",
-      "title": "Martinez Library Storytime",
-      "start": "2027-01-02T10:00:00-08:00",
-      "source_name": "Contra Costa County Library Events",
-      "source_url": "https://ccclib.bibliocommons.com/events/6b25b44112cb5700450fb9e4",
-      "region": "East Bay"
-    },
-    {
-      "key": "0019b5808295c09c1cca",
-      "title": "Drop In for TinkerCad 3D Printing",
-      "start": "2027-01-02T10:00:00-08:00",
-      "source_name": "San José Public Library Events",
-      "source_url": "https://sjpl.bibliocommons.com/events/6b11b5ab9baf65084fd47e38",
-      "region": "South Bay"
-    },
-    {
-      "key": "dee24d491e0882b19525",
-      "title": "Crochet Together",
-      "start": "2027-01-02T10:00:00-08:00",
-      "source_name": "San José Public Library Events",
-      "source_url": "https://sjpl.bibliocommons.com/events/6b36ad3ac3c08a003370296e",
-      "region": "South Bay"
-    },
-    {
-      "key": "f924967aa29f4729199f",
-      "title": "WinterFest: Frosty Science",
-      "start": "2027-01-02T10:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2027-01-02/",
-      "region": "East Bay"
-    },
-    {
-      "key": "058a4bcb143cb01b103b",
-      "title": "Reading To Children",
-      "start": "2027-01-02T10:15:00-08:00",
-      "source_name": "San José Public Library Events",
-      "source_url": "https://sjpl.bibliocommons.com/events/6b174bd6a2cc91003a54c4b8",
-      "region": "South Bay"
-    },
-    {
-      "key": "9c957027e741f61e63ea",
-      "title": "BILINGUAL STORYTIME",
-      "start": "2027-01-02T11:00:00-08:00",
-      "source_name": "Contra Costa County Library Events",
-      "source_url": "https://ccclib.bibliocommons.com/events/6b2c84333c44772f5f587842",
-      "region": "East Bay"
-    },
-    {
-      "key": "45492e9b4927906bd01d",
-      "title": "AAMLO Kids Club",
-      "start": "2027-01-02T13:00:00-08:00",
-      "source_name": "Oakland Public Library – All Events",
-      "source_url": "https://oaklandlibrary.bibliocommons.com/events/689241ac343180737b1c2698",
-      "region": "East Bay"
-    },
-    {
-      "key": "b8ec42315a6d7af18282",
-      "title": "Lego Builders Club",
-      "start": "2027-01-02T14:00:00-08:00",
-      "source_name": "Contra Costa County Library Events",
-      "source_url": "https://ccclib.bibliocommons.com/events/69f29713bd9a3c316a5662dc",
-      "region": "East Bay"
-    },
-    {
-      "key": "fd03202ffd4835c4e046",
-      "title": "Centerville",
-      "start": "2027-01-02T14:00:00-08:00",
-      "source_name": "Centerville Library",
-      "source_url": "https://aclibrary.org/locations/CTV",
-      "region": "East Bay"
-    },
-    {
-      "key": "3d4c8b521e971eccb83a",
-      "title": "Oakley LEGO® Club",
-      "start": "2027-01-02T15:00:00-08:00",
-      "source_name": "Contra Costa County Library Events",
-      "source_url": "https://ccclib.bibliocommons.com/events/6acff20696ec3a003ada9bf1",
-      "region": "East Bay"
-    },
-    {
-      "key": "2788d649bad72887d622",
-      "title": "WinterFest: Frosty Science",
-      "start": "2027-01-03T10:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/winterfest-frosty-science/2027-01-03/",
-      "region": "East Bay"
-    },
-    {
-      "key": "b78261247314e87caf54",
-      "title": "Stay & Play",
-      "start": "2027-01-04T11:00:00-08:00",
-      "source_name": "San Mateo County Libraries Events",
-      "source_url": "https://smcl.bibliocommons.com/events/6b29a0f5357d162f6abd8661",
-      "region": "Peninsula"
-    },
-    {
-      "key": "02ec0cb80114cdd86846",
-      "title": "Baby Bounce Storytime",
-      "start": "2027-01-04T12:00:00-08:00",
-      "source_name": "San Mateo County Libraries Events",
-      "source_url": "https://smcl.bibliocommons.com/events/6b20527b12cb5700450eb258",
-      "region": "Peninsula"
-    },
-    {
-      "key": "6a175aa71e73ae497448",
-      "title": "Sewing Basics JR Winter Break",
-      "start": "2027-01-04T14:00:00-08:00",
-      "source_name": "San Mateo County Libraries Events",
-      "source_url": "https://smcl.bibliocommons.com/events/6b000b7cd164f314d93cee1c",
-      "region": "Peninsula"
-    },
-    {
-      "key": "cf9c4958ab74359cbe39",
-      "title": "Preschool Storytime",
-      "start": "2027-01-04T15:00:00-08:00",
-      "source_name": "San Mateo County Libraries Events",
-      "source_url": "https://smcl.bibliocommons.com/events/6b232cf8357d162f6abc5af4",
-      "region": "Peninsula"
-    },
-    {
-      "key": "3e6329df12cef40e8e75",
-      "title": "Free Meals at the Library / Comida Gratis en la Biblioteca",
-      "start": "2027-01-04T15:15:00-08:00",
-      "source_name": "San Mateo County Libraries Events",
-      "source_url": "https://smcl.bibliocommons.com/events/6a8df9a4aafa6100295f1444",
-      "region": "Peninsula"
-    },
-    {
-      "key": "64ecd8cfc142047cc132",
-      "title": "Latin Dance Fitness Class",
-      "start": "2027-01-05T10:30:00-08:00",
-      "source_name": "Alameda County Library – All Events",
-      "source_url": "https://aclibrary.bibliocommons.com/events/6b0dd8f62c76170041cff1fe",
-      "region": "East Bay"
-    },
-    {
-      "key": "18ba8865eb2dcc8b0276",
-      "title": "Baby Stay and Play",
-      "start": "2027-01-05T12:00:00-08:00",
-      "source_name": "Alameda County Library – All Events",
-      "source_url": "https://aclibrary.bibliocommons.com/events/6b199a1a574fc429af34521f",
-      "region": "East Bay"
-    },
-    {
-      "key": "e7ee321a09e92d6acea3",
-      "title": "STEM Workshop: Amazing Oceans",
-      "start": "2027-01-09T14:00:00-08:00",
-      "source_name": "Union City Library – Events",
-      "source_url": "https://aclibrary.bibliocommons.com/events/6b36e3a6357d162f6ac028a9",
-      "region": "East Bay"
-    },
-    {
-      "key": "f48247db7826cf75329a",
-      "title": "STEM Workshop: Amazing Oceans",
-      "start": "2027-01-09T15:30:00-08:00",
-      "source_name": "Union City Library – Events",
-      "source_url": "https://aclibrary.bibliocommons.com/events/6b36e3a6357d162f6ac028aa",
-      "region": "East Bay"
-    },
-    {
-      "key": "7f61d88b4a9978ffe568",
-      "title": "Ganesha, Shiva Murugan, Sundareshwarar & Meenakshi Abhishekam & Aarathi & Ayyappan Bajan",
-      "start": "2027-01-10T00:00:00-08:00",
-      "source_name": "Shiva Murugan Temple",
-      "source_url": "https://www.temple.org/information/temple/event-calendar/eventdetail/2573/-/ganesha,-shiva-murugan,-sundareshwarar-meenakshi-abhishekam-aarathi-ayyappan-bajan.html",
-      "region": "East Bay"
-    },
-    {
-      "key": "56e0fece42cc45b35898",
-      "title": "Sentinel in the Sky",
-      "start": "2027-01-10T13:00:00-08:00",
-      "source_name": "Midpeninsula Regional Open Space",
-      "source_url": "https://www.openspace.org/events/guided-activities/sentinel-sky-22",
-      "region": "Peninsula"
-    },
-    {
-      "key": "45c092e35a530b795309",
-      "title": "LEGO Tuesdays!",
-      "start": "2027-01-12T16:00:00-08:00",
-      "source_name": "Palo Alto City Library Events",
-      "source_url": "https://paloalto.bibliocommons.com/events/6b29635eb35a4e5c984a8127",
-      "region": "South Bay"
-    },
-    {
-      "key": "eac70d0b8ad3390aa9d1",
-      "title": "Astrophotography 101: Capturing the Deep Sky",
-      "start": "2027-01-14T19:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/astrophotography-101-capturing-the-deep-sky/",
-      "region": "East Bay"
-    },
-    {
-      "key": "0b2304dc865eef13b317",
-      "title": "Music for Everyone (Special Needs Friendly)",
-      "start": "2027-01-16T10:30:00-08:00",
-      "source_name": "Union City Library – Events",
-      "source_url": "https://aclibrary.bibliocommons.com/events/6b36c75689c5d52f8364a344",
-      "region": "East Bay"
-    },
-    {
-      "key": "deab22eeb0cccf4e00dd",
-      "title": "GCA Bay Area Kite Festival 2027",
-      "start": "2027-01-16T10:30:00-08:00",
-      "source_name": "Gujarati Cultural Association of Bay Area (GCA)",
-      "source_url": "https://www.gcabayarea.org/events/01m96nt5ebcw0vm3gx0jbbh6ma",
-      "region": "Bay Area"
-    },
-    {
-      "key": "96c0ddf7dbe98e41d1d3",
-      "title": "Spanish Music and Movement",
-      "start": "2027-01-16T10:30:00-08:00",
-      "source_name": "Sonoma County Library Live Calendar",
-      "source_url": "https://events.sonomalibrary.org/event/spanish-music-and-movement-113594",
-      "region": "North Bay"
-    },
-    {
-      "key": "813a1ef35c8c366700e9",
-      "title": "Sci-Fi Night 2001: A Space Odyssey",
-      "start": "2027-01-16T19:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/sci-fi-night-2001-a-space-odyssey/",
-      "region": "East Bay"
-    },
-    {
-      "key": "e6fef4b820ed9ee623d9",
-      "title": "Astrophotography 101: Capturing the Milky Way",
-      "start": "2027-01-21T19:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/astrophotography-101-capturing-the-milky-way/",
-      "region": "East Bay"
-    },
-    {
-      "key": "274bbb1e5bc7f862ef77",
-      "title": "Family Astronomy: Mysteries of the Sun",
-      "start": "2027-01-22T18:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/family-astronomy-mysteries-of-the-sun-2/",
-      "region": "East Bay"
-    },
-    {
-      "key": "a43a565e79498effc635",
-      "title": "Cosmic Camp-in: Space Rocks",
-      "start": "2027-01-23T17:15:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-space-rocks-3/",
-      "region": "East Bay"
-    },
-    {
-      "key": "1cdcd60521bc9e9edf63",
-      "title": "Paint & Sip: Cosmic Bouquet",
-      "start": "2027-02-11T18:30:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/paint-sip-cosmic-bouquet-2/",
-      "region": "East Bay"
-    },
-    {
-      "key": "34c57e6ee5b12d7395c9",
-      "title": "Astrophotography 101: Using Star Trackers for Astrophotography",
-      "start": "2027-02-11T19:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/astrophotography-101-using-star-trackers-for-astrophotography/",
-      "region": "East Bay"
-    },
-    {
-      "key": "c953d7afbc6bc04796d1",
-      "title": "Cosmic Camp-in: Space Rocks",
-      "start": "2027-02-13T17:15:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-space-rocks-4/",
-      "region": "East Bay"
-    },
-    {
-      "key": "32107b3786976cac0ad8",
-      "title": "Sci-Fi Night: The Martian",
-      "start": "2027-02-20T19:00:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/sci-fi-night-the-martian/",
-      "region": "East Bay"
-    },
-    {
-      "key": "f5ea7e584e61f910eca7",
-      "title": "Cosmic Camp-in: Mars Lander Challenge",
-      "start": "2027-02-27T17:15:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-mars-lander-challenge-3/",
-      "region": "East Bay"
-    },
-    {
-      "key": "6627690a9c2c9fec62d4",
-      "title": "Cosmic Camp-in: Space Rocks",
-      "start": "2027-03-06T17:15:00-08:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-space-rocks-5/",
-      "region": "East Bay"
-    },
-    {
-      "key": "960490f1bb02d535b240",
-      "title": "Sci-Fi Night: Back to the Future",
-      "start": "2027-03-20T19:00:00-07:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/sci-fi-night-back-to-the-future/",
-      "region": "East Bay"
-    },
-    {
-      "key": "1a30b52c1ab10ce1319e",
-      "title": "Cosmic Camp-in: Mars Lander Challenge",
-      "start": "2027-03-27T17:15:00-07:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/cosmic-camp-in-mars-lander-challenge/",
-      "region": "East Bay"
-    },
-    {
-      "key": "38b2ecd431bf4332a23b",
-      "title": "Sci-Fi Night: Forbidden Planet (1956)",
-      "start": "2027-04-10T19:00:00-07:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/sci-fi-night-forbidden-planet-1956/",
-      "region": "East Bay"
-    },
-    {
-      "key": "9b8871d8ff1081e688ff",
-      "title": "Paint & Sip: Alien Flora",
-      "start": "2027-04-15T18:30:00-07:00",
-      "source_name": "Chabot Space & Science Center",
-      "source_url": "https://chabotspace.org/calendar/paint-sip-alien-flora-2/",
-      "region": "East Bay"
-    },
-    {
-      "key": "6299afe4b93e4ce467a3",
-      "title": "Annual Community Summer Picnic",
-      "start": "2027-07-19T11:00:00-07:00",
-      "source_name": "Bay Area Prabasi",
-      "source_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bay%20Area%20Prabasi%3A%20Annual%20Community%20Summer%20Picnic&dates=20260719T180000Z/20260719T233000Z&details=Gather%20with%20family%2C%20friends%2C%20and%20neighbors%20for%20our%20beloved%20open-air%20summer%20celebration%20with%20authentic%20catered%20Bengali%20delicacies%2C%20live%20tea%20stalls%2C%20sports%2C%20children's%20contests%2C%20and%20outdoor%20music.%0A%0AVenue%3A%20Quarry%20Lakes%20Regional%20Recreation%20Area%2C%202100%20Isherwood%20Way%2C%20Fremont%2C%20CA%2094536%0AWebsite%3A%20https%3A%2F%2Fprabasi.org&location=Quarry%20Lakes%20Regional%20Recreation%20Area%2C%202100%20Isherwood%20Way%2C%20Fremont%2C%20CA%2094536",
-      "region": "East Bay"
-    },
-    {
-      "key": "6bcc381f6da2caa5c1ba",
-      "title": "Prabasi Summer Fest & Youth Cultural Showcase",
-      "start": "2027-08-02T14:00:00-07:00",
-      "source_name": "Bay Area Prabasi",
-      "source_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bay%20Area%20Prabasi%3A%20Prabasi%20Summer%20Fest%20%26%20Youth%20Cultural%20Showcase&dates=20260802T210000Z/20260803T033000Z&details=A%20rich%2C%20vibrant%20afternoon%20and%20evening%20celebrating%20the%20youth%20and%20emerging%20talent%20of%20the%20Bengali%20diaspora.%20Features%20Bengali%20theatrical%20drama%2C%20instrumental%20choruses%2C%20classical%20dance%2C%20and%20poetry%20recitations.%0A%0AVenue%3A%20Hayward%20Unified%20School%20District%20Performing%20Arts%20Center%2C%20Hayward%2C%20CA%0AWebsite%3A%20https%3A%2F%2Fprabasi.org&location=Hayward%20Unified%20School%20District%20Performing%20Arts%20Center%2C%20Hayward%2C%20CA",
-      "region": "East Bay"
-    },
-    {
-      "key": "97c407351996a52ed57c",
-      "title": "Sonu Nigam Live in Concert",
-      "start": "2027-08-29T19:00:00-07:00",
-      "source_name": "Bay Area Prabasi",
-      "source_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bay%20Area%20Prabasi%3A%20Sonu%20Nigam%20Live%20in%20Concert&dates=20260830T020000Z/20260830T060000Z&details=An%20unforgettable%20evening%20with%20the%20legendary%20playback%20icon%20Sonu%20Nigam%20performing%20his%20historic%20cinematic%20chartbusters%2C%20soulful%20ghazals%2C%20and%20timeless%20anthems%20live%20with%20a%20premier%20symphonic%20orchestra.%0A%0AVenue%3A%20SAP%20Center%20at%20San%20Jose%2C%20525%20W%20Santa%20Clara%20St%2C%20San%20Jose%2C%20CA%2095113%0AWebsite%3A%20https%3A%2F%2Fprabasi.org&location=SAP%20Center%20at%20San%20Jose%2C%20525%20W%20Santa%20Clara%20St%2C%20San%20Jose%2C%20CA%2095113",
-      "region": "East Bay"
-    },
-    {
-      "key": "8817be422e0c90070dc5",
-      "title": "Rohnert Park Cotati Regional Library",
-      "start": "2027-09-01T00:00:00",
-      "source_name": "Sonoma County Library Live Calendar",
-      "source_url": "https://events.sonomalibrary.org/branch/rohnert-park-cotati-regional-library",
-      "region": "North Bay"
-    },
-    {
-      "key": "6bbef1ca872f1c6a6a75",
-      "title": "(707) 584-9121",
-      "start": "2027-09-01T00:00:00",
-      "source_name": "Sonoma County Library Live Calendar",
-      "source_url": "tel:7075849121",
-      "region": "North Bay"
-    },
-    {
-      "key": "eae4ec174b3a4a5cbd84",
-      "title": "Day 1 Uttam Kshyama",
-      "start": "2027-09-16T00:00:00-07:00",
-      "source_name": "Jain Center of Northern California",
-      "source_url": "https://jcnc.org/",
-      "region": "South Bay"
-    },
-    {
-      "key": "f5a7ce746e2185c5a6dc",
-      "title": "Anjan Dutta Live Concert (Durga Puja Opening Musical Night)",
-      "start": "2027-10-16T19:30:00-07:00",
-      "source_name": "Bay Area Prabasi",
-      "source_url": "https://www.tugoz.com/events/prabasi/durga-puja-day1",
-      "region": "East Bay"
-    },
-    {
-      "key": "06a32cfcd8edef7b2d67",
-      "title": "Monali Thakur Live in Concert (Durga Puja Musical Night)",
-      "start": "2027-10-17T19:30:00-07:00",
-      "source_name": "Bay Area Prabasi",
-      "source_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bay%20Area%20Prabasi%3A%20Monali%20Thakur%20Live%20in%20Concert%20(Durga%20Puja%20Musical%20Night)&dates=20261018T023000Z/20261018T043000Z&details=National%20Film%20Award%20winner%20Monali%20Thakur%20brings%20her%20electrifying%20stage%20presence%20and%20soulful%20playback%20hits%20(Moh%20Moh%20Ke%20Dhaage%2C%20Sawaar%20Loon%2C%20Badtameez%20Dil)%20to%20the%20grand%20Ashtami%20evening%20stage.%0A%0AVenue%3A%20Santa%20Clara%20County%20Fairgrounds%2C%20344%20Tully%20Rd%2C%20San%20Jose%2C%20CA%2095111%0AWebsite%3A%20https%3A%2F%2Fprabasi.org&location=Santa%20Clara%20County%20Fairgrounds%2C%20344%20Tully%20Rd%2C%20San%20Jose%2C%20CA%2095111",
-      "region": "East Bay"
-    },
-    {
-      "key": "7cd3c8f74529cd6b9fc2",
-      "title": "Grand Durga Pujo 2026 & Bollywood Dance Show",
-      "start": "2027-10-18T18:30:00-07:00",
-      "source_name": "Bay Area Prabasi",
-      "source_url": "https://www.prabasi.org/annual-calendar",
-      "region": "East Bay"
-    },
-    {
-      "key": "b2733252177996e3c4a1",
-      "title": "Recent Organisms by Emily Livingston Stout",
-      "start": "2027-11-02T00:00:00",
-      "source_name": "Marin County Free Library Events",
-      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae0f3a00b801373af913830",
-      "region": "North Bay"
-    },
-    {
-      "key": "3d5b7e1dede602691d33",
-      "title": "Kali Pujo & Diwali Celebrations 2026",
-      "start": "2027-11-07T12:00:00-08:00",
-      "source_name": "Bay Area Prabasi",
-      "source_url": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bay%20Area%20Prabasi%3A%20Kali%20Pujo%20%26%20Diwali%20Celebrations%202026&dates=20261107T200000Z/20261108T070000Z&details=A%20spiritually%20uplifting%20evening%20dedicated%20to%20Goddess%20Shyama%20with%20midnight%20puja%20chanting%2C%20hundreds%20of%20glowing%20earthen%20lamps%2C%20cultural%20music%20%26%20dance%20offerings%2C%20and%20a%20warm%20festive%20dinner%20banquet.%0A%0AVenue%3A%20Newark%20Pavilion%2C%206430%20Thornton%20Ave%2C%20Newark%2C%20CA%2094560%0AWebsite%3A%20https%3A%2F%2Fprabasi.org&location=Newark%20Pavilion%2C%206430%20Thornton%20Ave%2C%20Newark%2C%20CA%2094560",
-      "region": "East Bay"
-    },
-    {
-      "key": "ac1f6f4e2e28658546cd",
-      "title": "Holiday Light Spectacular!",
-      "start": "2027-11-27T17:00:00-08:00",
-      "source_name": "Marin County Free Library Events",
-      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6af89b5692dc1500457bccbe",
-      "region": "North Bay"
-    },
-    {
-      "key": "7b5ed3c8d5105311759d",
-      "title": "Bright Moments: A Family Retrospective Art Exhibit",
-      "start": "2027-12-01T00:00:00",
-      "source_name": "Marin County Free Library Events",
-      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b109bac6c2ff6003a1232dc",
-      "region": "North Bay"
-    },
-    {
-      "key": "b077b6ab9e9671856852",
+      "key": "b77d76d122662a516518",
       "title": "Milpitas Library",
-      "start": "2027-12-01T00:00:00",
+      "start": "2027-01-01T00:00:00",
       "source_name": "Milpitas Library – Events",
       "source_url": "https://sccld.org/locations/MI",
       "region": "South Bay"
     },
     {
-      "key": "12c23819822308da6b94",
+      "key": "57aeac5d4f222bd4640d",
+      "title": "(510) 667-7900",
+      "start": "2027-01-01T00:00:00",
+      "source_name": "Castro Valley Library",
+      "source_url": "tel:(510)%20667-7900",
+      "region": "East Bay"
+    },
+    {
+      "key": "9f7b4bd1ee276a1c5ec1",
+      "title": "(510) 795-2629",
+      "start": "2027-01-01T00:00:00",
+      "source_name": "Centerville Library",
+      "source_url": "tel:(510)%20795-2629",
+      "region": "East Bay"
+    },
+    {
+      "key": "8bad4b3ecc8dedfa6f49",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-01T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10878&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "03de96c02057169c89b4",
+      "title": "(510) 284-0640",
+      "start": "2027-01-01T12:00:00-08:00",
+      "source_name": "San Lorenzo Library",
+      "source_url": "tel:(510)%20284-0640",
+      "region": "East Bay"
+    },
+    {
+      "key": "64119c64ffece3aaf951",
+      "title": "(415) 473-2050",
+      "start": "2027-01-01T12:00:00-08:00",
+      "source_name": "Novato Library",
+      "source_url": "tel:(415)%20473-2050",
+      "region": "North Bay"
+    },
+    {
+      "key": "ecb981e558a0d6f65202",
+      "title": "Chair Yoga",
+      "start": "2027-01-01T14:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10478&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "c5a785639c3c2477c2d7",
+      "title": "(510) 284-0675",
+      "start": "2027-01-01T17:00:00-08:00",
+      "source_name": "Newark Library",
+      "source_url": "tel:(510)%20284-0675",
+      "region": "East Bay"
+    },
+    {
+      "key": "cdbe9b7126e83b6a35f0",
+      "title": "Library Closed",
+      "start": "2027-01-02T00:00:00-08:00",
+      "source_name": "Sunnyvale Public Library Events",
+      "source_url": "https://sunnyvale.libcal.com/event/17868984",
+      "region": "South Bay"
+    },
+    {
+      "key": "e3ab6381c8f0397802b0",
+      "title": "Cantonese Storytime",
+      "start": "2027-01-02T00:00:00-08:00",
+      "source_name": "South San Francisco Public Library Events",
+      "source_url": "https://www.ssfca.gov/Departments/Library/Library-Calendar",
+      "region": "Peninsula"
+    },
+    {
+      "key": "d464681029958583e6bc",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-02T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10879&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "935bcb803afd564ab3b6",
+      "title": "Mobile Rec at SOMA Skatepark",
+      "start": "2027-01-02T10:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10854&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1621f009b05da1bab121",
+      "title": "Bilingual Spanish & English Family Storytime",
+      "start": "2027-01-02T10:30:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b2d74154f94b82ff054824b",
+      "region": "South Bay"
+    },
+    {
+      "key": "5631bc42933291b5ea97",
+      "title": "Saturday Science",
+      "start": "2027-01-02T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/saturday-science/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "c7b2d2d8513a80f5e110",
+      "title": "LEGO Club",
+      "start": "2027-01-02T11:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6ae396899b955d531f7b9092",
+      "region": "South Bay"
+    },
+    {
+      "key": "573f9c0ab9f6eee3bd77",
+      "title": "Chess Club",
+      "start": "2027-01-02T11:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b18bc6bf73c4c0284f5f88c",
+      "region": "South Bay"
+    },
+    {
+      "key": "ef30c0b6278521a89200",
+      "title": "ON BREAK: Family Storytime",
+      "start": "2027-01-02T11:00:00-08:00",
+      "source_name": "Sunnyvale Public Library Events",
+      "source_url": "https://sunnyvale.libcal.com/event/17042799",
+      "region": "South Bay"
+    },
+    {
+      "key": "9b3eecef68f656efbd5d",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-02T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-15.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "3e7a8bfdb2d229f03dca",
+      "title": "Thread & Tea Society",
+      "start": "2027-01-02T12:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6b1729d1a2cc91003a54ba08",
+      "region": "South Bay"
+    },
+    {
+      "key": "ae50313443b24c0a81b2",
+      "title": "Bollywood Dance",
+      "start": "2027-01-02T12:00:00-08:00",
+      "source_name": "San José Public Library Events",
+      "source_url": "https://sjpl.bibliocommons.com/events/6a405c29c52cdc3600ed5ad8",
+      "region": "South Bay"
+    },
+    {
+      "key": "cccf588bf3b16e3a423f",
+      "title": "Afternoon Art",
+      "start": "2027-01-02T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/afternoon-art/",
+      "region": "San Francisco"
+    },
+    {
+      "key": "f80b1002f48219631083",
+      "title": "Vision Boards for 2027 / Tableros de sueños y metas",
+      "start": "2027-01-02T14:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b1336fdd1d542002ccb79e3",
+      "region": "South Bay"
+    },
+    {
+      "key": "78f426e5d826910a1a6a",
+      "title": "Board Game Day at Saratoga Library",
+      "start": "2027-01-02T14:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b075f4f614b8b0045fa4781",
+      "region": "South Bay"
+    },
+    {
+      "key": "f8f970f5027da165bb01",
+      "title": "Family Movie & Snacks",
+      "start": "2027-01-02T14:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b2da10a821b6e002c14dae2",
+      "region": "South Bay"
+    },
+    {
+      "key": "ed128d947b896a990a82",
+      "title": "Rhythms of Color: An Art Exhibit",
+      "start": "2027-01-03T00:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b2d7fa6bc2a230033599430",
+      "region": "South Bay"
+    },
+    {
+      "key": "4b4d9ace867055b8765f",
+      "title": "Heart Wave: An Art Exhibit",
+      "start": "2027-01-03T00:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b2d816812cb570045111b38",
+      "region": "South Bay"
+    },
+    {
+      "key": "dfff283d2ab0d3608ce3",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-03T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10880&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "52a628baa876d7198382",
+      "title": "Regular Park Hours",
+      "start": "2027-01-03T11:00:00+00:00",
+      "source_name": "Gilroy Gardens",
+      "source_url": "https://www.gilroygardens.org/mc-events/regular-park-hours-11/?mc_id=624",
+      "region": "South Bay"
+    },
+    {
+      "key": "b6502937b7873c537e00",
+      "title": "Baby Sign and Sing",
+      "start": "2027-01-03T11:00:00-08:00",
+      "source_name": "Santa Clara County Library Events",
+      "source_url": "https://sccl.bibliocommons.com/events/6b259d92c3c08a00336d08d7",
+      "region": "South Bay"
+    },
+    {
+      "key": "302f41d80560482f0345",
+      "title": "Picture Book Bundles",
+      "start": "2027-01-04T00:00:00-08:00",
+      "source_name": "Contra Costa County Library Events",
+      "source_url": "https://ccclib.bibliocommons.com/events/6af3b686e4f7a1002c070dc5",
+      "region": "East Bay"
+    },
+    {
+      "key": "63dba6bb9460119aa3f5",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-04T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10881&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "bdfd5c524f78bfa8a1fa",
+      "title": "Novato Conversation Club in English for Adults",
+      "start": "2027-01-04T16:00:00-08:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b241ae1d26dea5bb51206a9",
+      "region": "North Bay"
+    },
+    {
+      "key": "5dd9d59fb401ceb25612",
+      "title": "Community Youth Art Show",
+      "start": "2027-01-05T00:00:00",
+      "source_name": "Marin County Free Library Events",
+      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff904",
+      "region": "North Bay"
+    },
+    {
+      "key": "8156a481c689537bb385",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-05T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10882&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "9a700019d88f1f9708ff",
+      "title": "Glen Park Tuesday Movie Night",
+      "start": "2027-01-05T18:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10865&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8b1eb4d92d4dd58a9f9b",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-06T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10883&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "dd0d6f0fe70b61d3eb5e",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-07T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10884&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "794e7239a96b1ddd1be6",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-08T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10885&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "46f19f195a08fb43d808",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-09T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10886&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a636cd8d1ad9f04d36cb",
+      "title": "Chinmaya Sandeepany Ashram",
+      "start": "2027-01-09T08:30:00-08:00",
+      "source_name": "Chinmaya Mission San Jose",
+      "source_url": "https://www.cmsj.org/locations/chinmaya-sandeepany-ashram/",
+      "region": "South Bay"
+    },
+    {
+      "key": "4401c41057957850b3f4",
+      "title": "Special Event",
+      "start": "2027-01-09T10:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/el-dia-de-los-tres-reyes-magos/",
+      "region": "South Bay"
+    },
+    {
+      "key": "a633a15dd7c58041d41c",
+      "title": "Mobile Rec at Rochambeau Playground",
+      "start": "2027-01-09T10:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10855&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "386dfc8e690e9a72a452",
+      "title": "Saturday Science",
+      "start": "2027-01-09T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/saturday-science/var/ri-1.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "f36fdc597993c24e6f66",
+      "title": "Zumba and Shake The Fog",
+      "start": "2027-01-09T10:30:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10465&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "e279360ec0e30c760468",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-09T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-16.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8b364ee44b6da569329b",
+      "title": "Buchanan Street Mall Event 1 Test",
+      "start": "2027-01-09T12:30:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10873&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "7afa080e4aacd1f6321e",
+      "title": "Afternoon Art",
+      "start": "2027-01-09T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/afternoon-art/var/ri-1.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "28e2c30c70e385ac16f0",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-10T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10887&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "081e645385d67096c15b",
+      "title": "Special Event",
+      "start": "2027-01-10T10:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/ftc-team-kronos-robotics/",
+      "region": "South Bay"
+    },
+    {
+      "key": "5d291c9e63878b62d7b0",
+      "title": "2nd Sunday Serenades",
+      "start": "2027-01-10T12:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10472&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "0690bef951446e82e1fa",
+      "title": "Buchanan Street Mall Event 2 Test",
+      "start": "2027-01-10T12:30:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10874&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b2c0349a461ff9196961",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-11T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10888&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "06ded30a0f3ab36ca233",
       "title": "6:15 AM – 7:45 AM (Morning)",
-      "start": "2027-12-10T06:15:00-08:00",
+      "start": "2027-01-11T06:15:00-08:00",
       "source_name": "Shirdi Sai Parivaar",
       "source_url": "https://shirdisaiparivaar.org/",
       "region": "South Bay"
     },
     {
-      "key": "cb1940c73cd9a7a786f1",
+      "key": "0e4e062e7ed48ab34e40",
       "title": "Offerings",
-      "start": "2027-12-10T06:15:00-08:00",
+      "start": "2027-01-11T06:15:00-08:00",
       "source_name": "Shirdi Sai Parivaar",
       "source_url": "https://shirdisaiparivaar.org/event/ssp-new-year-event-2026/",
       "region": "South Bay"
     },
     {
-      "key": "c47d82dca0fbff86cd99",
-      "title": "Faces of Fatherhood: Then and Now by Nancy Rubin",
-      "start": "2027-12-14T09:00:00-08:00",
-      "source_name": "Marin County Free Library Events",
-      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6b109b826c2ff6003a1232d3",
-      "region": "North Bay"
+      "key": "4cbc96b7f64c6b6e040a",
+      "title": "Buchanan Street Mall Event 3 Test",
+      "start": "2027-01-11T12:30:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10875&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
     },
     {
-      "key": "ab1ead05f3c79c2ca15d",
-      "title": "Visitors",
-      "start": "2027-12-19T00:00:00",
-      "source_name": "Lawrence Hall of Science",
-      "source_url": "https://lawrencehallofscience.org/visitors/events/",
-      "region": "East Bay"
+      "key": "3df0dee8dd597b43c36d",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-12T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10889&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
     },
     {
-      "key": "d6dd07e2459d44b3bd83",
-      "title": "View Additional Hours >",
-      "start": "2027-12-19T00:00:00",
-      "source_name": "Lawrence Hall of Science",
-      "source_url": "https://lawrencehallofscience.org/visitors/plan-your-visit/#hours",
-      "region": "East Bay"
+      "key": "fef708fd45faae949d69",
+      "title": "Buchanan Street Mall Event 4 Test",
+      "start": "2027-01-12T12:30:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10876&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
     },
     {
-      "key": "048c7f1a424fee0ea295",
-      "title": "Buy Tickets",
-      "start": "2027-12-19T00:00:00",
-      "source_name": "Lawrence Hall of Science",
-      "source_url": "https://lawrencehallofscience.org/visitors/plan-your-visit/",
-      "region": "East Bay"
+      "key": "f0fc77f02210df07b3d6",
+      "title": "Glen Park Tuesday Movie Night",
+      "start": "2027-01-12T18:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10866&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
     },
     {
-      "key": "d60cec1479593de05d58",
-      "title": "Today’s Activities",
-      "start": "2027-12-19T00:00:00",
-      "source_name": "Lawrence Hall of Science",
-      "source_url": "https://lawrencehallofscience.org/todays-activities/",
-      "region": "East Bay"
+      "key": "b8cd472855ed95a0c988",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-13T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10890&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
     },
     {
-      "key": "4c6c6399ffacc81163a4",
-      "title": "Parking + Directions",
-      "start": "2027-12-19T00:00:00",
-      "source_name": "Lawrence Hall of Science",
-      "source_url": "https://lawrencehallofscience.org/visitors/directions-parking/",
-      "region": "East Bay"
+      "key": "f14125b1f0679c5d8452",
+      "title": "Buchanan Street Mall Event 5 Test",
+      "start": "2027-01-13T12:30:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10877&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
     },
     {
-      "key": "e646ffb8593cf6ab84cf",
+      "key": "5f2ea2cd6a569dee4113",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-14T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10891&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2db5db7ea71a2ba57e1c",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-15T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10892&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a029f9a8d0919ffe42d7",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-16T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10893&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "41673ade56640bf38872",
+      "title": "Birding the Hill",
+      "start": "2027-01-16T08:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/birding-the-hill/var/ri-5.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "1c1f2565fbf8d17ff6d7",
+      "title": "Mobile Rec at St. Mary's Rec Center",
+      "start": "2027-01-16T10:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10856&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "6102e6bc88f1d1a1fb1b",
+      "title": "EcoCenter Volunteer Workparty",
+      "start": "2027-01-16T10:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=2796&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "f2e528ea940dbd7a4502",
+      "title": "Saturday Science",
+      "start": "2027-01-16T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/saturday-science/var/ri-2.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "97cfedd00fd4c5958cf6",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-16T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-17.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "4177a1453101000cfa7e",
+      "title": "Afternoon Art",
+      "start": "2027-01-16T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/afternoon-art/var/ri-2.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "9d6522157ea7c7ff74e5",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-17T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10894&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "83381a77f93d8bec3ac0",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-18T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10895&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b015572b91b008b2d29f",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-19T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10896&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "5bae02b7bc603ce1659a",
+      "title": "Glen Park Tuesday Movie Night",
+      "start": "2027-01-19T18:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10867&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "6b8f9409b36b85d0d3df",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-20T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10897&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "4c8f261753f214d6122a",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-21T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10898&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "3cb223545aed75b81a10",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-22T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10899&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2ea43fa99654085a90e6",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-23T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10900&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "446fc915b42a3c4b3eb8",
+      "title": "Saturday Science",
+      "start": "2027-01-23T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/saturday-science/var/ri-3.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "edb772a9f66b06b17c99",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-23T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-18.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "f3d25d2af4b4e1697ab5",
+      "title": "Afternoon Art",
+      "start": "2027-01-23T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/afternoon-art/var/ri-3.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a032fd477e14e7658471",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-24T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10901&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "e88eb3056a84418000af",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-25T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10902&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "9725d5874e066fdc93bf",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-26T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10903&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "63dc59afc2c2c1cb8206",
+      "title": "Glen Park Tuesday Movie Night",
+      "start": "2027-01-26T18:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10868&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "568170ad023dc7933ee1",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-27T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10904&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "f1ab2fce13f08c001f7b",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-28T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10905&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "8d244b312b05485713b5",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-29T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10906&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "14b51586650e689549a8",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-30T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10907&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "304f9ca9afaf91af5d90",
+      "title": "Special Event",
+      "start": "2027-01-30T10:00:00-08:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/lunar-new-year/",
+      "region": "South Bay"
+    },
+    {
+      "key": "67416adb4fe5dcc7f6a3",
+      "title": "Saturday Science",
+      "start": "2027-01-30T10:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/saturday-science/var/ri-4.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "a58045a3daac9b528cd6",
+      "title": "Meet an Animal Ambassador",
+      "start": "2027-01-30T11:30:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/meet-an-animal-ambassador/var/ri-19.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "b4acc2628872a013ecb3",
+      "title": "Afternoon Art",
+      "start": "2027-01-30T13:00:00-08:00",
+      "source_name": "Randall Museum",
+      "source_url": "https://randallmuseum.org/events/afternoon-art/var/ri-4.l-L1",
+      "region": "San Francisco"
+    },
+    {
+      "key": "2310063fc2b89726d4ba",
+      "title": "Cycle Track Open All Day",
+      "start": "2027-01-31T05:00:00-08:00",
+      "source_name": "San Francisco Recreation & Parks",
+      "source_url": "https://recpark.sf.gov/Calendar.aspx?EID=10908&month=1&year=2027&day=1&calType=0",
+      "region": "San Francisco"
+    },
+    {
+      "key": "e02130efcc0ab1da9698",
+      "title": "Akhand Keertan Smaagam",
+      "start": "2027-02-13T04:00:00-08:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=NDQ3Nw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "97d3a9a996a35c60bab5",
+      "title": "First Friday Nights",
+      "start": "2027-03-05T16:30:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/first-friday-nights-24/2027-03-05/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "46794eac7cb1ad314f43",
+      "title": "Member Morning",
+      "start": "2027-03-13T09:00:00-08:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/member-morning-03-2026/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "c6360bd224609f36e1cf",
+      "title": "First Friday Nights",
+      "start": "2027-04-02T16:30:00-07:00",
+      "source_name": "CuriOdyssey Events",
+      "source_url": "https://curiodyssey.org/event/first-friday-nights-24/2027-04-02/",
+      "region": "Peninsula"
+    },
+    {
+      "key": "2c7556907abddff712f1",
+      "title": "Sree Akhand Paatth Saaheb",
+      "start": "2027-07-08T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "https://akj.org/programdetail.php?q=MTkwMw==",
+      "region": "Bay Area"
+    },
+    {
+      "key": "a09cdbfa2d7d361ec859",
+      "title": "Bh. Harpreet Singh",
+      "start": "2027-07-08T03:00:00-07:00",
+      "source_name": "Akhand Kirtani Jatha Bay Area Programs",
+      "source_url": "mailto:toronto@akj.org",
+      "region": "Bay Area"
+    },
+    {
+      "key": "896ab465b45d1d35e769",
+      "title": "Special Exhibit",
+      "start": "2027-11-21T00:00:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/iceless-skating-rink/2027-01-01/",
+      "region": "South Bay"
+    },
+    {
+      "key": "06bc0c0ae401975ea56a",
+      "title": "Art Activity",
+      "start": "2027-12-08T00:00:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/lego-winter-wonderland/2027-01-01/",
+      "region": "South Bay"
+    },
+    {
+      "key": "3c39c5b8c20211028299",
+      "title": "Winter Fun",
+      "start": "2027-12-12T00:00:00",
+      "source_name": "Children's Discovery Museum of San Jose Calendar",
+      "source_url": "https://www.cdm.org/event/discover-the-holidays/2027-01-01/",
+      "region": "South Bay"
+    },
+    {
+      "key": "e38bed59274df4489303",
       "title": "On-Site Accessibility",
-      "start": "2027-12-24T00:00:00",
+      "start": "2027-12-19T00:00:00",
       "source_name": "Lawrence Hall of Science",
       "source_url": "https://lawrencehallofscience.org/visitors/on-site-accessibility/",
       "region": "East Bay"
-    },
-    {
-      "key": "391df90ca52afcd55c19",
-      "title": "Community Youth Art Show",
-      "start": "2027-12-31T00:00:00",
-      "source_name": "Marin County Free Library Events",
-      "source_url": "https://marinlibrary.bibliocommons.com/v2/events/6ae38fea035faf0033dff900",
-      "region": "North Bay"
-    },
-    {
-      "key": "0e8144e4280b50a0367f",
-      "title": "Ganesha Pooja",
-      "start": "2027-12-31T11:45:00-08:00",
-      "source_name": "Sanathana Dharma – Bay Area Temple Events",
-      "source_url": "https://sanathanadharma.us/events/c32bfdd2-1841-4fe5-ab07-38a2d3ace120",
-      "region": "South Bay"
-    },
-    {
-      "key": "3e863ca66d8ab6ab0cc3",
-      "title": "Shiradi Sai Baba Pooja and Aarti",
-      "start": "2027-12-31T11:45:00-08:00",
-      "source_name": "Sanathana Dharma – Bay Area Temple Events",
-      "source_url": "https://sanathanadharma.us/events/c3a19e9a-a7e8-41c3-a256-d12359dc7ed8",
-      "region": "South Bay"
     }
   ],
   "source_coverage_gaps": [
@@ -1175,7 +1119,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "The official Events Manager RSS route is blocked by the site's access challenge (HTTP 403). The /events/feed/ candidate returned 404; /feed/ is the editorial WordPress feed, not the event calendar. A site-provided public feed or permission change is needed; no access-control workaround is used."
     },
     {
@@ -1184,12 +1128,12 @@
       "region": "East Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 11,
-      "previous_found": 14,
-      "event_count_delta": -3,
+      "found": 12,
+      "previous_found": 11,
+      "event_count_delta": 1,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1203,7 +1147,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1212,12 +1156,12 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 8,
-      "previous_found": 9,
-      "event_count_delta": -1,
+      "found": 10,
+      "previous_found": 8,
+      "event_count_delta": 2,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1226,12 +1170,12 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 20,
-      "previous_found": 21,
-      "event_count_delta": -1,
+      "found": 17,
+      "previous_found": 20,
+      "event_count_delta": -3,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1245,7 +1189,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sclibrary.org/calendar/events/kids-events"
     },
     {
@@ -1254,12 +1198,12 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 29,
-      "previous_found": 30,
-      "event_count_delta": -1,
+      "found": 33,
+      "previous_found": 29,
+      "event_count_delta": 4,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1273,7 +1217,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1287,7 +1231,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "libcal_html",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1297,11 +1241,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 15,
-      "previous_found": 20,
-      "event_count_delta": -5,
+      "previous_found": 15,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1315,7 +1259,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1329,7 +1273,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1343,7 +1287,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1353,11 +1297,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 17,
-      "previous_found": 14,
-      "event_count_delta": 3,
+      "previous_found": 17,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1371,7 +1315,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1381,11 +1325,11 @@
       "status": "seeded",
       "automation_status": "blocked",
       "found": 9,
-      "previous_found": 10,
-      "event_count_delta": -1,
+      "previous_found": 9,
+      "event_count_delta": 0,
       "http_status": 405,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1394,12 +1338,12 @@
       "region": "San Francisco",
       "status": "seeded",
       "automation_status": "zero_events",
-      "found": 31,
+      "found": 30,
       "previous_found": 31,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1409,11 +1353,11 @@
       "status": "seeded",
       "automation_status": "zero_events",
       "found": 23,
-      "previous_found": 24,
-      "event_count_delta": -1,
+      "previous_found": 23,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1423,11 +1367,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 10,
-      "previous_found": 12,
-      "event_count_delta": -2,
+      "previous_found": 10,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1437,11 +1381,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 14,
-      "previous_found": 15,
-      "event_count_delta": -1,
+      "previous_found": 14,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1451,11 +1395,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 8,
-      "previous_found": 10,
-      "event_count_delta": -2,
+      "previous_found": 8,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "bibliocommons_rss",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1469,7 +1413,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1483,7 +1427,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "civicplus_rss",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1493,11 +1437,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 2,
-      "previous_found": 1,
-      "event_count_delta": 1,
+      "previous_found": 2,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "community_event_details",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1511,7 +1455,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1525,7 +1469,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1539,7 +1483,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1553,7 +1497,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1567,7 +1511,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1581,7 +1525,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1595,7 +1539,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1609,7 +1553,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1623,7 +1567,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1637,7 +1581,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1651,7 +1595,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1665,7 +1609,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1679,7 +1623,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1693,7 +1637,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1707,7 +1651,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1721,7 +1665,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1735,7 +1679,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1745,11 +1689,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 1,
-      "previous_found": 3,
-      "event_count_delta": -2,
+      "previous_found": 1,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1759,11 +1703,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 1,
-      "previous_found": 2,
-      "event_count_delta": -1,
+      "previous_found": 1,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1773,11 +1717,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 1,
-      "previous_found": 3,
-      "event_count_delta": -2,
+      "previous_found": 1,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1787,11 +1731,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 1,
-      "previous_found": 3,
-      "event_count_delta": -2,
+      "previous_found": 1,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1801,11 +1745,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 3,
-      "previous_found": 5,
-      "event_count_delta": -2,
+      "previous_found": 3,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1815,11 +1759,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 12,
-      "previous_found": 10,
-      "event_count_delta": 2,
+      "previous_found": 12,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1829,11 +1773,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 1,
-      "previous_found": 3,
-      "event_count_delta": -2,
+      "previous_found": 1,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1843,11 +1787,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 5,
-      "previous_found": 4,
-      "event_count_delta": 1,
+      "previous_found": 5,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1856,12 +1800,12 @@
       "region": "East Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 24,
-      "previous_found": 0,
-      "event_count_delta": 24,
+      "found": 27,
+      "previous_found": 24,
+      "event_count_delta": 3,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1871,11 +1815,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 6,
-      "previous_found": 4,
-      "event_count_delta": 2,
+      "previous_found": 6,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1884,12 +1828,12 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 11,
+      "found": 10,
       "previous_found": 11,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1898,27 +1842,27 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 3,
+      "found": 4,
       "previous_found": 3,
-      "event_count_delta": 0,
+      "event_count_delta": 1,
       "http_status": 200,
       "parser": "jsonld",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
       "name": "Randall Museum",
       "url": "https://randallmuseum.org/randall-museum-events/",
       "region": "San Francisco",
-      "status": "seeded",
-      "automation_status": "zero_events",
-      "found": 15,
+      "status": "ok",
+      "automation_status": null,
+      "found": 31,
       "previous_found": 15,
-      "event_count_delta": 0,
+      "event_count_delta": 16,
       "http_status": 200,
-      "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
-      "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
+      "parser": "jsonld",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
+      "error": null
     },
     {
       "name": "MOCHA Museum of Children's Art",
@@ -1931,7 +1875,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1945,7 +1889,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -1959,7 +1903,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -1973,7 +1917,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.famsf.org/events"
     },
     {
@@ -1987,7 +1931,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2001,7 +1945,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2015,7 +1959,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2029,7 +1973,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "403 Client Error: Forbidden for url: https://parks.sccgov.org/events"
     },
     {
@@ -2043,7 +1987,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -2057,7 +2001,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -2067,11 +2011,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 33,
-      "previous_found": 34,
-      "event_count_delta": -1,
+      "previous_found": 33,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2080,12 +2024,12 @@
       "region": "San Francisco",
       "status": "ok",
       "automation_status": null,
-      "found": 1,
+      "found": 47,
       "previous_found": 1,
-      "event_count_delta": 0,
+      "event_count_delta": 46,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2099,7 +2043,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2113,7 +2057,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.fremont.gov/government/departments/parks-recreation/events"
     },
     {
@@ -2127,7 +2071,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2141,7 +2085,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "403 Client Error: Forbidden for url: http://www.unioncityca.gov/Calendar.aspx"
     },
     {
@@ -2155,7 +2099,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2169,7 +2113,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -2183,7 +2127,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sanleandro.org/Calendar.aspx"
     },
     {
@@ -2197,7 +2141,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2211,7 +2155,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": null,
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "403 Client Error: Forbidden for url: https://www.sanjoseca.gov/your-government/departments-offices/parks-recreation-neighborhood-services/events"
     },
     {
@@ -2221,11 +2165,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 8,
-      "previous_found": 1,
-      "event_count_delta": 7,
+      "previous_found": 8,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2239,7 +2183,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2253,7 +2197,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2267,7 +2211,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2281,7 +2225,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2291,11 +2235,11 @@
       "status": "ok",
       "automation_status": null,
       "found": 1,
-      "previous_found": 0,
-      "event_count_delta": 1,
+      "previous_found": 1,
+      "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2304,12 +2248,12 @@
       "region": "East Bay",
       "status": "seeded",
       "automation_status": "zero_events",
-      "found": 5,
+      "found": 3,
       "previous_found": 5,
-      "event_count_delta": 0,
+      "event_count_delta": -2,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -2323,7 +2267,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2337,7 +2281,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2351,7 +2295,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2365,7 +2309,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -2379,7 +2323,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "heading_date_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2393,7 +2337,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2402,12 +2346,12 @@
       "region": "South Bay",
       "status": "ok",
       "automation_status": null,
-      "found": 7,
+      "found": 6,
       "previous_found": 7,
-      "event_count_delta": 0,
+      "event_count_delta": -1,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2416,12 +2360,12 @@
       "region": "Bay Area",
       "status": "ok",
       "automation_status": null,
-      "found": 100,
-      "previous_found": 101,
-      "event_count_delta": -1,
+      "found": 103,
+      "previous_found": 100,
+      "event_count_delta": 3,
       "http_status": 200,
       "parser": "html_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2435,7 +2379,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "community_event_details",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2449,7 +2393,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "none",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Official page loaded, but no dated event cards were exposed to the collector; requires a verified public feed or page-data adapter."
     },
     {
@@ -2463,7 +2407,7 @@
       "event_count_delta": 0,
       "http_status": 200,
       "parser": "retail_event_cards",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": null
     },
     {
@@ -2477,7 +2421,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -2491,7 +2435,7 @@
       "event_count_delta": 0,
       "http_status": 403,
       "parser": "manual_verified_fallback",
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Automated extraction did not return events; showing manually verified upcoming entries from the source's official public calendar. This fallback is not a complete live feed and expires after the listed event dates."
     },
     {
@@ -2505,7 +2449,7 @@
       "event_count_delta": 0,
       "http_status": 405,
       "parser": null,
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     },
     {
@@ -2519,7 +2463,7 @@
       "event_count_delta": 0,
       "http_status": 405,
       "parser": null,
-      "last_checked": "2027-01-01T06:56:49.970753+00:00",
+      "last_checked": "2027-01-01T19:53:53.916551+00:00",
       "error": "Public Eventbrite search pages returned HTTP 405 to automated collection; no access workaround is used. Eventbrite API access requires authentication."
     }
   ],
