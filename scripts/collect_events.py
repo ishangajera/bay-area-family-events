@@ -1099,6 +1099,23 @@ def build_editorial_picks(events, policy):
     picks.sort(key=lambda item: (-item["editorial_score"], item["start"], item["title"].lower()))
     return picks[:limit]
 
+def is_non_event_record(event):
+    """Reject navigation/contact/operating-hours artifacts that parsers can mistake for events."""
+    title = clean(event.get("title", ""))
+    url = clean(event.get("source_url", ""))
+    low = title.lower()
+    digits = re.sub(r"\\D", "", title)
+    if urlparse(url).scheme.lower() in ("tel", "mailto"):
+        return True
+    # Telephone numbers and contact labels are never event titles.
+    if len(digits) >= 7 and len(digits) >= max(7, len(re.sub(r"\\s", "", title)) * 0.55):
+        return True
+    if re.search(r"(?i)^\\s*(?:closed|closure|library closed|all libraries closed|holiday closure)\\b", title):
+        return True
+    if re.search(r"(?i)\\b(?:today's hours|regular hours|open all day|regular park hours)\\b", low):
+        return True
+    return False
+
 def main():
     cfg = json.loads((ROOT / "data/sources.json").read_text())
     policy_path = ROOT / "data/editorial_policy.json"
@@ -1130,6 +1147,10 @@ def main():
             all_events.append(approved_event)
         except (ValueError, TypeError, OverflowError):
             print("Skipping malformed human-approved event:", approved_event.get("title"))
+    # Drop false positives such as telephone links and library holiday-hours cards.
+    before_filter = len(all_events)
+    all_events = [event for event in all_events if not is_non_event_record(event)]
+    print(f\"Filtered {before_filter - len(all_events)} non-event/contact records.\")
     unique = {}
     for event in all_events:
         dedupe = "|".join([re.sub(r"\s+", " ", event["title"]).strip().lower(), str(event["start"]), (event.get("source_url") or "").lower()])
