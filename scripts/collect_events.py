@@ -1110,9 +1110,9 @@ def is_non_event_record(event):
     # Telephone numbers and contact labels are never event titles.
     if len(digits) >= 7 and len(digits) >= max(7, len(re.sub(r"\s", "", title)) * 0.55):
         return True
-    if re.search(r"(?i)^\s*(?:closed|closure|library closed|all libraries closed|holiday closure)\b", title):
+    if re.search(r"(?i)\b(?:closed|closure|library closed|all libraries closed|holiday closure)\b", title):
         return True
-    if re.search(r"(?i)\b(?:today's hours|regular hours|open all day|regular park hours)\\b", low):
+    if re.search(r"(?i)\b(?:today's hours|regular hours|open all day|regular park hours)\b", low):
         return True
     return False
 
