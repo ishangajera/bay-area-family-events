@@ -2390,7 +2390,7 @@
       "name": "The Home Depot Kids Workshops",
       "url": "https://www.homedepot.com/c/kids-workshop",
       "adapter": "retail_event_cards",
-      "region": "Bay Area",
+      "region": "South Bay",
       "community": "Kids workshops",
       "enabled": true,
       "validation": "official_kids_workshops",
@@ -2398,13 +2398,18 @@
         {
           "title": "Claw Machine Bank — Kids Workshop",
           "start": "2027-01-02T09:00:00-08:00",
-          "venue": "The Home Depot (participating stores)",
-          "category": "Kids workshop",
+          "end": "2027-01-02T12:00:00-08:00",
+          "venue": "Participating Home Depot stores (San Jose area)",
+          "city": "San Jose",
+          "category": "Arts & crafts",
+          "description": "Free in-store build workshop for children ages 5–12. Build a Claw Machine Bank. Workshops run 9 a.m.–noon, while supplies last; register on the official Home Depot page and choose a participating local store.",
           "min_age": 5,
           "max_age": 12,
+          "price": "Free",
           "url": "https://www.homedepot.com/c/kids-workshop"
         }
-      ]
+      ],
+      "locality": "San Jose"
     },
     {
       "name": "Lowe's Kids Club Workshops",
