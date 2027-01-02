@@ -46,3 +46,7 @@
 .reviewed-list li{margin:7px 0;line-height:1.4}
 
 .verified-chip{border-color:#a7c9b2;background:#edf7f0;color:#28633d}
+
+
+/* Dynamic multi-select city filter */
+.city-empty{display:block;padding:8px 5px;color:var(--muted);font-size:12px;white-space:normal}
